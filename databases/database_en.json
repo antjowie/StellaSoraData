@@ -8332,7 +8332,7 @@
           "id": 511326,
           "name": "Full Preparation",
           "descShort": "Aqua Aide (Support Skill) can slow targets and its &Param4& is increased.",
-          "descLong": "Aqua Aide (Support Skill) can slow targets. When there are 2 or more slowed targets around Shimiao, increases her &Param4& by <span style=\"color:#ec6d21\">&Param5&</span> for &Param6&s.",
+          "descLong": "Aqua Aide (Support Skill) can slow targets. When there are more than 2 slowed targets around Shimiao, increases her &Param4& by <span style=\"color:#ec6d21\">&Param5&</span> for &Param6&s.",
           "icons": [
             "11301_Potential_23_A",
             "Potential_Triangle_B",
@@ -18154,6 +18154,1605 @@
       ]
     },
     {
+      "id": 121,
+      "name": "Kaede",
+      "class": 2,
+      "element": 2,
+      "rarity": 1,
+      "mainBuild1Name": "Kaede Main Build 1",
+      "mainBuild1Desc": "A build that enhances the shield, increasing its attack frequency to fire more Whirling Hexblades.",
+      "mainBuild2Name": "Kaede Main Build 2",
+      "mainBuild2Desc": "A build that enhances Blazing Cleave and raises its attack frequency.",
+      "supportBuild1Name": "Kaede Support Build 1",
+      "supportBuild1Desc": "A build that enhances the shield to fire more Whirling Hexblades, using them to strengthen Kaede herself.",
+      "supportBuild2Name": "Kaede Support Build 2",
+      "supportBuild2Desc": "A build that extends time on the field and chains extra Crimson Lunges off the Main Trekker's Mark triggers.",
+      "potentials": [
+        {
+          "id": 512101,
+          "name": "Crimson Cyclone",
+          "descShort": "The shield bash of Crimson Slam (Main Skill) fires 1 bullet. Once it splits, it generates Whirling Hexblades that attack enemies.",
+          "descLong": "When the shield bash of Crimson Slam (Main Skill) deals DMG, it produces 1 splitting bullet that deals <span style=\"color:#0abec5\">&Param1&</span> of ATK as Ignis Skill DMG.\nThe bullet quickly splits into 2 Whirling Hexblades that attack the current target, dealing <span style=\"color:#0abec5\">&Param2&</span> of ATK as Ignis Skill DMG.",
+          "icons": [
+            "12101_Potential_01_A"
+          ],
+          "rarity": 3,
+          "build": 1,
+          "type": 1,
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "88%",
+                "101%",
+                "114%",
+                "153%",
+                "166%",
+                "178%",
+                "202%",
+                "213%",
+                "224%",
+                "245%",
+                "263%",
+                "279%",
+                "295%"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "43%",
+                "49%",
+                "56%",
+                "75%",
+                "81%",
+                "87%",
+                "99%",
+                "104%",
+                "109%",
+                "120%",
+                "129%",
+                "136%",
+                "144%"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 512102,
+          "name": "Crimson Cascade",
+          "descShort": "The shield bash of Crimson Slam (Main Skill) deals an additional instance of DMG.",
+          "descLong": "The shield bash of Crimson Slam (Main Skill) deals an additional instance of <span style=\"color:#0abec5\">&Param1&</span> of ATK as Ignis Skill DMG.\nThe shield bash of Crimson Slam: Blazing (Enhanced Main Skill) deals an additional instance of <span style=\"color:#0abec5\">&Param2&</span> of ATK as Ignis Skill DMG.",
+          "icons": [
+            "12101_Potential_02_A"
+          ],
+          "rarity": 3,
+          "build": 1,
+          "type": 1,
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "104%",
+                "120%",
+                "136%",
+                "183%",
+                "197%",
+                "212%",
+                "241%",
+                "254%",
+                "266%",
+                "293%",
+                "313%",
+                "332%",
+                "351%"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "209%",
+                "240%",
+                "272%",
+                "366%",
+                "395%",
+                "424%",
+                "483%",
+                "508%",
+                "533%",
+                "585%",
+                "627%",
+                "664%",
+                "702%"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 512103,
+          "name": "Crimson Flurry",
+          "descShort": "Increases Blazing Cleave's attack range and DMG dealt. When Blazing Cleave deals DMG, increases the &Param2& of subsequent Blazing Cleaves.",
+          "descLong": "Increases Blazing Cleave's attack range, dealing <span style=\"color:#0abec5\">&Param1&</span> of ATK as AoE Ignis Auto Attack DMG.\nWhen Blazing Cleave deals DMG, applies Blaze Brand for &Param4&s, up to &Param5& stacks. When Blazing Cleave deals DMG to an enemy with Blaze Brand, increases Blazing Cleave's &Param2& by <span style=\"color:#0abec5\">&Param3&</span> for each stack of Blaze Brand.",
+          "icons": [
+            "12101_Potential_03_A"
+          ],
+          "rarity": 3,
+          "build": 2,
+          "type": 1,
+          "params": [
+            {
+              "idx": 2,
+              "values": [
+                "DMG multiplier"
+              ]
+            },
+            {
+              "idx": 1,
+              "values": [
+                "225%",
+                "259%",
+                "293%",
+                "394%",
+                "425%",
+                "457%",
+                "520%",
+                "547%",
+                "574%",
+                "630%",
+                "675%",
+                "716%",
+                "756%"
+              ]
+            },
+            {
+              "idx": 4,
+              "values": [
+                "8"
+              ]
+            },
+            {
+              "idx": 5,
+              "values": [
+                "4"
+              ]
+            },
+            {
+              "idx": 3,
+              "values": [
+                "9%"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 512104,
+          "name": "Blazing Echo",
+          "descShort": "Blazing Cleave strikes 1 additional time. When gaining <span style=\"color:#6A90EB\">Searing Flame</span>, increases Kaede's &Param1&.",
+          "descLong": "When Kaede casts Blazing Cleave, she strikes 1 additional time.\nWhen gaining <span style=\"color:#6A90EB\">Searing Flame</span>, increases Kaede's &Param1& by <span style=\"color:#0abec5\">&Param2&</span> for &Param3&s.",
+          "icons": [
+            "12101_Potential_04_A"
+          ],
+          "rarity": 3,
+          "build": 2,
+          "type": 1,
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "Auto Attack DMG"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "20%"
+              ]
+            },
+            {
+              "idx": 3,
+              "values": [
+                "10"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 512105,
+          "name": "Hexblade Tempering",
+          "descShort": "When Whirling Hexblade deals DMG, it deals an additional instance of DMG.",
+          "descLong": "When Whirling Hexblade deals DMG, it deals an additional instance of <span style=\"color:#ec6d21\">&Param1&</span> of ATK as Ignis Skill DMG.",
+          "icons": [
+            "12101_Potential_05_A",
+            "Potential_Diamond_B",
+            "Potential_Diamond_A"
+          ],
+          "rarity": 2,
+          "build": 1,
+          "type": 1,
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "45%",
+                "72%",
+                "99%",
+                "126%",
+                "153%",
+                "180%",
+                "198%",
+                "212%",
+                "225%",
+                "0%",
+                "0%",
+                "0%",
+                "0%"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 512106,
+          "name": "Hexblade Resonance",
+          "descShort": "When Whirling Hexblade deals DMG, increases Ignis Trekkers' &Param1& in the squad.",
+          "descLong": "When Whirling Hexblade deals DMG, increases Ignis Trekkers' &Param1& in the squad by <span style=\"color:#ec6d21\">&Param2&</span> for &Param3&s.",
+          "icons": [
+            "12101_Potential_01_A",
+            "Potential_Triangle_B",
+            "Potential_Triangle_A"
+          ],
+          "rarity": 1,
+          "build": 1,
+          "type": 1,
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "Skill DMG",
+                "Skill DMG",
+                "Skill DMG",
+                "Skill DMG",
+                "Skill DMG",
+                "Skill DMG",
+                "Skill DMG",
+                "Skill DMG",
+                "Skill DMG"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "12%",
+                "19.2%",
+                "26.4%",
+                "33.6%",
+                "40.8%",
+                "48%",
+                "52.8%",
+                "56.4%",
+                "60%"
+              ]
+            },
+            {
+              "idx": 3,
+              "values": [
+                "8"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 512107,
+          "name": "Emberheat Pursuit",
+          "descShort": "While <span style=\"color:#6A90EB\">Searing Flame</span> is active, triggers additional DMG when a Support Trekker deals Skill DMG.",
+          "descLong": "While <span style=\"color:#6A90EB\">Searing Flame</span> is active, when a Support Trekker deals Skill DMG to an enemy, Kaede deals <span style=\"color:#ec6d21\">&Param1&</span> of ATK as Ignis Skill DMG to that enemy, up to once every 1s.\nThis DMG is considered DMG dealt by Whirling Hexblade.",
+          "icons": [
+            "12101_Potential_05_A",
+            "Potential_Round_B",
+            "Potential_Round_A"
+          ],
+          "rarity": 1,
+          "build": 1,
+          "type": 1,
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "45%",
+                "72%",
+                "99%",
+                "126%",
+                "153%",
+                "180%",
+                "198%",
+                "212%",
+                "226%",
+                "0%",
+                "0%",
+                "0%",
+                "0%"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 512108,
+          "name": "Blazing Variant",
+          "descShort": "Increases Kaede's &Param1&.While <span style=\"color:#6A90EB\">Searing Flame</span> is active, enhances Kaede's Auto Attacks. Blazing Cleave can trigger <span style=\"color:#6A90EB\">Ignis Mark</span>.",
+          "descLong": "Increases Kaede's &Param1& by <span style=\"color:#ec6d21\">&Param2&</span>.\nWhile <span style=\"color:#6A90EB\">Searing Flame</span> is active, replaces the 3rd hit of Kaede's Auto Attack with Blazing Cleave, which is unleashed immediately after the 1st hit.\nBlazing Cleave can trigger <span style=\"color:#6A90EB\">Ignis Mark</span> and generate Flamebloom: deals <span style=\"color:#fb8037\">&Param3&</span> of ATK as AoE Ignis Mark DMG and applies <span style=\"color:#6A90EB\">Ember Stamen</span>.",
+          "icons": [
+            "12101_Potential_03_A",
+            "Potential_Diamond_B",
+            "Potential_Diamond_A"
+          ],
+          "rarity": 2,
+          "build": 2,
+          "type": 1,
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "Auto Attack DMG",
+                "Auto Attack DMG",
+                "Auto Attack DMG",
+                "Auto Attack DMG",
+                "Auto Attack DMG",
+                "Auto Attack DMG",
+                "Auto Attack DMG",
+                "Auto Attack DMG",
+                "Auto Attack DMG"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "15%",
+                "24%",
+                "33%",
+                "42%",
+                "51%",
+                "60%",
+                "66%",
+                "70.5%",
+                "75%"
+              ]
+            },
+            {
+              "idx": 3,
+              "values": [
+                "28%",
+                "36%",
+                "45%",
+                "53%",
+                "61%",
+                "70%",
+                "78%",
+                "86%",
+                "95%",
+                "0%",
+                "0%",
+                "0%",
+                "0%"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 512109,
+          "name": "Blazing Momentum",
+          "descShort": "When Blazing Cleave deals DMG to enemies with <span style=\"color:#6A90EB\">Ignis Mark</span>, increases Kaede's &Param1&.",
+          "descLong": "When Blazing Cleave deals DMG to enemies with <span style=\"color:#6A90EB\">Ignis Mark</span>, increases Kaede's &Param1& by <span style=\"color:#ec6d21\">&Param2&</span> for &Param3&s.",
+          "icons": [
+            "12101_Potential_03_A",
+            "Potential_Triangle_B",
+            "Potential_Triangle_A"
+          ],
+          "rarity": 1,
+          "build": 2,
+          "type": 1,
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "Auto Attack DMG",
+                "Auto Attack DMG",
+                "Auto Attack DMG",
+                "Auto Attack DMG",
+                "Auto Attack DMG",
+                "Auto Attack DMG",
+                "Auto Attack DMG",
+                "Auto Attack DMG",
+                "Auto Attack DMG"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "15%",
+                "24%",
+                "33%",
+                "42%",
+                "51%",
+                "60%",
+                "66%",
+                "70.5%",
+                "75%"
+              ]
+            },
+            {
+              "idx": 3,
+              "values": [
+                "8"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 512110,
+          "name": "Forests Aflame",
+          "descShort": "Increases Kaede's &Param1& dealt to elite or higher-tier targets, and increases Blazing Cleave's &Param3&.",
+          "descLong": "Increases Kaede's &Param1& dealt to elite or higher-tier targets by <span style=\"color:#ec6d21\">&Param2&</span>.\nIncreases Blazing Cleave's &Param3& by <span style=\"color:#ec6d21\">&Param4&</span>.",
+          "icons": [
+            "12101_Potential_03_A",
+            "Potential_Round_B",
+            "Potential_Round_A"
+          ],
+          "rarity": 1,
+          "build": 2,
+          "type": 1,
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "Auto Attack DMG",
+                "Auto Attack DMG",
+                "Auto Attack DMG",
+                "Auto Attack DMG",
+                "Auto Attack DMG",
+                "Auto Attack DMG",
+                "Auto Attack DMG",
+                "Auto Attack DMG",
+                "Auto Attack DMG"
+              ]
+            },
+            {
+              "idx": 3,
+              "values": [
+                "DMG multiplier",
+                "DMG multiplier",
+                "DMG multiplier",
+                "DMG multiplier",
+                "DMG multiplier",
+                "DMG multiplier",
+                "DMG multiplier",
+                "DMG multiplier",
+                "DMG multiplier"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "5%",
+                "8%",
+                "11%",
+                "14%",
+                "17%",
+                "20%",
+                "22%",
+                "23.5%",
+                "25%"
+              ]
+            },
+            {
+              "idx": 4,
+              "values": [
+                "7.5%",
+                "12%",
+                "16.5%",
+                "21%",
+                "25.5%",
+                "30%",
+                "34%",
+                "37.5%",
+                "40%"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 512111,
+          "name": "Sisterly Wish",
+          "descShort": "When the squad consists entirely of Ignis Trekkers or Petal Bloom members, increases the squad's &Param1& and further increases Versatile Trekkers' &Param3&.",
+          "descLong": "When the squad consists entirely of Ignis Trekkers or Petal Bloom members, increases the squad's &Param1& by <span style=\"color:#ec6d21\">&Param2&</span> and further increases Versatile Trekkers' &Param3& by <span style=\"color:#ec6d21\">&Param4&</span>.",
+          "icons": [
+            "Common_Potential_15_A",
+            "Potential_Diamond_B",
+            "Potential_Diamond_A"
+          ],
+          "rarity": 2,
+          "build": 3,
+          "type": 1,
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "ATK",
+                "ATK",
+                "ATK",
+                "ATK",
+                "ATK",
+                "ATK",
+                "ATK",
+                "ATK",
+                "ATK"
+              ]
+            },
+            {
+              "idx": 3,
+              "values": [
+                "ATK",
+                "ATK",
+                "ATK",
+                "ATK",
+                "ATK",
+                "ATK",
+                "ATK",
+                "ATK",
+                "ATK"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "10%",
+                "16%",
+                "22%",
+                "28%",
+                "34%",
+                "40%",
+                "44%",
+                "47%",
+                "50%"
+              ]
+            },
+            {
+              "idx": 4,
+              "values": [
+                "10%",
+                "16%",
+                "22%",
+                "28%",
+                "34%",
+                "40%",
+                "44%",
+                "47%",
+                "50%"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 512112,
+          "name": "Sisterly Composure",
+          "descShort": "When dodging, increases Kaede's &Param1&.",
+          "descLong": "When dodging, increases Kaede's &Param1& by <span style=\"color:#ec6d21\">&Param2&</span> for &Param3&s.",
+          "icons": [
+            "Common_Potential_14_A",
+            "Potential_Triangle_B",
+            "Potential_Triangle_A"
+          ],
+          "rarity": 1,
+          "build": 3,
+          "type": 1,
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "ATK",
+                "ATK",
+                "ATK",
+                "ATK",
+                "ATK",
+                "ATK",
+                "ATK",
+                "ATK",
+                "ATK"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "12%",
+                "19.2%",
+                "26.4%",
+                "33.6%",
+                "40.8%",
+                "48%",
+                "52.8%",
+                "56.4%",
+                "60%"
+              ]
+            },
+            {
+              "idx": 3,
+              "values": [
+                "8"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 512113,
+          "name": "Sisterly Guard",
+          "descShort": "When Kaede triggers <span style=\"color:#6A90EB\">Ignis Mark</span>, she gains a shield.",
+          "descLong": "When Kaede triggers <span style=\"color:#6A90EB\">Ignis Mark</span>, she gains a shield equal to <span style=\"color:#fb8037\">&Param1&</span> of Max Base HP for &Param2&s. This effect can be triggered once every 12s.",
+          "icons": [
+            "Common_Potential_25_A",
+            "Potential_Round_B",
+            "Potential_Round_A"
+          ],
+          "rarity": 1,
+          "build": 3,
+          "type": 1,
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "3.7%",
+                "6%",
+                "8.2%",
+                "10.5%",
+                "12.7%",
+                "15%",
+                "16%",
+                "17%",
+                "18%"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "6",
+                "6",
+                "6",
+                "6",
+                "6",
+                "6",
+                "6",
+                "6",
+                "6"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 512121,
+          "name": "Wheelspin Unending",
+          "descShort": "Increases DMG dealt by Spark Wheel. While <span style=\"color:#6A90EB\">Sanctuary</span> is active, grants <span style=\"color:#6A90EB\">Whirlblade</span> when Spark Wheel or Whirling Hexblade lands a crit hit.",
+          "descLong": "Enhances Spark Wheel, dealing <span style=\"color:#0abec5\">&Param1& x4</span> of ATK as Ignis Skill DMG.\nWhile <span style=\"color:#6A90EB\">Sanctuary</span> is active, grants Kaede 1 stack of <span style=\"color:#6A90EB\">Whirlblade</span> when Spark Wheel or Whirling Hexblade lands a crit hit.\nCan gain up to 1 stack of <span style=\"color:#6A90EB\">Whirlblade</span> every 0.75s.",
+          "icons": [
+            "12101_Potential_21_A"
+          ],
+          "rarity": 3,
+          "build": 1,
+          "type": 2,
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "105%",
+                "121%",
+                "137%",
+                "184%",
+                "199%",
+                "214%",
+                "243%",
+                "256%",
+                "268%",
+                "295%",
+                "316%",
+                "335%",
+                "353%"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 512122,
+          "name": "Whirling Surge",
+          "descShort": "After casting Ember Sanctuary (Support Skill), periodically gains <span style=\"color:#6A90EB\">Whirlblade</span>.\nWhile <span style=\"color:#6A90EB\">Sanctuary</span> is active, upon gaining <span style=\"color:#6A90EB\">Whirlblade</span>, fires Whirling Hexblade at the Main Trekker's target and applies <span style=\"color:#6A90EB\">Ignis Mark: Sacred Flame</span>.",
+          "descLong": "After casting Ember Sanctuary (Support Skill), periodically gains <span style=\"color:#6A90EB\">Whirlblade</span>, up to 6 stacks.\nWhile <span style=\"color:#6A90EB\">Sanctuary</span> is active, each time Kaede gains <span style=\"color:#6A90EB\">Whirlblade</span>, she fires a Whirling Hexblade from the Main Trekker at their target, dealing <span style=\"color:#0abec5\">&Param1&</span> of ATK as Ignis Skill DMG and applying <span style=\"color:#6A90EB\">Ignis Mark: Sacred Flame</span>.",
+          "icons": [
+            "12101_Potential_22_A"
+          ],
+          "rarity": 3,
+          "build": 1,
+          "type": 2,
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "162%",
+                "187%",
+                "211%",
+                "284%",
+                "307%",
+                "330%",
+                "375%",
+                "395%",
+                "414%",
+                "455%",
+                "487%",
+                "516%",
+                "546%"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 512123,
+          "name": "Ember Combo",
+          "descShort": "For a period of time after casting Ember Sanctuary (Support Skill), Kaede alternates Auto Attacks with Crimson Lunge to assist the Main Trekker's attacks.\nCasting Crimson Lunge increases Kaede's &Param2&.",
+          "descLong": "For a period of time after casting Ember Sanctuary (Support Skill), Kaede assists the Main Trekker's attacks.\nWhile assisting, Kaede alternates the 1st hit of her Auto Attack and Crimson Lunge against enemies.\nEach time Crimson Lunge is cast, increases Kaede's &Param2& by <span style=\"color:#0abec5\">&Param3&</span> for &Param4&s, up to &Param5& stacks.",
+          "icons": [
+            "12101_Potential_23_A"
+          ],
+          "rarity": 3,
+          "build": 2,
+          "type": 2,
+          "params": [
+            {
+              "idx": 2,
+              "values": [
+                "Auto Attack DMG"
+              ]
+            },
+            {
+              "idx": 3,
+              "values": [
+                "10%"
+              ]
+            },
+            {
+              "idx": 4,
+              "values": [
+                "6"
+              ]
+            },
+            {
+              "idx": 5,
+              "values": [
+                "3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 512124,
+          "name": "Scarlet Weave",
+          "descShort": "When casting Crimson Lunge, Kaede deals an additional instance of DMG.\nIncreases Crimson Lunge's &Param2&.",
+          "descLong": "When casting Crimson Lunge, Kaede unleashes an additional Crimson Lunge, dealing <span style=\"color:#0abec5\">&Param1&</span> of ATK as Ignis Auto Attack DMG.\nIncreases Crimson Lunge's &Param2& by <span style=\"color:#0abec5\">&Param3&</span>.",
+          "icons": [
+            "12101_Potential_24_A"
+          ],
+          "rarity": 3,
+          "build": 2,
+          "type": 2,
+          "params": [
+            {
+              "idx": 2,
+              "values": [
+                "Auto Attack Crit Rate"
+              ]
+            },
+            {
+              "idx": 1,
+              "values": [
+                "429%",
+                "493%",
+                "557%",
+                "750%",
+                "810%",
+                "870%",
+                "990%",
+                "1041%",
+                "1093%",
+                "1200%",
+                "1286%",
+                "1363%",
+                "1440%"
+              ]
+            },
+            {
+              "idx": 3,
+              "values": [
+                "20%"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 512125,
+          "name": "Hexblade Overflow",
+          "descShort": "Increases max <span style=\"color:#6A90EB\">Whirlblade</span> stacks. When <span style=\"color:#6A90EB\">Whirlblade</span> reaches 10 stacks, fires an additional Whirling Hexblade.\nWhirling Hexblade increases enemies' &Param2&.",
+          "descLong": "Increases max <span style=\"color:#6A90EB\">Whirlblade</span> stacks to <span style=\"color:#ec6d21\">&Param1&</span>.\nAfter <span style=\"color:#6A90EB\">Whirlblade</span> reaches 10 stacks, each time Whirling Hexblade is fired, 1 additional blade is fired.\nWhen Whirling Hexblade deals DMG, increases enemies' &Param2& by <span style=\"color:#ec6d21\">&Param3&</span> for &Param4&s, up to &Param5& stacks.",
+          "icons": [
+            "12101_Potential_22_A",
+            "Potential_Diamond_B",
+            "Potential_Diamond_A"
+          ],
+          "rarity": 2,
+          "build": 1,
+          "type": 2,
+          "params": [
+            {
+              "idx": 2,
+              "values": [
+                "Ignis DMG Taken",
+                "Ignis DMG Taken",
+                "Ignis DMG Taken",
+                "Ignis DMG Taken",
+                "Ignis DMG Taken",
+                "Ignis DMG Taken",
+                "Ignis DMG Taken",
+                "Ignis DMG Taken",
+                "Ignis DMG Taken"
+              ]
+            },
+            {
+              "idx": 1,
+              "values": [
+                "10",
+                "10",
+                "12",
+                "12",
+                "14",
+                "16",
+                "16",
+                "16",
+                "16"
+              ]
+            },
+            {
+              "idx": 3,
+              "values": [
+                "0.5%",
+                "0.8%",
+                "1.1%",
+                "1.4%",
+                "1.7%",
+                "2%",
+                "2.2%",
+                "2.3%",
+                "2.5%"
+              ]
+            },
+            {
+              "idx": 4,
+              "values": [
+                "3"
+              ]
+            },
+            {
+              "idx": 5,
+              "values": [
+                "12"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 512126,
+          "name": "Amplified Spin",
+          "descShort": "Gaining <span style=\"color:#6A90EB\">Whirlblade</span> increases Spark Wheel and Whirling Hexblade's &Param1&.\nWhen <span style=\"color:#6A90EB\">Whirlblade</span> reaches 10 stacks, Whirling Hexblade increases enemies' &Param3&.",
+          "descLong": "After gaining <span style=\"color:#6A90EB\">Whirlblade</span>, increases Spark Wheel and Whirling Hexblade's &Param1& by <span style=\"color:#ec6d21\">&Param2&</span>.\nWhen <span style=\"color:#6A90EB\">Whirlblade</span> reaches 10 stacks, Whirling Hexblade increases enemies' &Param3& by <span style=\"color:#ec6d21\">&Param4&</span> for &Param5&s, up to &Param6& stacks.",
+          "icons": [
+            "12101_Potential_22_A",
+            "Potential_Triangle_B",
+            "Potential_Triangle_A"
+          ],
+          "rarity": 1,
+          "build": 1,
+          "type": 2,
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "Skill Crit Rate",
+                "Skill Crit Rate",
+                "Skill Crit Rate",
+                "Skill Crit Rate",
+                "Skill Crit Rate",
+                "Skill Crit Rate",
+                "Skill Crit Rate",
+                "Skill Crit Rate",
+                "Skill Crit Rate"
+              ]
+            },
+            {
+              "idx": 3,
+              "values": [
+                "Ignis DMG Taken",
+                "Ignis DMG Taken",
+                "Ignis DMG Taken",
+                "Ignis DMG Taken",
+                "Ignis DMG Taken",
+                "Ignis DMG Taken",
+                "Ignis DMG Taken",
+                "Ignis DMG Taken",
+                "Ignis DMG Taken"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "5%",
+                "8%",
+                "11%",
+                "14%",
+                "17%",
+                "20%",
+                "20%",
+                "20%",
+                "20%"
+              ]
+            },
+            {
+              "idx": 4,
+              "values": [
+                "0.7%",
+                "1.2%",
+                "1.6%",
+                "2.1%",
+                "2.5%",
+                "3%",
+                "3.4%",
+                "3.7%",
+                "4%"
+              ]
+            },
+            {
+              "idx": 5,
+              "values": [
+                "3"
+              ]
+            },
+            {
+              "idx": 6,
+              "values": [
+                "12"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 512127,
+          "name": "Whirl Resonance",
+          "descShort": "When <span style=\"color:#6A90EB\">Whirlblade</span> reaches 10 stacks, increases Kaede's &Param1&.\nWhen Kaede is off the field, after the Main Trekker triggers <span style=\"color:#6A90EB\">Ignis Mark</span> and generates <span style=\"color:#6A90EB\">Conflagration</span>, increases the squad's &Param4&.",
+          "descLong": "When <span style=\"color:#6A90EB\">Whirlblade</span> reaches 10 stacks, increases Kaede's &Param1& by <span style=\"color:#ec6d21\">&Param2&</span> for &Param3&s.\nWhen Kaede is off the field, after the Main Trekker triggers <span style=\"color:#6A90EB\">Ignis Mark</span> and generates <span style=\"color:#6A90EB\">Conflagration</span>, increases the squad's &Param4& by <span style=\"color:#ec6d21\">&Param5&</span> for &Param6&s.",
+          "icons": [
+            "Common_Potential_14_A",
+            "Potential_Round_B",
+            "Potential_Round_A"
+          ],
+          "rarity": 1,
+          "build": 1,
+          "type": 2,
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "ATK",
+                "ATK",
+                "ATK",
+                "ATK",
+                "ATK",
+                "ATK",
+                "ATK",
+                "ATK",
+                "ATK"
+              ]
+            },
+            {
+              "idx": 4,
+              "values": [
+                "Skill Crit Rate",
+                "Skill Crit Rate",
+                "Skill Crit Rate",
+                "Skill Crit Rate",
+                "Skill Crit Rate",
+                "Skill Crit Rate",
+                "Skill Crit Rate",
+                "Skill Crit Rate",
+                "Skill Crit Rate"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "15%",
+                "24%",
+                "33%",
+                "42%",
+                "51%",
+                "60%",
+                "66%",
+                "70.5%",
+                "75%"
+              ]
+            },
+            {
+              "idx": 3,
+              "values": [
+                "8"
+              ]
+            },
+            {
+              "idx": 5,
+              "values": [
+                "7.5%",
+                "12%",
+                "16.5%",
+                "21%",
+                "25.5%",
+                "30%",
+                "30%",
+                "30%",
+                "30%"
+              ]
+            },
+            {
+              "idx": 6,
+              "values": [
+                "4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 512128,
+          "name": "Crimson Riposte",
+          "descShort": "After the Main Trekker triggers <span style=\"color:#6A90EB\">Ignis Mark</span>, enhances Kaede's Crimson Lunge.\nIncreases Crimson Lunge's &Param1& and increases enemies' &Param3&.",
+          "descLong": "Within 15s after the Main Trekker triggers <span style=\"color:#6A90EB\">Ignis Mark</span>, Kaede's next Crimson Lunge is cast twice in a row.\nIncreases the &Param1& of Kaede's Crimson Lunge by <span style=\"color:#ec6d21\">&Param2&</span>. When Crimson Lunge deals DMG, increases enemies' &Param3& by <span style=\"color:#ec6d21\">&Param4&</span> for &Param5&s, up to &Param6& stacks.",
+          "icons": [
+            "12101_Potential_24_A",
+            "Potential_Diamond_B",
+            "Potential_Diamond_A"
+          ],
+          "rarity": 2,
+          "build": 2,
+          "type": 2,
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "Crit DMG",
+                "Crit DMG",
+                "Crit DMG",
+                "Crit DMG",
+                "Crit DMG",
+                "Crit DMG",
+                "Crit DMG",
+                "Crit DMG",
+                "Crit DMG"
+              ]
+            },
+            {
+              "idx": 3,
+              "values": [
+                "Ignis DMG Taken",
+                "Ignis DMG Taken",
+                "Ignis DMG Taken",
+                "Ignis DMG Taken",
+                "Ignis DMG Taken",
+                "Ignis DMG Taken",
+                "Ignis DMG Taken",
+                "Ignis DMG Taken",
+                "Ignis DMG Taken"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "7.5%",
+                "12%",
+                "16.5%",
+                "21%",
+                "25.5%",
+                "30%",
+                "30%",
+                "30%",
+                "30%"
+              ]
+            },
+            {
+              "idx": 4,
+              "values": [
+                "1.5%",
+                "2.4%",
+                "3.3%",
+                "4.2%",
+                "5.1%",
+                "6%",
+                "6.6%",
+                "7%",
+                "7.5%"
+              ]
+            },
+            {
+              "idx": 5,
+              "values": [
+                "4"
+              ]
+            },
+            {
+              "idx": 6,
+              "values": [
+                "4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 512129,
+          "name": "Radiant Burst",
+          "descShort": "If there is an Ignis Vanguard Trekker or another Petal Bloom member in the squad, casting Crimson Lunge increases the squad's &Param1&.",
+          "descLong": "If there is an Ignis Vanguard Trekker or another Petal Bloom member in the squad, casting Crimson Lunge increases the squad's &Param1& by <span style=\"color:#ec6d21\">&Param2&</span> for &Param3&s, up to &Param4& stacks.",
+          "icons": [
+            "Common_Potential_15_A",
+            "Potential_Triangle_B",
+            "Potential_Triangle_A"
+          ],
+          "rarity": 1,
+          "build": 2,
+          "type": 2,
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "ATK",
+                "ATK",
+                "ATK",
+                "ATK",
+                "ATK",
+                "ATK",
+                "ATK",
+                "ATK",
+                "ATK"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "5%",
+                "8%",
+                "11%",
+                "14%",
+                "17%",
+                "20%",
+                "22%",
+                "23.5%",
+                "25%"
+              ]
+            },
+            {
+              "idx": 3,
+              "values": [
+                "3"
+              ]
+            },
+            {
+              "idx": 4,
+              "values": [
+                "4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 512130,
+          "name": "Frontline Rally",
+          "descShort": "When Kaede is on the battlefield, after the Main Trekker's Auto Attack lands a crit hit, increases Kaede's &Param1&.\nFor a period of time afterward, Kaede's Auto Attack DMG increases enemies' &Param5&.",
+          "descLong": "When Kaede is on the battlefield, after the Main Trekker's Auto Attack DMG lands a crit hit, increases Kaede's &Param1& by <span style=\"color:#ec6d21\">&Param2&</span> for &Param3&s, up to &Param4& stacks.\nFor the next &Param3&s, Kaede's Auto Attack DMG increases enemies' &Param5& by <span style=\"color:#ec6d21\">&Param6&</span> for &Param7&s, up to &Param8& stacks.",
+          "icons": [
+            "Common_Potential_8_A",
+            "Potential_Round_B",
+            "Potential_Round_A"
+          ],
+          "rarity": 1,
+          "build": 2,
+          "type": 2,
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "Auto Attack DMG",
+                "Auto Attack DMG",
+                "Auto Attack DMG",
+                "Auto Attack DMG",
+                "Auto Attack DMG",
+                "Auto Attack DMG",
+                "Auto Attack DMG",
+                "Auto Attack DMG",
+                "Auto Attack DMG"
+              ]
+            },
+            {
+              "idx": 5,
+              "values": [
+                "Ignis DMG Taken",
+                "Ignis DMG Taken",
+                "Ignis DMG Taken",
+                "Ignis DMG Taken",
+                "Ignis DMG Taken",
+                "Ignis DMG Taken",
+                "Ignis DMG Taken",
+                "Ignis DMG Taken",
+                "Ignis DMG Taken"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "3.1%",
+                "5%",
+                "6.8%",
+                "8.7%",
+                "10.6%",
+                "12.5%",
+                "13.7%",
+                "14.6%",
+                "15.6%"
+              ]
+            },
+            {
+              "idx": 3,
+              "values": [
+                "8"
+              ]
+            },
+            {
+              "idx": 4,
+              "values": [
+                "4"
+              ]
+            },
+            {
+              "idx": 6,
+              "values": [
+                "0.7%",
+                "1.2%",
+                "1.6%",
+                "2.1%",
+                "2.5%",
+                "3%",
+                "3.4%",
+                "3.8%",
+                "4%"
+              ]
+            },
+            {
+              "idx": 7,
+              "values": [
+                "2"
+              ]
+            },
+            {
+              "idx": 8,
+              "values": [
+                "12"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 512131,
+          "name": "Sisterly Encouragement",
+          "descShort": "When the squad consists only of Ignis Trekkers or Petal Bloom members, increases the squad's &Param1& and further increases Versatile and Support Trekkers' &Param3&.",
+          "descLong": "When the squad consists only of Ignis Trekkers or Petal Bloom members, increases the squad's &Param1& by <span style=\"color:#ec6d21\">&Param2&</span> and further increases Versatile and Support Trekkers' &Param3& by <span style=\"color:#ec6d21\">&Param4&</span>.",
+          "icons": [
+            "Common_Potential_15_A",
+            "Potential_Diamond_B",
+            "Potential_Diamond_A"
+          ],
+          "rarity": 2,
+          "build": 3,
+          "type": 2,
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "Crit DMG",
+                "Crit DMG",
+                "Crit DMG",
+                "Crit DMG",
+                "Crit DMG",
+                "Crit DMG",
+                "Crit DMG",
+                "Crit DMG",
+                "Crit DMG"
+              ]
+            },
+            {
+              "idx": 3,
+              "values": [
+                "Crit Rate",
+                "Crit Rate",
+                "Crit Rate",
+                "Crit Rate",
+                "Crit Rate",
+                "Crit Rate",
+                "Crit Rate",
+                "Crit Rate",
+                "Crit Rate"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "15%",
+                "24%",
+                "33%",
+                "42%",
+                "51%",
+                "60%",
+                "66%",
+                "70.5%",
+                "75%"
+              ]
+            },
+            {
+              "idx": 4,
+              "values": [
+                "7.5%",
+                "12%",
+                "16.5%",
+                "21%",
+                "25.5%",
+                "30%",
+                "30%",
+                "30%",
+                "30%"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 512132,
+          "name": "Sisterly Sanctuary",
+          "descShort": "When the Main Trekker takes DMG, grants them a Shield.",
+          "descLong": "When the Main Trekker takes DMG, immediately grants them a shield equal to <span style=\"color:#ec6d21\">&Param1&</span> of Kaede's Max Base HP for &Param2&s. This effect can be triggered once every 12s.",
+          "icons": [
+            "Common_Potential_25_A",
+            "Potential_Triangle_B",
+            "Potential_Triangle_A"
+          ],
+          "rarity": 1,
+          "build": 3,
+          "type": 2,
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "3.7%",
+                "6%",
+                "8.2%",
+                "10.5%",
+                "12.7%",
+                "15%",
+                "16%",
+                "17%",
+                "18%"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "6",
+                "6",
+                "6",
+                "6",
+                "6",
+                "6",
+                "6",
+                "6",
+                "6"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 512133,
+          "name": "Maplewoods Aflame",
+          "descShort": "After any Ignis Trekker in the squad triggers <span style=\"color:#6A90EB\">Ignis Mark</span>, increases Kaede's &Param1&.",
+          "descLong": "After any Ignis Trekker in the squad triggers <span style=\"color:#6A90EB\">Ignis Mark</span>, increases Kaede's &Param1& by <span style=\"color:#ec6d21\">&Param2&</span> for &Param3&s, stacking up to &Param4& times.",
+          "icons": [
+            "Common_Potential_11_A",
+            "Potential_Round_B",
+            "Potential_Round_A"
+          ],
+          "rarity": 1,
+          "build": 3,
+          "type": 2,
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "ATK",
+                "ATK",
+                "ATK",
+                "ATK",
+                "ATK",
+                "ATK",
+                "ATK",
+                "ATK",
+                "ATK"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "2.5%",
+                "4%",
+                "5.5%",
+                "7%",
+                "8.5%",
+                "10%",
+                "11%",
+                "11.7%",
+                "12.5%"
+              ]
+            },
+            {
+              "idx": 3,
+              "values": [
+                "10"
+              ]
+            },
+            {
+              "idx": 4,
+              "values": [
+                "6"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 512141,
+          "name": "Wheelspin: Unleashed",
+          "descShort": "Casting Wheelspin Wildfire (Ultimate) increases Kaede's &Param1&.",
+          "descLong": "Casting Wheelspin Wildfire (Ultimate) increases Kaede's &Param1& by <span style=\"color:#ec6d21\">&Param2&</span> for &Param3&s.",
+          "icons": [
+            "Common_Potential_11_A",
+            "Potential_Diamond_B",
+            "Potential_Diamond_A"
+          ],
+          "rarity": 1,
+          "build": 3,
+          "type": 3,
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "Ultimate DMG",
+                "Ultimate DMG",
+                "Ultimate DMG",
+                "Ultimate DMG",
+                "Ultimate DMG",
+                "Ultimate DMG",
+                "Ultimate DMG",
+                "Ultimate DMG",
+                "Ultimate DMG"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "15%",
+                "24%",
+                "33%",
+                "42%",
+                "51%",
+                "60%",
+                "66%",
+                "70.5%",
+                "75%"
+              ]
+            },
+            {
+              "idx": 3,
+              "values": [
+                "10"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 512142,
+          "name": "Wheelspin: Stillness",
+          "descShort": "When Wheelspin Wildfire (Ultimate) deals DMG, reduces enemies' &Param1&.",
+          "descLong": "When Wheelspin Wildfire (Ultimate) deals DMG, reduces enemies' &Param1& by <span style=\"color:#ec6d21\">&Param2&</span> for &Param3&s.",
+          "icons": [
+            "Common_Potential_8_A",
+            "Potential_Triangle_B",
+            "Potential_Triangle_A"
+          ],
+          "rarity": 1,
+          "build": 3,
+          "type": 3,
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "ATK",
+                "ATK",
+                "ATK",
+                "ATK",
+                "ATK",
+                "ATK",
+                "ATK",
+                "ATK",
+                "ATK"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "-6%",
+                "-9.6%",
+                "-13.2%",
+                "-16.8%",
+                "-20.4%",
+                "-24%",
+                "-26.4%",
+                "-28.2%",
+                "-30%"
+              ]
+            },
+            {
+              "idx": 3,
+              "values": [
+                "5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 512143,
+          "name": "Wheelspin: Blade Renewal",
+          "descShort": "While Wheelspin Wildfire (Ultimate) is active, periodically fires Wheelblades at random enemies.",
+          "descLong": "While Wheelspin Wildfire (Ultimate) is active, fires 4 Wheelblades at random enemies every 2s, dealing <span style=\"color:#ec6d21\">&Param1&</span> of ATK as Ignis Ultimate DMG.",
+          "icons": [
+            "12101_Potential_41_A",
+            "Potential_Round_B",
+            "Potential_Round_A"
+          ],
+          "rarity": 1,
+          "build": 3,
+          "type": 3,
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "30%",
+                "48%",
+                "66%",
+                "84%",
+                "102%",
+                "120%",
+                "132%",
+                "141%",
+                "150%",
+                "0%",
+                "0%",
+                "0%",
+                "0%"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": 123,
       "name": "Ann",
       "class": 3,
@@ -19726,7 +21325,7 @@
           "id": 512508,
           "name": "Frost Gift",
           "descShort": "The Main Skill has a chance to trigger <span style=\"color:#6A90EB\">Shattered Ice</span> or increase the DMG dealt.",
-          "descLong": "When &Param10& (Main Skill) deals DMG to a normal target with <span style=\"color:#6A90EB\">Frozen</span>, there is a &Param1& chance to trigger <span style=\"color:#6A90EB\">Shattered Ice</span>.\nWhen dealing DMG to an elite or boss target with <span style=\"color:#6A90EB\">Chill</span>/<span style=\"color:#6A90EB\">Frozen</span>, there is a &Param1& chance to increase the DMG dealt by <span style=\"color:#ec6d21\">&Param2&</span>.",
+          "descLong": "When &Param10& (Main Skill) deals DMG to a normal target with <span style=\"color:#6A90EB\">Frozen</span>, there is a &Param1& chance to trigger <span style=\"color:#6A90EB\">Shattered Ice</span>.\nWhen &Param10& (Main Skill) deals DMG to an elite or boss target with <span style=\"color:#6A90EB\">Chill</span>/<span style=\"color:#6A90EB\">Frozen</span>, there is a &Param1& chance to increase the DMG dealt by <span style=\"color:#ec6d21\">&Param2&</span>.",
           "icons": [
             "12501_Potential_03_A",
             "Potential_Diamond_B",
@@ -26787,8 +28386,8 @@
         {
           "id": 513328,
           "name": "Flower Formation: Convergence",
-          "descShort": "Increases Flower Formation's &Param1&. When there are 2 or more targets caught in Flower Formation, increases its DMG.",
-          "descLong": "Increases Flower Formation's &Param1& by <span style=\"color:#ec6d21\">&Param2&</span>. When there are 2 or more targets caught in Flower Formation, additionally increases its DMG by <span style=\"color:#ec6d21\">&Param4&</span>.",
+          "descShort": "Increases Flower Formation's &Param1&. When there are more than 2 targets caught in Flower Formation, increases its DMG.",
+          "descLong": "Increases Flower Formation's &Param1& by <span style=\"color:#ec6d21\">&Param2&</span>. When there are more than 2 targets caught in Flower Formation, additionally increases its DMG by <span style=\"color:#ec6d21\">&Param4&</span>.",
           "icons": [
             "13301_Potential_23_A",
             "Potential_Diamond_B",
@@ -30511,7 +32110,7 @@
           "id": 513721,
           "name": "Chain Detonation",
           "descShort": "Increases the Support Skill's &Param1& and the number of explosions.",
-          "descLong": "Increases the &Param1& of jump slam explosions from Armed Assault (Support Skill) by <span style=\"color:#0abec5\">&Param2&</span>. Increases the number of explosions of each jump slam by 1. Resets when the Support Skill ends.",
+          "descLong": "Increases the &Param1& of jump slam explosions from Armed Assault (Support Skill) by <span style=\"color:#0abec5\">&Param2&</span>. Each jump slam triggers 1 more explosion than the last. Resets when the Support Skill ends.",
           "icons": [
             "13701_Potential_21_A"
           ],
@@ -44339,8 +45938,8 @@
         {
           "id": 515027,
           "name": "Radiant Ascent",
-          "descShort": "Thunder Domain can knock targets into the air. Also increases its DMG to airborne targets.",
-          "descLong": "Thunder Domain can knock targets into the air. Also increases its Skill DMG to airborne targets by <span style=\"color:#ec6d21\">&Param2&</span>.",
+          "descShort": "Thunder Domain can knock targets into the air. Also increases its DMG to targets lost control.",
+          "descLong": "Thunder Domain can knock targets into the air. Also increases its Skill DMG to targets lost control by <span style=\"color:#ec6d21\">&Param2&</span>.",
           "icons": [
             "15001_Potential_21_A",
             "Potential_Round_B",
@@ -50175,7 +51774,7 @@
           "id": 515833,
           "name": "Fairy Tale Rule",
           "descShort": "When the squad contains only Ignis Trekkers, Gift Box Shell increases the target's &Param1& upon dealing DMG to the target.",
-          "descLong": "When the squad contains only Ignis characters, Gift Box Shell increases the target's &Param1& by <span style=\"color:#ec6d21\">&Param2&</span> for &Param3&s upon dealing DMG to the target.",
+          "descLong": "When the squad contains only Ignis Trekkers, Gift Box Shell increases the target's &Param1& by <span style=\"color:#ec6d21\">&Param2&</span> for &Param3&s upon dealing DMG to the target.",
           "icons": [
             "Common_Potential_15_A",
             "Potential_Round_B",
@@ -53862,7 +55461,7 @@
           "id": 516121,
           "name": "Tactical Co-Draw",
           "descShort": "Extends Observation Point duration. Up to 2 Observation Points can be present at the same time. Reduces Tactical Mapping's attack interval. When Tactical Mapping deals DMG, increases the target's &Param1&.",
-          "descLong": "Extends Observation Point duration by 10s. Up to 2 Observation Points can be present at the same time. Reduces Tactical Mapping's DMG dealing Interval and it can deal damage to the same target at most once per second. In an all-Terra squad, when Tactical Mapping deals DMG, increases the target's &Param1& by <span style=\"color:#0abec5\">&Param2&</span> for &Param3&s, stacking up to &Param4& times.",
+          "descLong": "Extends Observation Point duration by 10s, letting you have up to 2 active points at once. Reduces Tactical Mapping's attack interval, dealing DMG to the same target at most once every 1s. In an all-Terra squad, Tactical Mapping DMG increases the target's &Param1& by <span style=\"color:#0abec5\">&Param2&</span> for &Param3&s, up to &Param4& stacks.",
           "icons": [
             "16101_Potential_21_A"
           ],
@@ -54102,7 +55701,7 @@
           "id": 516127,
           "name": "Ascending Draw Zone",
           "descShort": "Each time Leafia casts her Support skill, Observation Points tier up 2 times. Increases Tactical Mapping's &Param1&.",
-          "descLong": "Each time Leafia casts Area Plotting (Support Skill), Observation Points tier up 2 times when tiering up. When Tactical Mapping deals DMG, increases its &Param1& by <span style=\"color:#ec6d21\">&Param2&</span> for &Param3&s, stacking up to &Param4& times.",
+          "descLong": "Each time Leafia casts Area Plotting (Support Skill), Observation Points tier up 2 times at once. Tactical Mapping DMG increases its &Param1& by <span style=\"color:#ec6d21\">&Param2&</span> for &Param3&s, up to &Param4& stacks.",
           "icons": [
             "16101_Potential_27_A",
             "Potential_Round_B",
@@ -57722,7 +59321,7 @@
       "skills": [
         {
           "name": "Aromatic Steam",
-          "desc": "Increases the Skill DMG of Aqua Trekkers in the squad by <span style=\"color:#ec6d21\">&Param1&</span>.\nIf the main Trekker's HP is above &Param2&, increases the DMG of this hit by <span style=\"color:#ec6d21\">&Param3&</span>.",
+          "desc": "Increases the Skill DMG of Aqua Trekkers in the squad by <span style=\"color:#ec6d21\">&Param1&</span>.\nWhen any Aqua Trekker deals Skill DMG, if the Main Trekker's HP is above &Param2&, increases the DMG of this hit by <span style=\"color:#ec6d21\">&Param3&</span>.",
           "params": [
             {
               "idx": 1,
@@ -62300,7 +63899,7 @@
       "skills": [
         {
           "name": "Fireworks",
-          "desc": "The main Ignis Trekker gains &Param1& stacks of Explosive Flame after casting a skill. Each stack increases Auto Attack DMG by <span style=\"color:#ec6d21\">&Param2&</span>, stacking up to &Param3& times. Each ammo used by the main Ignis Trekker grants one additional stack.\nWhen Explosive Flame is at max stacks, increases the main Ignis Trekker's Ignis Auto Attack DMG to targets by <span style=\"color:#ec6d21\">&Param4&</span> for &Param5&s. All Explosive Flame stacks are removed after &Param6&s.",
+          "desc": "The Main Ignis Trekker gains &Param1& stacks of Explosive Flame after casting a skill. Each stack increases Auto Attack DMG by <span style=\"color:#ec6d21\">&Param2&</span>, stacking up to &Param3& times. Each ammo used by the Main Ignis Trekker grants one additional stack.\nWhen Explosive Flame is at max stacks, the Main Ignis Trekker's Auto Attack DMG inflicts the following on the target: increases Ignis Auto Attack DMG taken by <span style=\"color:#ec6d21\">&Param4&</span> for &Param5&s. All Explosive Flame stacks are removed after &Param6&s.",
           "params": [
             {
               "idx": 1,
@@ -64968,7 +66567,7 @@
         },
         {
           "name": "Buried Past",
-          "desc": "When the target is killed, if the main Trekker is inflicted with Boulder, increases Terra squadmates' ATK by <span style=\"color:#ec6d21\">&Param1&</span> for &Param2&s, stacking up to &Param3& times.",
+          "desc": "When the target is eliminated, if the Main Trekker is inflicted with Boulder, increases Terra squadmates' Skill DMG by <span style=\"color:#ec6d21\">&Param1&</span> for &Param2&s, stacking up to &Param3& times.",
           "params": [
             {
               "idx": 1,
@@ -65086,7 +66685,7 @@
         },
         {
           "name": "Iron Love Embrace",
-          "desc": "Increases Terra Trekkers' ATK by <span style=\"color:#ec6d21\">&Param1&</span>.\nWhen any Terra Trekker deals Skill DMG, if a support Terra Trekker is on the battlefield, increases the Skill DMG by <span style=\"color:#ec6d21\">&Param2&</span>.",
+          "desc": "Increases Terra Trekkers' ATK by <span style=\"color:#ec6d21\">&Param1&</span>.\nWhen any Terra Trekker deals Skill DMG, if a Support Terra Trekker is on the battlefield, increases this Skill DMG by <span style=\"color:#ec6d21\">&Param2&</span>.",
           "params": [
             {
               "idx": 1,
@@ -66483,7 +68082,7 @@
         },
         {
           "name": "Blossom's Requiring",
-          "desc": "After the main Terra Trekker deals DMG to targets inflicted with Spring Blossom &Param1& times, increases Terra squadmates' Skill DMG by <span style=\"color:#ec6d21\">&Param2&</span> for &Param3&s.",
+          "desc": "After the Main Terra Trekker deals Skill DMG to targets inflicted with Spring Blossom &Param1& times, increases Terra squadmates' Skill DMG by <span style=\"color:#ec6d21\">&Param2&</span> for &Param3&s.",
           "params": [
             {
               "idx": 1,
@@ -66660,7 +68259,7 @@
         },
         {
           "name": "Lunar Mirage",
-          "desc": "When an Umbra Versatile Trekker deals Ultimate DMG to a target with max stacks of Dark Sakura, the Main Umbra Trekker gains Flower Feast for &Param1&s.\nWhen the Main Umbra Trekker with Flower Feast triggers a mark that inflicts <span style=\"color:#6A90EB\">Dark Burn</span>, increases own Skill Crit Rate by <span style=\"color:#ec6d21\">&Param2&</span> for &Param3&s.\nWhen the Main Umbra Trekker with Flower Feast triggers a mark to activate the effects of <span style=\"color:#6A90EB\">Dark Shackles</span>, increases own Auto Attack Crit DMG by <span style=\"color:#ec6d21\">&Param4&</span> for &Param5&s.",
+          "desc": "When an Umbra Versatile Trekker deals Ultimate DMG to a target with max stacks of Dark Sakura, the Main Umbra Trekker gains Flower Feast for &Param1&s.\nWhen the Main Umbra Trekker with Flower Feast triggers a mark that inflicts <span style=\"color:#6A90EB\">Dark Burn</span>, increases own Skill Crit Rate by <span style=\"color:#ec6d21\">&Param2&</span> for &Param3&s.\nWhen the Main Umbra Trekker with Flower Feast triggers a mark that inflicts <span style=\"color:#6A90EB\">Dark Shackles</span>, increases own Skill Crit DMG by <span style=\"color:#ec6d21\">&Param4&</span> for &Param5&s.",
           "params": [
             {
               "idx": 1,
@@ -70392,6 +71991,381 @@
         }
       ],
       "bg": 4069
+    },
+    {
+      "id": 214070,
+      "name": "Labor of Love",
+      "desc": "Clamorous construction sites, bustling kitchens,\ncrowded storefronts, and hazy, tipsy dreams...\nThose sweat-drenched days feel like a lifetime ago.\nThe two little shadows behind her are now remarkable Trekkers.\nBeneath their roof, a new family member has a home.\nLooking back, she simply says:\n\"Their smiles are all the happiness I need.\nWorking myself to the bone for those I love...\nThat's what makes it a labor of love.\"",
+      "element": 2,
+      "rarity": 1,
+      "skills": [
+        {
+          "name": "Labor of Love",
+          "desc": "When the Main Trekker gains a Shield, Ignis Versatile Trekkers gain Mapleflame: increases Ignis DMG by <span style=\"color:#ec6d21\">&Param1&</span> for &Param2&s.\nWhen a Trekker with Mapleflame deals Skill DMG, increases the target's Ignis Skill DMG Taken by <span style=\"color:#ec6d21\">&Param3&</span> and Ignis Auto Attack DMG Taken by <span style=\"color:#ec6d21\">&Param4&</span> for &Param5&s.",
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "30%",
+                "36%",
+                "42%",
+                "48%",
+                "54%",
+                "60%"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "15",
+                "15",
+                "15",
+                "15",
+                "15",
+                "15"
+              ]
+            },
+            {
+              "idx": 3,
+              "values": [
+                "15%",
+                "18%",
+                "21%",
+                "24%",
+                "27%",
+                "30%"
+              ]
+            },
+            {
+              "idx": 4,
+              "values": [
+                "10%",
+                "12%",
+                "14%",
+                "16%",
+                "18%",
+                "20%"
+              ]
+            },
+            {
+              "idx": 5,
+              "values": [
+                "6",
+                "6",
+                "6",
+                "6",
+                "6",
+                "6"
+              ]
+            }
+          ],
+          "notes": []
+        },
+        {
+          "name": "Maple Waltz",
+          "desc": "Increases the squad's Ignis DMG by <span style=\"color:#ec6d21\">&Param1&</span>.\nAfter an Ignis Versatile Trekker deals Skill DMG, increases Skill Crit DMG of Ignis Trekkers and Petal Bloom members in the squad by <span style=\"color:#ec6d21\">&Param2&</span> for &Param3&s.\nAfter an Ignis Versatile Trekker deals Auto Attack DMG, increases Auto Attack Crit DMG of Ignis Trekkers and Petal Bloom members in the squad by <span style=\"color:#ec6d21\">&Param4&</span> for &Param5&s.",
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "4%",
+                "8%",
+                "12%",
+                "16%",
+                "20%"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "15%",
+                "20%",
+                "25%",
+                "30%",
+                "35%"
+              ]
+            },
+            {
+              "idx": 3,
+              "values": [
+                "5",
+                "5",
+                "5",
+                "5",
+                "5"
+              ]
+            },
+            {
+              "idx": 4,
+              "values": [
+                "15%",
+                "20%",
+                "25%",
+                "30%",
+                "35%"
+              ]
+            },
+            {
+              "idx": 5,
+              "values": [
+                "5",
+                "5",
+                "5",
+                "5",
+                "5"
+              ]
+            }
+          ],
+          "notes": [
+            {
+              "id": 90011,
+              "values": [
+                10,
+                25,
+                40,
+                55,
+                70
+              ]
+            },
+            {
+              "id": 90019,
+              "values": [
+                10,
+                25,
+                40,
+                55,
+                70
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Tapestry of Flame",
+          "desc": "When a Versatile Trekker gains Mapleflame, increases Auto Attack and Skill DMG of Ignis Trekkers and Petal Bloom members in the squad by <span style=\"color:#ec6d21\">&Param1&</span> for &Param2&s.",
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "9%",
+                "18%",
+                "27%",
+                "36%",
+                "45%"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "15",
+                "15",
+                "15",
+                "15",
+                "15"
+              ]
+            }
+          ],
+          "notes": [
+            {
+              "id": 90011,
+              "values": [
+                15,
+                30,
+                45,
+                60,
+                75
+              ]
+            },
+            {
+              "id": 90012,
+              "values": [
+                15,
+                30,
+                45,
+                60,
+                75
+              ]
+            },
+            {
+              "id": 90019,
+              "values": [
+                15,
+                30,
+                45,
+                60,
+                75
+              ]
+            }
+          ]
+        }
+      ],
+      "bg": 4070
+    },
+    {
+      "id": 214071,
+      "name": "Welcome Back",
+      "desc": "It was only the second before pushing open the doors to the Trekkers' House,\nwhen Kaede realized the only thing she had actually missed this whole time\nwas that familiar—\n\"Welcome home.\"",
+      "element": 2,
+      "rarity": 1,
+      "skills": [
+        {
+          "name": "Welcome Home",
+          "desc": "When the Main Trekker gains a Shield, Ignis Versatile Trekkers gain Hearthfire: increases ATK by <span style=\"color:#ec6d21\">&Param1&</span> for &Param2&s.\nWhen a Trekker with Hearthfire deals Auto Attack DMG, increases the Ignis Main Trekker's Skill DMG by <span style=\"color:#ec6d21\">&Param3&</span> for &Param4&s.",
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "6%",
+                "7.2%",
+                "8.4%",
+                "9.6%",
+                "10.8%",
+                "12%"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "15",
+                "15",
+                "15",
+                "15",
+                "15",
+                "15"
+              ]
+            },
+            {
+              "idx": 3,
+              "values": [
+                "7.5%",
+                "9%",
+                "10.5%",
+                "12%",
+                "13.5%",
+                "15%"
+              ]
+            },
+            {
+              "idx": 4,
+              "values": [
+                "15",
+                "15",
+                "15",
+                "15",
+                "15",
+                "15"
+              ]
+            }
+          ],
+          "notes": []
+        },
+        {
+          "name": "Kindled as One",
+          "desc": "Increases ATK of Ignis Trekkers and Petal Bloom members in the squad by <span style=\"color:#ec6d21\">&Param1&</span>.\nHearthfire gains an additional effect: increases Auto Attack DMG by <span style=\"color:#ec6d21\">&Param2&</span>.",
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "2%",
+                "4%",
+                "6%",
+                "8%",
+                "10%"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "3%",
+                "6%",
+                "9%",
+                "12%",
+                "15%"
+              ]
+            }
+          ],
+          "notes": [
+            {
+              "id": 90013,
+              "values": [
+                10,
+                25,
+                40,
+                55,
+                70
+              ]
+            },
+            {
+              "id": 90019,
+              "values": [
+                10,
+                25,
+                40,
+                55,
+                70
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Guiding Hearthlight",
+          "desc": "When a Versatile Trekker gains Hearthfire, increases Skill DMG of Ignis Trekkers and Petal Bloom members in the squad by <span style=\"color:#ec6d21\">&Param1&</span> for &Param2&s.",
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "5%",
+                "10%",
+                "15%",
+                "20%",
+                "25%"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "15",
+                "15",
+                "15",
+                "15",
+                "15"
+              ]
+            }
+          ],
+          "notes": [
+            {
+              "id": 90011,
+              "values": [
+                15,
+                30,
+                45,
+                60,
+                75
+              ]
+            },
+            {
+              "id": 90016,
+              "values": [
+                15,
+                30,
+                45,
+                60,
+                75
+              ]
+            },
+            {
+              "id": 90019,
+              "values": [
+                15,
+                30,
+                45,
+                60,
+                75
+              ]
+            }
+          ]
+        }
+      ],
+      "bg": 4071
     }
   ]
 }

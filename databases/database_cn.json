@@ -18154,6 +18154,1605 @@
       ]
     },
     {
+      "id": 121,
+      "name": "枫",
+      "class": 2,
+      "element": 2,
+      "rarity": 1,
+      "mainBuild1Name": "枫主控流派1",
+      "mainBuild1Desc": "强化盾牌，提升其攻击频率，以发射更多「回旋魔刃」的流派。",
+      "mainBuild2Name": "枫主控流派2",
+      "mainBuild2Desc": "强化「炽红斩」，提升其攻击频率的流派。",
+      "supportBuild1Name": "枫援护流派1",
+      "supportBuild1Desc": "强化盾牌以发射更多「回旋魔刃」，并借此强化自身的流派。",
+      "supportBuild2Name": "枫援护流派2",
+      "supportBuild2Desc": "延长驻场时间，借助主控角色触发印记，联动触发更多「飞红刺」的流派。",
+      "potentials": [
+        {
+          "id": 512101,
+          "name": "碎红回旋",
+          "descShort": "主控技「红叶重击」的盾击打出1枚子弹。子弹分裂后产生「回旋魔刃」攻击敌人。",
+          "descLong": "主控技「红叶重击」的盾击造成伤害时，会产生1枚可以分裂的子弹，造成攻击力<span style=\"color:#0abec5\">&Param1&</span>的火系技能伤害。\n这枚子弹会迅速分裂产生2枚「回旋魔刃」攻击当前目标，造成攻击力<span style=\"color:#0abec5\">&Param2&</span>的火系技能伤害。",
+          "icons": [
+            "12101_Potential_01_A"
+          ],
+          "rarity": 3,
+          "build": 1,
+          "type": 1,
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "88%",
+                "101%",
+                "114%",
+                "153%",
+                "166%",
+                "178%",
+                "202%",
+                "213%",
+                "224%",
+                "245%",
+                "263%",
+                "279%",
+                "295%"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "43%",
+                "49%",
+                "56%",
+                "75%",
+                "81%",
+                "87%",
+                "99%",
+                "104%",
+                "109%",
+                "120%",
+                "129%",
+                "136%",
+                "144%"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 512102,
+          "name": "红叶层叠",
+          "descShort": "主控技「红叶重击」的盾击额外造成1次伤害。",
+          "descLong": "主控技「红叶重击」的盾击会额外造成1次攻击力<span style=\"color:#0abec5\">&Param1&</span>的火系技能伤害。\n强化主控技「红叶重击·炽红」的盾击会额外造成1次攻击力<span style=\"color:#0abec5\">&Param2&</span>的火系技能伤害。",
+          "icons": [
+            "12101_Potential_02_A"
+          ],
+          "rarity": 3,
+          "build": 1,
+          "type": 1,
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "104%",
+                "120%",
+                "136%",
+                "183%",
+                "197%",
+                "212%",
+                "241%",
+                "254%",
+                "266%",
+                "293%",
+                "313%",
+                "332%",
+                "351%"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "209%",
+                "240%",
+                "272%",
+                "366%",
+                "395%",
+                "424%",
+                "483%",
+                "508%",
+                "533%",
+                "585%",
+                "627%",
+                "664%",
+                "702%"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 512103,
+          "name": "红叶纷飞",
+          "descShort": "「炽红斩」攻击范围提升，同时造成的伤害提升。「炽红斩」造成伤害时，使后续「炽红斩」的&Param2&提升。",
+          "descLong": "「炽红斩」攻击范围提升，造成攻击力<span style=\"color:#0abec5\">&Param1&</span>的范围火系普攻伤害。\n「炽红斩」造成伤害时，施加「烈焰之痕」，持续&Param4&秒，可叠加&Param5&层。「炽红斩」对附带「烈焰之痕」的敌人造成伤害时，每层「烈焰之痕」使「炽红斩」的&Param2&提升<span style=\"color:#0abec5\">&Param3&</span>。",
+          "icons": [
+            "12101_Potential_03_A"
+          ],
+          "rarity": 3,
+          "build": 2,
+          "type": 1,
+          "params": [
+            {
+              "idx": 2,
+              "values": [
+                "伤害倍率"
+              ]
+            },
+            {
+              "idx": 1,
+              "values": [
+                "225%",
+                "259%",
+                "293%",
+                "394%",
+                "425%",
+                "457%",
+                "520%",
+                "547%",
+                "574%",
+                "630%",
+                "675%",
+                "716%",
+                "756%"
+              ]
+            },
+            {
+              "idx": 4,
+              "values": [
+                "8"
+              ]
+            },
+            {
+              "idx": 5,
+              "values": [
+                "4"
+              ]
+            },
+            {
+              "idx": 3,
+              "values": [
+                "9%"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 512104,
+          "name": "炽红回响",
+          "descShort": "「炽红斩」额外打出1次。获得<span style=\"color:#6A90EB\">炽炎</span>时，枫的&Param1&提升。",
+          "descLong": "枫在施放「炽红斩」时，会额外打出1次。\n获得<span style=\"color:#6A90EB\">炽炎</span>时，枫的&Param1&提升<span style=\"color:#0abec5\">&Param2&</span>，持续&Param3&秒。",
+          "icons": [
+            "12101_Potential_04_A"
+          ],
+          "rarity": 3,
+          "build": 2,
+          "type": 1,
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "普攻伤害"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "20%"
+              ]
+            },
+            {
+              "idx": 3,
+              "values": [
+                "10"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 512105,
+          "name": "魔刃淬火",
+          "descShort": "「回旋魔刃」造成伤害时额外造成一次伤害。",
+          "descLong": "「回旋魔刃」造成伤害时，额外造成一次攻击力<span style=\"color:#ec6d21\">&Param1&</span>的火系技能伤害。",
+          "icons": [
+            "12101_Potential_05_A",
+            "Potential_Diamond_B",
+            "Potential_Diamond_A"
+          ],
+          "rarity": 2,
+          "build": 1,
+          "type": 1,
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "45%",
+                "72%",
+                "99%",
+                "126%",
+                "153%",
+                "180%",
+                "198%",
+                "212%",
+                "225%",
+                "0%",
+                "0%",
+                "0%",
+                "0%"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 512106,
+          "name": "魔刃共鸣",
+          "descShort": "「回旋魔刃」造成伤害时，全队火系角色&Param1&提升。",
+          "descLong": "「回旋魔刃」造成伤害时，全队火系角色&Param1&提升<span style=\"color:#ec6d21\">&Param2&</span>，持续&Param3&秒。",
+          "icons": [
+            "12101_Potential_01_A",
+            "Potential_Triangle_B",
+            "Potential_Triangle_A"
+          ],
+          "rarity": 1,
+          "build": 1,
+          "type": 1,
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "技能伤害",
+                "技能伤害",
+                "技能伤害",
+                "技能伤害",
+                "技能伤害",
+                "技能伤害",
+                "技能伤害",
+                "技能伤害",
+                "技能伤害"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "12%",
+                "19.2%",
+                "26.4%",
+                "33.6%",
+                "40.8%",
+                "48%",
+                "52.8%",
+                "56.4%",
+                "60%"
+              ]
+            },
+            {
+              "idx": 3,
+              "values": [
+                "8"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 512107,
+          "name": "炽热追击",
+          "descShort": "<span style=\"color:#6A90EB\">炽炎</span>持续期间，援护角色造成技能伤害时会触发额外伤害。",
+          "descLong": "<span style=\"color:#6A90EB\">炽炎</span>持续期间，援护角色对敌人造成技能伤害时，枫会对该名敌人造成一次攻击力<span style=\"color:#ec6d21\">&Param1&</span>的火系技能伤害，每1秒最多触发1次。\n该伤害视为「回旋魔刃」造成的伤害。",
+          "icons": [
+            "12101_Potential_05_A",
+            "Potential_Round_B",
+            "Potential_Round_A"
+          ],
+          "rarity": 1,
+          "build": 1,
+          "type": 1,
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "45%",
+                "72%",
+                "99%",
+                "126%",
+                "153%",
+                "180%",
+                "198%",
+                "212%",
+                "226%",
+                "0%",
+                "0%",
+                "0%",
+                "0%"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 512108,
+          "name": "炽红变式",
+          "descShort": "枫的&Param1&提升。<span style=\"color:#6A90EB\">炽炎</span>持续期间枫的普攻获得强化。「炽红斩」可触发<span style=\"color:#6A90EB\">火系印记</span>。",
+          "descLong": "枫的&Param1&提升<span style=\"color:#ec6d21\">&Param2&</span>。\n<span style=\"color:#6A90EB\">炽炎</span>持续期间，枫的普攻第三段会被替换为「炽红斩」，且会在普攻第一段后直接打出。\n「炽红斩」可触发<span style=\"color:#6A90EB\">火系印记</span>，产生「焰华」：造成攻击力<span style=\"color:#fb8037\">&Param3&</span>的范围火系印记伤害，并附加<span style=\"color:#6A90EB\">火蕊</span>。",
+          "icons": [
+            "12101_Potential_03_A",
+            "Potential_Diamond_B",
+            "Potential_Diamond_A"
+          ],
+          "rarity": 2,
+          "build": 2,
+          "type": 1,
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "普攻伤害",
+                "普攻伤害",
+                "普攻伤害",
+                "普攻伤害",
+                "普攻伤害",
+                "普攻伤害",
+                "普攻伤害",
+                "普攻伤害",
+                "普攻伤害"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "15%",
+                "24%",
+                "33%",
+                "42%",
+                "51%",
+                "60%",
+                "66%",
+                "70.5%",
+                "75%"
+              ]
+            },
+            {
+              "idx": 3,
+              "values": [
+                "28%",
+                "36%",
+                "45%",
+                "53%",
+                "61%",
+                "70%",
+                "78%",
+                "86%",
+                "95%",
+                "0%",
+                "0%",
+                "0%",
+                "0%"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 512109,
+          "name": "炽红气势",
+          "descShort": "「炽红斩」对带有<span style=\"color:#6A90EB\">火系印记</span>的敌人造成伤害时，枫的&Param1&提升。",
+          "descLong": "「炽红斩」对带有<span style=\"color:#6A90EB\">火系印记</span>的敌人造成伤害时，枫的&Param1&提升<span style=\"color:#ec6d21\">&Param2&</span>，持续&Param3&秒。",
+          "icons": [
+            "12101_Potential_03_A",
+            "Potential_Triangle_B",
+            "Potential_Triangle_A"
+          ],
+          "rarity": 1,
+          "build": 2,
+          "type": 1,
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "普攻伤害",
+                "普攻伤害",
+                "普攻伤害",
+                "普攻伤害",
+                "普攻伤害",
+                "普攻伤害",
+                "普攻伤害",
+                "普攻伤害",
+                "普攻伤害"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "15%",
+                "24%",
+                "33%",
+                "42%",
+                "51%",
+                "60%",
+                "66%",
+                "70.5%",
+                "75%"
+              ]
+            },
+            {
+              "idx": 3,
+              "values": [
+                "8"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 512110,
+          "name": "层林尽染",
+          "descShort": "枫对精英及以上目标造成的&Param1&提升，「炽红斩」的&Param3&提升。",
+          "descLong": "枫对精英及以上目标造成的&Param1&提升<span style=\"color:#ec6d21\">&Param2&</span>。\n「炽红斩」的&Param3&提升<span style=\"color:#ec6d21\">&Param4&</span>。",
+          "icons": [
+            "12101_Potential_03_A",
+            "Potential_Round_B",
+            "Potential_Round_A"
+          ],
+          "rarity": 1,
+          "build": 2,
+          "type": 1,
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "普攻伤害",
+                "普攻伤害",
+                "普攻伤害",
+                "普攻伤害",
+                "普攻伤害",
+                "普攻伤害",
+                "普攻伤害",
+                "普攻伤害",
+                "普攻伤害"
+              ]
+            },
+            {
+              "idx": 3,
+              "values": [
+                "伤害倍率",
+                "伤害倍率",
+                "伤害倍率",
+                "伤害倍率",
+                "伤害倍率",
+                "伤害倍率",
+                "伤害倍率",
+                "伤害倍率",
+                "伤害倍率"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "5%",
+                "8%",
+                "11%",
+                "14%",
+                "17%",
+                "20%",
+                "22%",
+                "23.5%",
+                "25%"
+              ]
+            },
+            {
+              "idx": 4,
+              "values": [
+                "7.5%",
+                "12%",
+                "16.5%",
+                "21%",
+                "25.5%",
+                "30%",
+                "34%",
+                "37.5%",
+                "40%"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 512111,
+          "name": "姐姐的心愿",
+          "descShort": "队伍中每名角色均为火系角色或「花令旅团」角色时，全队角色&Param1&提升，均衡角色的&Param3&额外提升。",
+          "descLong": "队伍中每名角色均为火系角色或「花令旅团」角色时，全队角色的&Param1&提升<span style=\"color:#ec6d21\">&Param2&</span>，均衡角色的&Param3&额外提升<span style=\"color:#ec6d21\">&Param4&</span>。",
+          "icons": [
+            "Common_Potential_15_A",
+            "Potential_Diamond_B",
+            "Potential_Diamond_A"
+          ],
+          "rarity": 2,
+          "build": 3,
+          "type": 1,
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "攻击",
+                "攻击",
+                "攻击",
+                "攻击",
+                "攻击",
+                "攻击",
+                "攻击",
+                "攻击",
+                "攻击"
+              ]
+            },
+            {
+              "idx": 3,
+              "values": [
+                "攻击",
+                "攻击",
+                "攻击",
+                "攻击",
+                "攻击",
+                "攻击",
+                "攻击",
+                "攻击",
+                "攻击"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "10%",
+                "16%",
+                "22%",
+                "28%",
+                "34%",
+                "40%",
+                "44%",
+                "47%",
+                "50%"
+              ]
+            },
+            {
+              "idx": 4,
+              "values": [
+                "10%",
+                "16%",
+                "22%",
+                "28%",
+                "34%",
+                "40%",
+                "44%",
+                "47%",
+                "50%"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 512112,
+          "name": "姐姐的从容",
+          "descShort": "闪避时，枫的&Param1&提升。",
+          "descLong": "闪避时，枫的&Param1&提升<span style=\"color:#ec6d21\">&Param2&</span>，持续&Param3&秒。",
+          "icons": [
+            "Common_Potential_14_A",
+            "Potential_Triangle_B",
+            "Potential_Triangle_A"
+          ],
+          "rarity": 1,
+          "build": 3,
+          "type": 1,
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "攻击",
+                "攻击",
+                "攻击",
+                "攻击",
+                "攻击",
+                "攻击",
+                "攻击",
+                "攻击",
+                "攻击"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "12%",
+                "19.2%",
+                "26.4%",
+                "33.6%",
+                "40.8%",
+                "48%",
+                "52.8%",
+                "56.4%",
+                "60%"
+              ]
+            },
+            {
+              "idx": 3,
+              "values": [
+                "8"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 512113,
+          "name": "姐姐的守备",
+          "descShort": "枫触发<span style=\"color:#6A90EB\">火系印记</span>时，枫获得护盾。",
+          "descLong": "枫触发<span style=\"color:#6A90EB\">火系印记</span>时，枫获得基础最大生命<span style=\"color:#fb8037\">&Param1&</span>的护盾，持续&Param2&秒。该效果每12秒最多触发1次。",
+          "icons": [
+            "Common_Potential_25_A",
+            "Potential_Round_B",
+            "Potential_Round_A"
+          ],
+          "rarity": 1,
+          "build": 3,
+          "type": 1,
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "3.7%",
+                "6%",
+                "8.2%",
+                "10.5%",
+                "12.7%",
+                "15%",
+                "16%",
+                "17%",
+                "18%"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "6",
+                "6",
+                "6",
+                "6",
+                "6",
+                "6",
+                "6",
+                "6",
+                "6"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 512121,
+          "name": "轮转不息",
+          "descShort": "「火花转轮」造成的伤害提升。<span style=\"color:#6A90EB\">庇护</span>持续期间，「火花转轮」和「回旋魔刃」暴击后获得<span style=\"color:#6A90EB\">旋刃</span>。",
+          "descLong": "「火花转轮」获得强化，造成攻击力<span style=\"color:#0abec5\">&Param1&x4</span>的火系技能伤害。\n<span style=\"color:#6A90EB\">庇护</span>持续期间，「火花转轮」和「回旋魔刃」产生暴击时，枫获得1层<span style=\"color:#6A90EB\">旋刃</span>。\n通过这种方式获得的<span style=\"color:#6A90EB\">旋刃</span>，每0.75秒至多获得1层。",
+          "icons": [
+            "12101_Potential_21_A"
+          ],
+          "rarity": 3,
+          "build": 1,
+          "type": 2,
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "105%",
+                "121%",
+                "137%",
+                "184%",
+                "199%",
+                "214%",
+                "243%",
+                "256%",
+                "268%",
+                "295%",
+                "316%",
+                "335%",
+                "353%"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 512122,
+          "name": "回旋激荡",
+          "descShort": "施放援护技「飞火庇护」后，周期性获得<span style=\"color:#6A90EB\">旋刃</span>。\n<span style=\"color:#6A90EB\">庇护</span>持续期间，获得<span style=\"color:#6A90EB\">旋刃</span>时，发射「回旋魔刃」攻击主控目标，并附加<span style=\"color:#6A90EB\">火系印记：圣焰</span>。",
+          "descLong": "施放援护技「飞火庇护」后，枫每1秒获得1层<span style=\"color:#6A90EB\">旋刃</span>，可获得6层。\n<span style=\"color:#6A90EB\">庇护</span>持续期间，枫每次获得<span style=\"color:#6A90EB\">旋刃</span>时，会从主控角色身上发射一枚「回旋魔刃」攻击主控目标，造成攻击力<span style=\"color:#0abec5\">&Param1&</span>的火系技能伤害，并附加<span style=\"color:#6A90EB\">火系印记：圣焰</span>。",
+          "icons": [
+            "12101_Potential_22_A"
+          ],
+          "rarity": 3,
+          "build": 1,
+          "type": 2,
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "162%",
+                "187%",
+                "211%",
+                "284%",
+                "307%",
+                "330%",
+                "375%",
+                "395%",
+                "414%",
+                "455%",
+                "487%",
+                "516%",
+                "546%"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 512123,
+          "name": "飞火连携",
+          "descShort": "施放援护技「飞火庇护」后一段时间内，枫会交替使用普攻和「飞红刺」协助主控角色进行攻击。\n施放「飞红刺」提升枫的&Param2&。",
+          "descLong": "施放援护技「飞火庇护」后一段时间内，枫会协助主控角色进行攻击。\n处于协助攻击状态下，枫会交替使用普攻一段和「飞红刺」对敌人发起攻击。\n每次施放「飞红刺」时，枫的&Param2&提升<span style=\"color:#0abec5\">&Param3&</span>，持续&Param4&秒，至多叠加&Param5&层。",
+          "icons": [
+            "12101_Potential_23_A"
+          ],
+          "rarity": 3,
+          "build": 2,
+          "type": 2,
+          "params": [
+            {
+              "idx": 2,
+              "values": [
+                "普攻伤害"
+              ]
+            },
+            {
+              "idx": 3,
+              "values": [
+                "10%"
+              ]
+            },
+            {
+              "idx": 4,
+              "values": [
+                "6"
+              ]
+            },
+            {
+              "idx": 5,
+              "values": [
+                "3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 512124,
+          "name": "绯红交错",
+          "descShort": "枫在施放「飞红刺」时，会额外打出1次伤害。\n「飞红刺」的&Param2&提升。",
+          "descLong": "枫在施放「飞红刺」时，会额外打出一道「飞红刺」，造成攻击力<span style=\"color:#0abec5\">&Param1&</span>的火系普攻伤害。\n「飞红刺」的&Param2&提升<span style=\"color:#0abec5\">&Param3&</span>。",
+          "icons": [
+            "12101_Potential_24_A"
+          ],
+          "rarity": 3,
+          "build": 2,
+          "type": 2,
+          "params": [
+            {
+              "idx": 2,
+              "values": [
+                "普攻暴击率"
+              ]
+            },
+            {
+              "idx": 1,
+              "values": [
+                "429%",
+                "493%",
+                "557%",
+                "750%",
+                "810%",
+                "870%",
+                "990%",
+                "1041%",
+                "1093%",
+                "1200%",
+                "1286%",
+                "1363%",
+                "1440%"
+              ]
+            },
+            {
+              "idx": 3,
+              "values": [
+                "20%"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 512125,
+          "name": "魔刃溢出",
+          "descShort": "提升<span style=\"color:#6A90EB\">旋刃</span>层数上限。<span style=\"color:#6A90EB\">旋刃</span>叠加至10层后，发射额外的「回旋魔刃」。\n「回旋魔刃」使敌人&Param2&提升。",
+          "descLong": "<span style=\"color:#6A90EB\">旋刃</span>层数上限提升至<span style=\"color:#ec6d21\">&Param1&</span>层。\n当<span style=\"color:#6A90EB\">旋刃</span>叠加至10层后，每次发射「回旋魔刃」时会额外发射1枚。\n「回旋魔刃」造成伤害时使敌人&Param2&提升<span style=\"color:#ec6d21\">&Param3&</span>，持续&Param4&秒，可叠加&Param5&层。",
+          "icons": [
+            "12101_Potential_22_A",
+            "Potential_Diamond_B",
+            "Potential_Diamond_A"
+          ],
+          "rarity": 2,
+          "build": 1,
+          "type": 2,
+          "params": [
+            {
+              "idx": 2,
+              "values": [
+                "受到火系伤害",
+                "受到火系伤害",
+                "受到火系伤害",
+                "受到火系伤害",
+                "受到火系伤害",
+                "受到火系伤害",
+                "受到火系伤害",
+                "受到火系伤害",
+                "受到火系伤害"
+              ]
+            },
+            {
+              "idx": 1,
+              "values": [
+                "10",
+                "10",
+                "12",
+                "12",
+                "14",
+                "16",
+                "16",
+                "16",
+                "16"
+              ]
+            },
+            {
+              "idx": 3,
+              "values": [
+                "0.5%",
+                "0.8%",
+                "1.1%",
+                "1.4%",
+                "1.7%",
+                "2%",
+                "2.2%",
+                "2.3%",
+                "2.5%"
+              ]
+            },
+            {
+              "idx": 4,
+              "values": [
+                "3"
+              ]
+            },
+            {
+              "idx": 5,
+              "values": [
+                "12"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 512126,
+          "name": "转幅提升",
+          "descShort": "获得<span style=\"color:#6A90EB\">旋刃</span>使「火花转轮」和「回旋魔刃」的&Param1&提升。\n当<span style=\"color:#6A90EB\">旋刃</span>叠加至10层后，「回旋魔刃」使敌人&Param3&提升。",
+          "descLong": "获得<span style=\"color:#6A90EB\">旋刃</span>后，「火花转轮」和「回旋魔刃」的&Param1&提升<span style=\"color:#ec6d21\">&Param2&</span>。\n当<span style=\"color:#6A90EB\">旋刃</span>叠加至10层后，「回旋魔刃」造成伤害时使敌人&Param3&提升<span style=\"color:#ec6d21\">&Param4&</span>，持续&Param5&秒，可叠加&Param6&层。",
+          "icons": [
+            "12101_Potential_22_A",
+            "Potential_Triangle_B",
+            "Potential_Triangle_A"
+          ],
+          "rarity": 1,
+          "build": 1,
+          "type": 2,
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "技能暴击率",
+                "技能暴击率",
+                "技能暴击率",
+                "技能暴击率",
+                "技能暴击率",
+                "技能暴击率",
+                "技能暴击率",
+                "技能暴击率",
+                "技能暴击率"
+              ]
+            },
+            {
+              "idx": 3,
+              "values": [
+                "受到火系伤害",
+                "受到火系伤害",
+                "受到火系伤害",
+                "受到火系伤害",
+                "受到火系伤害",
+                "受到火系伤害",
+                "受到火系伤害",
+                "受到火系伤害",
+                "受到火系伤害"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "5%",
+                "8%",
+                "11%",
+                "14%",
+                "17%",
+                "20%",
+                "20%",
+                "20%",
+                "20%"
+              ]
+            },
+            {
+              "idx": 4,
+              "values": [
+                "0.7%",
+                "1.2%",
+                "1.6%",
+                "2.1%",
+                "2.5%",
+                "3%",
+                "3.4%",
+                "3.7%",
+                "4%"
+              ]
+            },
+            {
+              "idx": 5,
+              "values": [
+                "3"
+              ]
+            },
+            {
+              "idx": 6,
+              "values": [
+                "12"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 512127,
+          "name": "回旋共振",
+          "descShort": "当<span style=\"color:#6A90EB\">旋刃</span>叠加至10层后，枫的&Param1&提升。\n枫不在场时，主控角色触发<span style=\"color:#6A90EB\">火系印记</span>并产生<span style=\"color:#6A90EB\">灼炎</span>后，全队角色的&Param4&提升。",
+          "descLong": "当<span style=\"color:#6A90EB\">旋刃</span>叠加至10层后，枫的&Param1&提升<span style=\"color:#ec6d21\">&Param2&</span>，持续&Param3&秒。\n枫不在场时，主控角色触发<span style=\"color:#6A90EB\">火系印记</span>并产生<span style=\"color:#6A90EB\">灼炎</span>后，全队角色的&Param4&提升<span style=\"color:#ec6d21\">&Param5&</span>，持续&Param6&秒。",
+          "icons": [
+            "Common_Potential_14_A",
+            "Potential_Round_B",
+            "Potential_Round_A"
+          ],
+          "rarity": 1,
+          "build": 1,
+          "type": 2,
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "攻击",
+                "攻击",
+                "攻击",
+                "攻击",
+                "攻击",
+                "攻击",
+                "攻击",
+                "攻击",
+                "攻击"
+              ]
+            },
+            {
+              "idx": 4,
+              "values": [
+                "技能暴击率",
+                "技能暴击率",
+                "技能暴击率",
+                "技能暴击率",
+                "技能暴击率",
+                "技能暴击率",
+                "技能暴击率",
+                "技能暴击率",
+                "技能暴击率"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "15%",
+                "24%",
+                "33%",
+                "42%",
+                "51%",
+                "60%",
+                "66%",
+                "70.5%",
+                "75%"
+              ]
+            },
+            {
+              "idx": 3,
+              "values": [
+                "8"
+              ]
+            },
+            {
+              "idx": 5,
+              "values": [
+                "7.5%",
+                "12%",
+                "16.5%",
+                "21%",
+                "25.5%",
+                "30%",
+                "30%",
+                "30%",
+                "30%"
+              ]
+            },
+            {
+              "idx": 6,
+              "values": [
+                "4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 512128,
+          "name": "飞红回刺",
+          "descShort": "主控角色触发<span style=\"color:#6A90EB\">火系印记</span>后强化枫的「飞红刺」。\n「飞红刺」的&Param1&提升，并使敌人&Param3&提升。",
+          "descLong": "主控角色触发<span style=\"color:#6A90EB\">火系印记</span>后的15秒内，枫下一次施放「飞红刺」时，会连续施放两次。\n枫造成「飞红刺」的&Param1&提升<span style=\"color:#ec6d21\">&Param2&</span>。「飞红刺」造成伤害时使敌人&Param3&提升<span style=\"color:#ec6d21\">&Param4&</span>，持续&Param5&秒，可叠加&Param6&层。",
+          "icons": [
+            "12101_Potential_24_A",
+            "Potential_Diamond_B",
+            "Potential_Diamond_A"
+          ],
+          "rarity": 2,
+          "build": 2,
+          "type": 2,
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "暴击伤害",
+                "暴击伤害",
+                "暴击伤害",
+                "暴击伤害",
+                "暴击伤害",
+                "暴击伤害",
+                "暴击伤害",
+                "暴击伤害",
+                "暴击伤害"
+              ]
+            },
+            {
+              "idx": 3,
+              "values": [
+                "受到火系伤害",
+                "受到火系伤害",
+                "受到火系伤害",
+                "受到火系伤害",
+                "受到火系伤害",
+                "受到火系伤害",
+                "受到火系伤害",
+                "受到火系伤害",
+                "受到火系伤害"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "7.5%",
+                "12%",
+                "16.5%",
+                "21%",
+                "25.5%",
+                "30%",
+                "30%",
+                "30%",
+                "30%"
+              ]
+            },
+            {
+              "idx": 4,
+              "values": [
+                "1.5%",
+                "2.4%",
+                "3.3%",
+                "4.2%",
+                "5.1%",
+                "6%",
+                "6.6%",
+                "7%",
+                "7.5%"
+              ]
+            },
+            {
+              "idx": 5,
+              "values": [
+                "4"
+              ]
+            },
+            {
+              "idx": 6,
+              "values": [
+                "4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 512129,
+          "name": "光芒四射",
+          "descShort": "如果队伍中存在火系先锋角色或其他「花令旅团」角色，枫施放「飞红刺」时，全队角色的&Param1&提升。",
+          "descLong": "如果队伍中存在火系先锋角色或其他「花令旅团」角色，枫施放「飞红刺」时，全队角色的&Param1&提升<span style=\"color:#ec6d21\">&Param2&</span>，持续&Param3&秒，可叠加&Param4&层。",
+          "icons": [
+            "Common_Potential_15_A",
+            "Potential_Triangle_B",
+            "Potential_Triangle_A"
+          ],
+          "rarity": 1,
+          "build": 2,
+          "type": 2,
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "攻击",
+                "攻击",
+                "攻击",
+                "攻击",
+                "攻击",
+                "攻击",
+                "攻击",
+                "攻击",
+                "攻击"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "5%",
+                "8%",
+                "11%",
+                "14%",
+                "17%",
+                "20%",
+                "22%",
+                "23.5%",
+                "25%"
+              ]
+            },
+            {
+              "idx": 3,
+              "values": [
+                "3"
+              ]
+            },
+            {
+              "idx": 4,
+              "values": [
+                "4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 512130,
+          "name": "先头鼓舞",
+          "descShort": "枫在场时，主控角色普攻暴击后，枫的&Param1&提升。\n此后一段时间，枫的普攻伤害使敌人&Param5&提升。",
+          "descLong": "枫在场时，主控角色的普攻伤害产生暴击时，枫的&Param1&提升<span style=\"color:#ec6d21\">&Param2&</span>，持续&Param3&秒，可叠加&Param4&层。\n此后&Param3&秒内，枫的普攻伤害使敌人&Param5&提升<span style=\"color:#ec6d21\">&Param6&</span>，持续&Param7&秒，可叠加&Param8&层。",
+          "icons": [
+            "Common_Potential_8_A",
+            "Potential_Round_B",
+            "Potential_Round_A"
+          ],
+          "rarity": 1,
+          "build": 2,
+          "type": 2,
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "普攻伤害",
+                "普攻伤害",
+                "普攻伤害",
+                "普攻伤害",
+                "普攻伤害",
+                "普攻伤害",
+                "普攻伤害",
+                "普攻伤害",
+                "普攻伤害"
+              ]
+            },
+            {
+              "idx": 5,
+              "values": [
+                "受到火系伤害",
+                "受到火系伤害",
+                "受到火系伤害",
+                "受到火系伤害",
+                "受到火系伤害",
+                "受到火系伤害",
+                "受到火系伤害",
+                "受到火系伤害",
+                "受到火系伤害"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "3.1%",
+                "5%",
+                "6.8%",
+                "8.7%",
+                "10.6%",
+                "12.5%",
+                "13.7%",
+                "14.6%",
+                "15.6%"
+              ]
+            },
+            {
+              "idx": 3,
+              "values": [
+                "8"
+              ]
+            },
+            {
+              "idx": 4,
+              "values": [
+                "4"
+              ]
+            },
+            {
+              "idx": 6,
+              "values": [
+                "0.7%",
+                "1.2%",
+                "1.6%",
+                "2.1%",
+                "2.5%",
+                "3%",
+                "3.4%",
+                "3.8%",
+                "4%"
+              ]
+            },
+            {
+              "idx": 7,
+              "values": [
+                "2"
+              ]
+            },
+            {
+              "idx": 8,
+              "values": [
+                "12"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 512131,
+          "name": "姐姐的鼓励",
+          "descShort": "队伍中每名角色均为火系角色或「花令旅团」角色时，全队角色&Param1&提升，均衡和辅助角色的&Param3&额外提升。",
+          "descLong": "队伍中每名角色均为火系角色或「花令旅团」角色时，全队角色的&Param1&提升<span style=\"color:#ec6d21\">&Param2&</span>，均衡和辅助角色的&Param3&额外提升<span style=\"color:#ec6d21\">&Param4&</span>。",
+          "icons": [
+            "Common_Potential_15_A",
+            "Potential_Diamond_B",
+            "Potential_Diamond_A"
+          ],
+          "rarity": 2,
+          "build": 3,
+          "type": 2,
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "暴击伤害",
+                "暴击伤害",
+                "暴击伤害",
+                "暴击伤害",
+                "暴击伤害",
+                "暴击伤害",
+                "暴击伤害",
+                "暴击伤害",
+                "暴击伤害"
+              ]
+            },
+            {
+              "idx": 3,
+              "values": [
+                "暴击率",
+                "暴击率",
+                "暴击率",
+                "暴击率",
+                "暴击率",
+                "暴击率",
+                "暴击率",
+                "暴击率",
+                "暴击率"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "15%",
+                "24%",
+                "33%",
+                "42%",
+                "51%",
+                "60%",
+                "66%",
+                "70.5%",
+                "75%"
+              ]
+            },
+            {
+              "idx": 4,
+              "values": [
+                "7.5%",
+                "12%",
+                "16.5%",
+                "21%",
+                "25.5%",
+                "30%",
+                "30%",
+                "30%",
+                "30%"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 512132,
+          "name": "姐姐的庇护",
+          "descShort": "主控角色受到伤害时，获得护盾。",
+          "descLong": "主控角色受到伤害时，立即获得一个枫基础最大生命<span style=\"color:#ec6d21\">&Param1&</span>的护盾，持续&Param2&秒。该效果每12秒最多触发1次。",
+          "icons": [
+            "Common_Potential_25_A",
+            "Potential_Triangle_B",
+            "Potential_Triangle_A"
+          ],
+          "rarity": 1,
+          "build": 3,
+          "type": 2,
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "3.7%",
+                "6%",
+                "8.2%",
+                "10.5%",
+                "12.7%",
+                "15%",
+                "16%",
+                "17%",
+                "18%"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "6",
+                "6",
+                "6",
+                "6",
+                "6",
+                "6",
+                "6",
+                "6",
+                "6"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 512133,
+          "name": "枫林如火",
+          "descShort": "队伍中任意火系角色触发<span style=\"color:#6A90EB\">火系印记</span>后，提升枫的&Param1&。",
+          "descLong": "队伍中任意火系角色触发<span style=\"color:#6A90EB\">火系印记</span>后，枫的&Param1&提升<span style=\"color:#ec6d21\">&Param2&</span>，持续&Param3&秒，可叠加&Param4&层。",
+          "icons": [
+            "Common_Potential_11_A",
+            "Potential_Round_B",
+            "Potential_Round_A"
+          ],
+          "rarity": 1,
+          "build": 3,
+          "type": 2,
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "攻击",
+                "攻击",
+                "攻击",
+                "攻击",
+                "攻击",
+                "攻击",
+                "攻击",
+                "攻击",
+                "攻击"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "2.5%",
+                "4%",
+                "5.5%",
+                "7%",
+                "8.5%",
+                "10%",
+                "11%",
+                "11.7%",
+                "12.5%"
+              ]
+            },
+            {
+              "idx": 3,
+              "values": [
+                "10"
+              ]
+            },
+            {
+              "idx": 4,
+              "values": [
+                "6"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 512141,
+          "name": "轮转·全开",
+          "descShort": "枫施放绝招「轮转燎原」时，提升枫的&Param1&。",
+          "descLong": "枫施放绝招「轮转燎原」时，枫的&Param1&提升<span style=\"color:#ec6d21\">&Param2&</span>，持续&Param3&秒。",
+          "icons": [
+            "Common_Potential_11_A",
+            "Potential_Diamond_B",
+            "Potential_Diamond_A"
+          ],
+          "rarity": 1,
+          "build": 3,
+          "type": 3,
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "绝招伤害",
+                "绝招伤害",
+                "绝招伤害",
+                "绝招伤害",
+                "绝招伤害",
+                "绝招伤害",
+                "绝招伤害",
+                "绝招伤害",
+                "绝招伤害"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "15%",
+                "24%",
+                "33%",
+                "42%",
+                "51%",
+                "60%",
+                "66%",
+                "70.5%",
+                "75%"
+              ]
+            },
+            {
+              "idx": 3,
+              "values": [
+                "10"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 512142,
+          "name": "轮转·平息",
+          "descShort": "绝招「轮转燎原」造成伤害时，降低敌人&Param1&。",
+          "descLong": "绝招「轮转燎原」造成伤害时，使敌人&Param1&降低<span style=\"color:#ec6d21\">&Param2&</span>，持续&Param3&秒。",
+          "icons": [
+            "Common_Potential_8_A",
+            "Potential_Triangle_B",
+            "Potential_Triangle_A"
+          ],
+          "rarity": 1,
+          "build": 3,
+          "type": 3,
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "攻击",
+                "攻击",
+                "攻击",
+                "攻击",
+                "攻击",
+                "攻击",
+                "攻击",
+                "攻击",
+                "攻击"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "-6%",
+                "-9.6%",
+                "-13.2%",
+                "-16.8%",
+                "-20.4%",
+                "-24%",
+                "-26.4%",
+                "-28.2%",
+                "-30%"
+              ]
+            },
+            {
+              "idx": 3,
+              "values": [
+                "5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 512143,
+          "name": "轮转·续刃",
+          "descShort": "绝招「轮转燎原」持续期间，每间隔一段时间发射「轮刃」攻击随机敌人。",
+          "descLong": "绝招「轮转燎原」持续期间，每2秒发射4枚「轮刃」攻击随机敌人，造成攻击力<span style=\"color:#ec6d21\">&Param1&</span>的火系绝招伤害。",
+          "icons": [
+            "12101_Potential_41_A",
+            "Potential_Round_B",
+            "Potential_Round_A"
+          ],
+          "rarity": 1,
+          "build": 3,
+          "type": 3,
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "30%",
+                "48%",
+                "66%",
+                "84%",
+                "102%",
+                "120%",
+                "132%",
+                "141%",
+                "150%",
+                "0%",
+                "0%",
+                "0%",
+                "0%"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": 123,
       "name": "杏子",
       "class": 3,
@@ -65092,7 +66691,7 @@
         },
         {
           "name": "铁与爱的怀抱",
-          "desc": "队伍中地系角色攻击力提升<span style=\"color:#ec6d21\">&Param1&</span>。\n任意地系角色造成技能伤害时，如果地系援护角色在场，本次技能提升<span style=\"color:#ec6d21\">&Param2&</span>。",
+          "desc": "队伍中地系角色攻击力提升<span style=\"color:#ec6d21\">&Param1&</span>。\n任意地系角色造成技能伤害时，如果地系援护角色在场，本次技能伤害提升<span style=\"color:#ec6d21\">&Param2&</span>。",
           "params": [
             {
               "idx": 1,
@@ -70398,6 +71997,381 @@
         }
       ],
       "bg": 4069
+    },
+    {
+      "id": 214070,
+      "name": "乐在其中",
+      "desc": "无论是嘈杂的工地，还是忙碌的餐厅，\n抑或人来人往的柜台、微醺的梦中……\n那些与汗水相伴的季节早已远去。\n身后两个小小的身影，已成了了不起的旅人。\n如今的屋檐下，又多了一位新的家人。\n回望这一切，少女如是说道——\n她们的笑容，便是我的幸福。\n为了重要之人而奔波。\n乐在其中。",
+      "element": 2,
+      "rarity": 1,
+      "skills": [
+        {
+          "name": "乐在其中",
+          "desc": "主控角色获得护盾时，火系均衡角色获得「枫火」：火系伤害提升<span style=\"color:#ec6d21\">&Param1&</span>，持续&Param2&秒。\n附带「枫火」的角色造成技能伤害时，使目标受到火系技能伤害提升<span style=\"color:#ec6d21\">&Param3&</span>，受到火系普攻伤害提升<span style=\"color:#ec6d21\">&Param4&</span>，持续&Param5&秒。",
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "30%",
+                "36%",
+                "42%",
+                "48%",
+                "54%",
+                "60%"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "15",
+                "15",
+                "15",
+                "15",
+                "15",
+                "15"
+              ]
+            },
+            {
+              "idx": 3,
+              "values": [
+                "15%",
+                "18%",
+                "21%",
+                "24%",
+                "27%",
+                "30%"
+              ]
+            },
+            {
+              "idx": 4,
+              "values": [
+                "10%",
+                "12%",
+                "14%",
+                "16%",
+                "18%",
+                "20%"
+              ]
+            },
+            {
+              "idx": 5,
+              "values": [
+                "6",
+                "6",
+                "6",
+                "6",
+                "6",
+                "6"
+              ]
+            }
+          ],
+          "notes": []
+        },
+        {
+          "name": "红枫漫舞",
+          "desc": "全队火系伤害提升<span style=\"color:#ec6d21\">&Param1&</span>。\n火系均衡角色造成技能伤害后，队伍内火系角色和花令旅团成员造成的技能暴击伤害提升<span style=\"color:#ec6d21\">&Param2&</span>，持续&Param3&秒。\n火系均衡角色造成普攻伤害后，队伍内火系角色和花令旅团成员造成的普攻暴击伤害提升<span style=\"color:#ec6d21\">&Param4&</span>，持续&Param5&秒。",
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "4%",
+                "8%",
+                "12%",
+                "16%",
+                "20%"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "15%",
+                "20%",
+                "25%",
+                "30%",
+                "35%"
+              ]
+            },
+            {
+              "idx": 3,
+              "values": [
+                "5",
+                "5",
+                "5",
+                "5",
+                "5"
+              ]
+            },
+            {
+              "idx": 4,
+              "values": [
+                "15%",
+                "20%",
+                "25%",
+                "30%",
+                "35%"
+              ]
+            },
+            {
+              "idx": 5,
+              "values": [
+                "5",
+                "5",
+                "5",
+                "5",
+                "5"
+              ]
+            }
+          ],
+          "notes": [
+            {
+              "id": 90011,
+              "values": [
+                10,
+                25,
+                40,
+                55,
+                70
+              ]
+            },
+            {
+              "id": 90019,
+              "values": [
+                10,
+                25,
+                40,
+                55,
+                70
+              ]
+            }
+          ]
+        },
+        {
+          "name": "炽焰锦簇",
+          "desc": "均衡角色获得「枫火」时，队伍内火系角色和花令旅团成员造成的普攻和技能伤害提升<span style=\"color:#ec6d21\">&Param1&</span>，持续&Param2&秒。",
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "9%",
+                "18%",
+                "27%",
+                "36%",
+                "45%"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "15",
+                "15",
+                "15",
+                "15",
+                "15"
+              ]
+            }
+          ],
+          "notes": [
+            {
+              "id": 90011,
+              "values": [
+                15,
+                30,
+                45,
+                60,
+                75
+              ]
+            },
+            {
+              "id": 90012,
+              "values": [
+                15,
+                30,
+                45,
+                60,
+                75
+              ]
+            },
+            {
+              "id": 90019,
+              "values": [
+                15,
+                30,
+                45,
+                60,
+                75
+              ]
+            }
+          ]
+        }
+      ],
+      "bg": 4070
+    },
+    {
+      "id": 214071,
+      "name": "欢迎回家",
+      "desc": "推开协会之家大门的前一秒，\n枫才意识到，自己一路上念着的，\n原来只是那句再熟悉不过的——\n\"欢迎回家。\"",
+      "element": 2,
+      "rarity": 1,
+      "skills": [
+        {
+          "name": "欢迎回家",
+          "desc": "主控角色获得护盾时，火系均衡角色获得「炬火」：攻击力提升<span style=\"color:#ec6d21\">&Param1&</span>，持续&Param2&秒。\n附带「炬火」的角色造成普攻伤害时，火系主控角色造成的技能伤害提升<span style=\"color:#ec6d21\">&Param3&</span>，持续&Param4&秒。",
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "6%",
+                "7.2%",
+                "8.4%",
+                "9.6%",
+                "10.8%",
+                "12%"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "15",
+                "15",
+                "15",
+                "15",
+                "15",
+                "15"
+              ]
+            },
+            {
+              "idx": 3,
+              "values": [
+                "7.5%",
+                "9%",
+                "10.5%",
+                "12%",
+                "13.5%",
+                "15%"
+              ]
+            },
+            {
+              "idx": 4,
+              "values": [
+                "15",
+                "15",
+                "15",
+                "15",
+                "15",
+                "15"
+              ]
+            }
+          ],
+          "notes": []
+        },
+        {
+          "name": "聚火成炬",
+          "desc": "队伍中火系角色和花令旅团成员攻击力提升<span style=\"color:#ec6d21\">&Param1&</span>。\n「炬火」获得额外效果：普攻伤害提升<span style=\"color:#ec6d21\">&Param2&</span>。",
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "2%",
+                "4%",
+                "6%",
+                "8%",
+                "10%"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "3%",
+                "6%",
+                "9%",
+                "12%",
+                "15%"
+              ]
+            }
+          ],
+          "notes": [
+            {
+              "id": 90013,
+              "values": [
+                10,
+                25,
+                40,
+                55,
+                70
+              ]
+            },
+            {
+              "id": 90019,
+              "values": [
+                10,
+                25,
+                40,
+                55,
+                70
+              ]
+            }
+          ]
+        },
+        {
+          "name": "灯火归途",
+          "desc": "均衡角色获得「炬火」时，队伍内火系角色和花令旅团成员造成的技能伤害提升<span style=\"color:#ec6d21\">&Param1&</span>，持续&Param2&秒。",
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "5%",
+                "10%",
+                "15%",
+                "20%",
+                "25%"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "15",
+                "15",
+                "15",
+                "15",
+                "15"
+              ]
+            }
+          ],
+          "notes": [
+            {
+              "id": 90011,
+              "values": [
+                15,
+                30,
+                45,
+                60,
+                75
+              ]
+            },
+            {
+              "id": 90016,
+              "values": [
+                15,
+                30,
+                45,
+                60,
+                75
+              ]
+            },
+            {
+              "id": 90019,
+              "values": [
+                15,
+                30,
+                45,
+                60,
+                75
+              ]
+            }
+          ]
+        }
+      ],
+      "bg": 4071
     }
   ]
 }

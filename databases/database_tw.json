@@ -18140,6 +18140,1605 @@
       ]
     },
     {
+      "id": 121,
+      "name": "楓",
+      "class": 2,
+      "element": 2,
+      "rarity": 1,
+      "mainBuild1Name": "楓主控流派1",
+      "mainBuild1Desc": "強化盾牌，提升其攻擊頻率，以發射更多「迴旋魔刃」的流派。",
+      "mainBuild2Name": "楓主控流派2",
+      "mainBuild2Desc": "強化「熾紅斬」，提升其攻擊頻率的流派。",
+      "supportBuild1Name": "楓援護流派1",
+      "supportBuild1Desc": "強化盾牌以發射更多「迴旋魔刃」，並藉此強化自身的流派。",
+      "supportBuild2Name": "楓援護流派2",
+      "supportBuild2Desc": "延長駐場時間，借助主控角色觸發印記，連動觸發更多「飛紅刺」的流派。",
+      "potentials": [
+        {
+          "id": 512101,
+          "name": "碎紅迴旋",
+          "descShort": "主控技「紅葉重擊」的盾擊打出1枚子彈。子彈分裂後產生「迴旋魔刃」攻擊敵人。",
+          "descLong": "主控技「紅葉重擊」的盾擊造成傷害後，會產生1枚可以分裂的子彈，造成攻擊力<span style=\"color:#0abec5\">&Param1&</span>的火系技能傷害。\n這枚子彈會迅速分裂，產生2枚「迴旋魔刃」攻擊目前目標，造成攻擊力<span style=\"color:#0abec5\">&Param2&</span>的火系技能傷害。",
+          "icons": [
+            "12101_Potential_01_A"
+          ],
+          "rarity": 3,
+          "build": 1,
+          "type": 1,
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "88%",
+                "101%",
+                "114%",
+                "153%",
+                "166%",
+                "178%",
+                "202%",
+                "213%",
+                "224%",
+                "245%",
+                "263%",
+                "279%",
+                "295%"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "43%",
+                "49%",
+                "56%",
+                "75%",
+                "81%",
+                "87%",
+                "99%",
+                "104%",
+                "109%",
+                "120%",
+                "129%",
+                "136%",
+                "144%"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 512102,
+          "name": "紅葉層疊",
+          "descShort": "主控技「紅葉重擊」的盾擊額外造成1次傷害。",
+          "descLong": "主控技「紅葉重擊」的盾擊會額外造成1次攻擊力<span style=\"color:#0abec5\">&Param1&</span>的火系技能傷害。\n強化主控技「紅葉重擊·熾紅」的盾擊會額外造成1次攻擊力<span style=\"color:#0abec5\">&Param2&</span>的火系技能傷害。",
+          "icons": [
+            "12101_Potential_02_A"
+          ],
+          "rarity": 3,
+          "build": 1,
+          "type": 1,
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "104%",
+                "120%",
+                "136%",
+                "183%",
+                "197%",
+                "212%",
+                "241%",
+                "254%",
+                "266%",
+                "293%",
+                "313%",
+                "332%",
+                "351%"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "209%",
+                "240%",
+                "272%",
+                "366%",
+                "395%",
+                "424%",
+                "483%",
+                "508%",
+                "533%",
+                "585%",
+                "627%",
+                "664%",
+                "702%"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 512103,
+          "name": "紅葉紛飛",
+          "descShort": "「熾紅斬」攻擊範圍提升，同時造成的傷害提升。「熾紅斬」造成傷害時，使後續「熾紅斬」的&Param2&提升。",
+          "descLong": "「熾紅斬」攻擊範圍提升，造成攻擊力<span style=\"color:#0abec5\">&Param1&</span>的範圍火系普攻傷害。\n「熾紅斬」造成傷害時，施加「烈焰之痕」，持續&Param4&秒，可疊加&Param5&層。「熾紅斬」對附帶「烈焰之痕」的敵人造成傷害時，每層「烈焰之痕」使「熾紅斬」的&Param2&提升<span style=\"color:#0abec5\">&Param3&</span>。",
+          "icons": [
+            "12101_Potential_03_A"
+          ],
+          "rarity": 3,
+          "build": 2,
+          "type": 1,
+          "params": [
+            {
+              "idx": 2,
+              "values": [
+                "傷害倍率"
+              ]
+            },
+            {
+              "idx": 1,
+              "values": [
+                "225%",
+                "259%",
+                "293%",
+                "394%",
+                "425%",
+                "457%",
+                "520%",
+                "547%",
+                "574%",
+                "630%",
+                "675%",
+                "716%",
+                "756%"
+              ]
+            },
+            {
+              "idx": 4,
+              "values": [
+                "8"
+              ]
+            },
+            {
+              "idx": 5,
+              "values": [
+                "4"
+              ]
+            },
+            {
+              "idx": 3,
+              "values": [
+                "9%"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 512104,
+          "name": "熾紅迴響",
+          "descShort": "「熾紅斬」額外打出1次。獲得<span style=\"color:#6A90EB\">熾炎</span>時，楓的&Param1&提升。",
+          "descLong": "楓在施放「熾紅斬」時，會額外打出1次。\n獲得<span style=\"color:#6A90EB\">熾炎</span>時，楓的&Param1&提升<span style=\"color:#0abec5\">&Param2&</span>，持續&Param3&秒。",
+          "icons": [
+            "12101_Potential_04_A"
+          ],
+          "rarity": 3,
+          "build": 2,
+          "type": 1,
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "普攻傷害"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "20%"
+              ]
+            },
+            {
+              "idx": 3,
+              "values": [
+                "10"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 512105,
+          "name": "魔刃淬火",
+          "descShort": "「迴旋魔刃」造成傷害時，額外造成一次傷害。",
+          "descLong": "「迴旋魔刃」造成傷害時，額外造成一次攻擊力<span style=\"color:#ec6d21\">&Param1&</span>的火系技能傷害。",
+          "icons": [
+            "12101_Potential_05_A",
+            "Potential_Diamond_B",
+            "Potential_Diamond_A"
+          ],
+          "rarity": 2,
+          "build": 1,
+          "type": 1,
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "45%",
+                "72%",
+                "99%",
+                "126%",
+                "153%",
+                "180%",
+                "198%",
+                "212%",
+                "225%",
+                "0%",
+                "0%",
+                "0%",
+                "0%"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 512106,
+          "name": "魔刃共鳴",
+          "descShort": "「迴旋魔刃」造成傷害時，全隊火系角色&Param1&提升。",
+          "descLong": "「迴旋魔刃」造成傷害時，全隊火系角色&Param1&提升<span style=\"color:#ec6d21\">&Param2&</span>，持續&Param3&秒。",
+          "icons": [
+            "12101_Potential_01_A",
+            "Potential_Triangle_B",
+            "Potential_Triangle_A"
+          ],
+          "rarity": 1,
+          "build": 1,
+          "type": 1,
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "技能傷害",
+                "技能傷害",
+                "技能傷害",
+                "技能傷害",
+                "技能傷害",
+                "技能傷害",
+                "技能傷害",
+                "技能傷害",
+                "技能傷害"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "12%",
+                "19.2%",
+                "26.4%",
+                "33.6%",
+                "40.8%",
+                "48%",
+                "52.8%",
+                "56.4%",
+                "60%"
+              ]
+            },
+            {
+              "idx": 3,
+              "values": [
+                "8"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 512107,
+          "name": "熾熱追擊",
+          "descShort": "<span style=\"color:#6A90EB\">熾炎</span>持續期間，援護角色造成技能傷害時會觸發額外傷害。",
+          "descLong": "<span style=\"color:#6A90EB\">熾炎</span>持續期間，援護角色對敵人造成技能傷害時，楓會對該名敵人造成一次攻擊力<span style=\"color:#ec6d21\">&Param1&</span>的火系技能傷害，每1秒最多觸發1次。\n該傷害視為「迴旋魔刃」造成的傷害。",
+          "icons": [
+            "12101_Potential_05_A",
+            "Potential_Round_B",
+            "Potential_Round_A"
+          ],
+          "rarity": 1,
+          "build": 1,
+          "type": 1,
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "45%",
+                "72%",
+                "99%",
+                "126%",
+                "153%",
+                "180%",
+                "198%",
+                "212%",
+                "226%",
+                "0%",
+                "0%",
+                "0%",
+                "0%"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 512108,
+          "name": "熾紅變式",
+          "descShort": "楓的&Param1&提升。<span style=\"color:#6A90EB\">熾炎</span>持續期間，楓的普攻獲得強化。「熾紅斬」可觸發<span style=\"color:#6A90EB\">火系印記</span>。",
+          "descLong": "楓的&Param1&提升<span style=\"color:#ec6d21\">&Param2&</span>。\n<span style=\"color:#6A90EB\">熾炎</span>持續期間，楓的普攻第三段會被替換為「熾紅斬」，並會在普攻第一段後直接打出。\n「熾紅斬」可觸發<span style=\"color:#6A90EB\">火系印記</span>，產生「焰華」：造成攻擊力<span style=\"color:#fb8037\">&Param3&</span>的範圍火系印記傷害，並附加<span style=\"color:#6A90EB\">火蕊</span>。",
+          "icons": [
+            "12101_Potential_03_A",
+            "Potential_Diamond_B",
+            "Potential_Diamond_A"
+          ],
+          "rarity": 2,
+          "build": 2,
+          "type": 1,
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "普攻傷害",
+                "普攻傷害",
+                "普攻傷害",
+                "普攻傷害",
+                "普攻傷害",
+                "普攻傷害",
+                "普攻傷害",
+                "普攻傷害",
+                "普攻傷害"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "15%",
+                "24%",
+                "33%",
+                "42%",
+                "51%",
+                "60%",
+                "66%",
+                "70.5%",
+                "75%"
+              ]
+            },
+            {
+              "idx": 3,
+              "values": [
+                "28%",
+                "36%",
+                "45%",
+                "53%",
+                "61%",
+                "70%",
+                "78%",
+                "86%",
+                "95%",
+                "0%",
+                "0%",
+                "0%",
+                "0%"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 512109,
+          "name": "熾紅氣勢",
+          "descShort": "「熾紅斬」對帶有<span style=\"color:#6A90EB\">火系印記</span>的敵人造成傷害時，楓的&Param1&提升。",
+          "descLong": "「熾紅斬」對帶有<span style=\"color:#6A90EB\">火系印記</span>的敵人造成傷害時，楓的&Param1&提升<span style=\"color:#ec6d21\">&Param2&</span>，持續&Param3&秒。",
+          "icons": [
+            "12101_Potential_03_A",
+            "Potential_Triangle_B",
+            "Potential_Triangle_A"
+          ],
+          "rarity": 1,
+          "build": 2,
+          "type": 1,
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "普攻傷害",
+                "普攻傷害",
+                "普攻傷害",
+                "普攻傷害",
+                "普攻傷害",
+                "普攻傷害",
+                "普攻傷害",
+                "普攻傷害",
+                "普攻傷害"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "15%",
+                "24%",
+                "33%",
+                "42%",
+                "51%",
+                "60%",
+                "66%",
+                "70.5%",
+                "75%"
+              ]
+            },
+            {
+              "idx": 3,
+              "values": [
+                "8"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 512110,
+          "name": "層林盡染",
+          "descShort": "楓對菁英以上目標造成的&Param1&提升，「熾紅斬」的&Param3&提升。",
+          "descLong": "楓對菁英以上目標造成的&Param1&提升<span style=\"color:#ec6d21\">&Param2&</span>。\n「熾紅斬」的&Param3&提升<span style=\"color:#ec6d21\">&Param4&</span>。",
+          "icons": [
+            "12101_Potential_03_A",
+            "Potential_Round_B",
+            "Potential_Round_A"
+          ],
+          "rarity": 1,
+          "build": 2,
+          "type": 1,
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "普攻傷害",
+                "普攻傷害",
+                "普攻傷害",
+                "普攻傷害",
+                "普攻傷害",
+                "普攻傷害",
+                "普攻傷害",
+                "普攻傷害",
+                "普攻傷害"
+              ]
+            },
+            {
+              "idx": 3,
+              "values": [
+                "傷害倍率",
+                "傷害倍率",
+                "傷害倍率",
+                "傷害倍率",
+                "傷害倍率",
+                "傷害倍率",
+                "傷害倍率",
+                "傷害倍率",
+                "傷害倍率"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "5%",
+                "8%",
+                "11%",
+                "14%",
+                "17%",
+                "20%",
+                "22%",
+                "23.5%",
+                "25%"
+              ]
+            },
+            {
+              "idx": 4,
+              "values": [
+                "7.5%",
+                "12%",
+                "16.5%",
+                "21%",
+                "25.5%",
+                "30%",
+                "34%",
+                "37.5%",
+                "40%"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 512111,
+          "name": "姐姐的心願",
+          "descShort": "當全隊均為火系角色或「花令旅團」角色時，全隊角色的&Param1&提升，均衡角色的&Param3&額外提升。",
+          "descLong": "當全隊均為火系角色或「花令旅團」角色時，全隊角色的&Param1&提升<span style=\"color:#ec6d21\">&Param2&</span>，均衡角色的&Param3&額外提升<span style=\"color:#ec6d21\">&Param4&</span>。",
+          "icons": [
+            "Common_Potential_15_A",
+            "Potential_Diamond_B",
+            "Potential_Diamond_A"
+          ],
+          "rarity": 2,
+          "build": 3,
+          "type": 1,
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "攻擊",
+                "攻擊",
+                "攻擊",
+                "攻擊",
+                "攻擊",
+                "攻擊",
+                "攻擊",
+                "攻擊",
+                "攻擊"
+              ]
+            },
+            {
+              "idx": 3,
+              "values": [
+                "攻擊",
+                "攻擊",
+                "攻擊",
+                "攻擊",
+                "攻擊",
+                "攻擊",
+                "攻擊",
+                "攻擊",
+                "攻擊"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "10%",
+                "16%",
+                "22%",
+                "28%",
+                "34%",
+                "40%",
+                "44%",
+                "47%",
+                "50%"
+              ]
+            },
+            {
+              "idx": 4,
+              "values": [
+                "10%",
+                "16%",
+                "22%",
+                "28%",
+                "34%",
+                "40%",
+                "44%",
+                "47%",
+                "50%"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 512112,
+          "name": "姐姐的從容",
+          "descShort": "閃避時，楓的&Param1&提升。",
+          "descLong": "閃避時，楓的&Param1&提升<span style=\"color:#ec6d21\">&Param2&</span>，持續&Param3&秒。",
+          "icons": [
+            "Common_Potential_14_A",
+            "Potential_Triangle_B",
+            "Potential_Triangle_A"
+          ],
+          "rarity": 1,
+          "build": 3,
+          "type": 1,
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "攻擊",
+                "攻擊",
+                "攻擊",
+                "攻擊",
+                "攻擊",
+                "攻擊",
+                "攻擊",
+                "攻擊",
+                "攻擊"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "12%",
+                "19.2%",
+                "26.4%",
+                "33.6%",
+                "40.8%",
+                "48%",
+                "52.8%",
+                "56.4%",
+                "60%"
+              ]
+            },
+            {
+              "idx": 3,
+              "values": [
+                "8"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 512113,
+          "name": "姐姐的守備",
+          "descShort": "楓觸發<span style=\"color:#6A90EB\">火系印記</span>時，楓獲得護盾。",
+          "descLong": "楓觸發<span style=\"color:#6A90EB\">火系印記</span>時，楓獲得基礎最大生命<span style=\"color:#fb8037\">&Param1&</span>的護盾，持續&Param2&秒。該效果每12秒最多觸發1次。",
+          "icons": [
+            "Common_Potential_25_A",
+            "Potential_Round_B",
+            "Potential_Round_A"
+          ],
+          "rarity": 1,
+          "build": 3,
+          "type": 1,
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "3.7%",
+                "6%",
+                "8.2%",
+                "10.5%",
+                "12.7%",
+                "15%",
+                "16%",
+                "17%",
+                "18%"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "6",
+                "6",
+                "6",
+                "6",
+                "6",
+                "6",
+                "6",
+                "6",
+                "6"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 512121,
+          "name": "輪轉不息",
+          "descShort": "「火花轉輪」造成的傷害提升。<span style=\"color:#6A90EB\">庇護</span>持續期間，「火花轉輪」和「迴旋魔刃」暴擊後獲得<span style=\"color:#6A90EB\">旋刃</span>。",
+          "descLong": "「火花轉輪」獲得強化，造成攻擊力<span style=\"color:#0abec5\">&Param1&×4</span>的火系技能傷害。\n<span style=\"color:#6A90EB\">庇護</span>持續期間，「火花轉輪」和「迴旋魔刃」產生暴擊時，楓獲得1層<span style=\"color:#6A90EB\">旋刃</span>。\n透過這種方式獲得的<span style=\"color:#6A90EB\">旋刃</span>，每0.75秒最多獲得1層。",
+          "icons": [
+            "12101_Potential_21_A"
+          ],
+          "rarity": 3,
+          "build": 1,
+          "type": 2,
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "105%",
+                "121%",
+                "137%",
+                "184%",
+                "199%",
+                "214%",
+                "243%",
+                "256%",
+                "268%",
+                "295%",
+                "316%",
+                "335%",
+                "353%"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 512122,
+          "name": "迴旋激蕩",
+          "descShort": "施放援護技「飛火庇護」後，週期性獲得<span style=\"color:#6A90EB\">旋刃</span>。\n<span style=\"color:#6A90EB\">庇護</span>持續期間，獲得<span style=\"color:#6A90EB\">旋刃</span>時，發射「迴旋魔刃」攻擊主控目標，並附加<span style=\"color:#6A90EB\">火系印記：聖焰</span>。",
+          "descLong": "施放援護技「飛火庇護」後，楓每1秒獲得1層<span style=\"color:#6A90EB\">旋刃</span>，最多可獲得6層。\n<span style=\"color:#6A90EB\">庇護</span>持續期間，楓每次獲得<span style=\"color:#6A90EB\">旋刃</span>時，會從主控角色身上發射一枚「迴旋魔刃」攻擊主控目標，造成攻擊力<span style=\"color:#0abec5\">&Param1&</span>的火系技能傷害，並附加<span style=\"color:#6A90EB\">火系印記：聖焰</span>。",
+          "icons": [
+            "12101_Potential_22_A"
+          ],
+          "rarity": 3,
+          "build": 1,
+          "type": 2,
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "162%",
+                "187%",
+                "211%",
+                "284%",
+                "307%",
+                "330%",
+                "375%",
+                "395%",
+                "414%",
+                "455%",
+                "487%",
+                "516%",
+                "546%"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 512123,
+          "name": "飛火連攜",
+          "descShort": "施放援護技「飛火庇護」後一段時間內，楓會交替使用普攻和「飛紅刺」協助主控角色進行攻擊。\n施放「飛紅刺」還會提升楓的&Param2&。",
+          "descLong": "施放援護技「飛火庇護」後一段時間內，楓會協助主控角色進行攻擊。\n處於協助攻擊狀態下，楓會交替使用普攻一段和「飛紅刺」對敵人發起攻擊。\n每次施放「飛紅刺」時，楓的&Param2&提升<span style=\"color:#0abec5\">&Param3&</span>，持續&Param4&秒，最多疊加&Param5&層。",
+          "icons": [
+            "12101_Potential_23_A"
+          ],
+          "rarity": 3,
+          "build": 2,
+          "type": 2,
+          "params": [
+            {
+              "idx": 2,
+              "values": [
+                "普攻傷害"
+              ]
+            },
+            {
+              "idx": 3,
+              "values": [
+                "10%"
+              ]
+            },
+            {
+              "idx": 4,
+              "values": [
+                "6"
+              ]
+            },
+            {
+              "idx": 5,
+              "values": [
+                "3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 512124,
+          "name": "緋紅交錯",
+          "descShort": "楓在施放「飛紅刺」時，會額外打出1次傷害。\n「飛紅刺」的&Param2&提升。",
+          "descLong": "楓在施放「飛紅刺」時，會額外打出一道「飛紅刺」，造成攻擊力<span style=\"color:#0abec5\">&Param1&</span>的火系普攻傷害。\n「飛紅刺」的&Param2&提升<span style=\"color:#0abec5\">&Param3&</span>。",
+          "icons": [
+            "12101_Potential_24_A"
+          ],
+          "rarity": 3,
+          "build": 2,
+          "type": 2,
+          "params": [
+            {
+              "idx": 2,
+              "values": [
+                "普攻暴擊率"
+              ]
+            },
+            {
+              "idx": 1,
+              "values": [
+                "429%",
+                "493%",
+                "557%",
+                "750%",
+                "810%",
+                "870%",
+                "990%",
+                "1041%",
+                "1093%",
+                "1200%",
+                "1286%",
+                "1363%",
+                "1440%"
+              ]
+            },
+            {
+              "idx": 3,
+              "values": [
+                "20%"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 512125,
+          "name": "魔刃溢出",
+          "descShort": "提升<span style=\"color:#6A90EB\">旋刃</span>層數上限。<span style=\"color:#6A90EB\">旋刃</span>疊加至10層後，發射額外的「迴旋魔刃」。\n「迴旋魔刃」使敵人&Param2&提升。",
+          "descLong": "<span style=\"color:#6A90EB\">旋刃</span>層數上限提升至<span style=\"color:#ec6d21\">&Param1&</span>層。\n當<span style=\"color:#6A90EB\">旋刃</span>疊加至10層後，每次發射「迴旋魔刃」時，會額外發射1枚。\n「迴旋魔刃」造成傷害時，使敵人&Param2&提升<span style=\"color:#ec6d21\">&Param3&</span>，持續&Param4&秒，可疊加&Param5&層。",
+          "icons": [
+            "12101_Potential_22_A",
+            "Potential_Diamond_B",
+            "Potential_Diamond_A"
+          ],
+          "rarity": 2,
+          "build": 1,
+          "type": 2,
+          "params": [
+            {
+              "idx": 2,
+              "values": [
+                "受到的火系傷害",
+                "受到的火系傷害",
+                "受到的火系傷害",
+                "受到的火系傷害",
+                "受到的火系傷害",
+                "受到的火系傷害",
+                "受到的火系傷害",
+                "受到的火系傷害",
+                "受到的火系傷害"
+              ]
+            },
+            {
+              "idx": 1,
+              "values": [
+                "10",
+                "10",
+                "12",
+                "12",
+                "14",
+                "16",
+                "16",
+                "16",
+                "16"
+              ]
+            },
+            {
+              "idx": 3,
+              "values": [
+                "0.5%",
+                "0.8%",
+                "1.1%",
+                "1.4%",
+                "1.7%",
+                "2%",
+                "2.2%",
+                "2.3%",
+                "2.5%"
+              ]
+            },
+            {
+              "idx": 4,
+              "values": [
+                "3"
+              ]
+            },
+            {
+              "idx": 5,
+              "values": [
+                "12"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 512126,
+          "name": "轉幅提升",
+          "descShort": "獲得<span style=\"color:#6A90EB\">旋刃</span>使「火花轉輪」和「迴旋魔刃」的&Param1&提升。\n當<span style=\"color:#6A90EB\">旋刃</span>疊加至10層後，「迴旋魔刃」使敵人&Param3&提升。",
+          "descLong": "獲得<span style=\"color:#6A90EB\">旋刃</span>後，「火花轉輪」和「迴旋魔刃」的&Param1&提升<span style=\"color:#ec6d21\">&Param2&</span>。\n當<span style=\"color:#6A90EB\">旋刃</span>疊加至10層後，「迴旋魔刃」造成傷害時使敵人&Param3&提升<span style=\"color:#ec6d21\">&Param4&</span>，持續&Param5&秒，可疊加&Param6&層。",
+          "icons": [
+            "12101_Potential_22_A",
+            "Potential_Triangle_B",
+            "Potential_Triangle_A"
+          ],
+          "rarity": 1,
+          "build": 1,
+          "type": 2,
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "技能暴擊率",
+                "技能暴擊率",
+                "技能暴擊率",
+                "技能暴擊率",
+                "技能暴擊率",
+                "技能暴擊率",
+                "技能暴擊率",
+                "技能暴擊率",
+                "技能暴擊率"
+              ]
+            },
+            {
+              "idx": 3,
+              "values": [
+                "受到的火系傷害",
+                "受到的火系傷害",
+                "受到的火系傷害",
+                "受到的火系傷害",
+                "受到的火系傷害",
+                "受到的火系傷害",
+                "受到的火系傷害",
+                "受到的火系傷害",
+                "受到的火系傷害"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "5%",
+                "8%",
+                "11%",
+                "14%",
+                "17%",
+                "20%",
+                "20%",
+                "20%",
+                "20%"
+              ]
+            },
+            {
+              "idx": 4,
+              "values": [
+                "0.7%",
+                "1.2%",
+                "1.6%",
+                "2.1%",
+                "2.5%",
+                "3%",
+                "3.4%",
+                "3.7%",
+                "4%"
+              ]
+            },
+            {
+              "idx": 5,
+              "values": [
+                "3"
+              ]
+            },
+            {
+              "idx": 6,
+              "values": [
+                "12"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 512127,
+          "name": "迴旋共振",
+          "descShort": "當<span style=\"color:#6A90EB\">旋刃</span>疊加至10層後，楓的&Param1&提升。\n楓不在場時，主控角色觸發<span style=\"color:#6A90EB\">火系印記</span>並產生<span style=\"color:#6A90EB\">灼炎</span>後，全隊角色的&Param4&提升。",
+          "descLong": "當<span style=\"color:#6A90EB\">旋刃</span>疊加至10層後，楓的&Param1&提升<span style=\"color:#ec6d21\">&Param2&</span>，持續&Param3&秒。\n楓不在場時，主控角色觸發<span style=\"color:#6A90EB\">火系印記</span>並產生<span style=\"color:#6A90EB\">灼炎</span>後，全隊角色的&Param4&提升<span style=\"color:#ec6d21\">&Param5&</span>，持續&Param6&秒。",
+          "icons": [
+            "Common_Potential_14_A",
+            "Potential_Round_B",
+            "Potential_Round_A"
+          ],
+          "rarity": 1,
+          "build": 1,
+          "type": 2,
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "攻擊",
+                "攻擊",
+                "攻擊",
+                "攻擊",
+                "攻擊",
+                "攻擊",
+                "攻擊",
+                "攻擊",
+                "攻擊"
+              ]
+            },
+            {
+              "idx": 4,
+              "values": [
+                "技能暴擊率",
+                "技能暴擊率",
+                "技能暴擊率",
+                "技能暴擊率",
+                "技能暴擊率",
+                "技能暴擊率",
+                "技能暴擊率",
+                "技能暴擊率",
+                "技能暴擊率"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "15%",
+                "24%",
+                "33%",
+                "42%",
+                "51%",
+                "60%",
+                "66%",
+                "70.5%",
+                "75%"
+              ]
+            },
+            {
+              "idx": 3,
+              "values": [
+                "8"
+              ]
+            },
+            {
+              "idx": 5,
+              "values": [
+                "7.5%",
+                "12%",
+                "16.5%",
+                "21%",
+                "25.5%",
+                "30%",
+                "30%",
+                "30%",
+                "30%"
+              ]
+            },
+            {
+              "idx": 6,
+              "values": [
+                "4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 512128,
+          "name": "飛紅回刺",
+          "descShort": "主控角色觸發<span style=\"color:#6A90EB\">火系印記</span>後，強化楓的「飛紅刺」。\n「飛紅刺」的&Param1&提升，並使敵人&Param3&提升。",
+          "descLong": "主控角色觸發<span style=\"color:#6A90EB\">火系印記</span>後的15秒內，楓下一次施放「飛紅刺」時，會連續施放兩次。\n楓造成「飛紅刺」的&Param1&提升<span style=\"color:#ec6d21\">&Param2&</span>。「飛紅刺」造成傷害時，使敵人的&Param3&提升<span style=\"color:#ec6d21\">&Param4&</span>，持續&Param5&秒，可疊加&Param6&層。",
+          "icons": [
+            "12101_Potential_24_A",
+            "Potential_Diamond_B",
+            "Potential_Diamond_A"
+          ],
+          "rarity": 2,
+          "build": 2,
+          "type": 2,
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "暴擊傷害",
+                "暴擊傷害",
+                "暴擊傷害",
+                "暴擊傷害",
+                "暴擊傷害",
+                "暴擊傷害",
+                "暴擊傷害",
+                "暴擊傷害",
+                "暴擊傷害"
+              ]
+            },
+            {
+              "idx": 3,
+              "values": [
+                "受到的火系傷害",
+                "受到的火系傷害",
+                "受到的火系傷害",
+                "受到的火系傷害",
+                "受到的火系傷害",
+                "受到的火系傷害",
+                "受到的火系傷害",
+                "受到的火系傷害",
+                "受到的火系傷害"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "7.5%",
+                "12%",
+                "16.5%",
+                "21%",
+                "25.5%",
+                "30%",
+                "30%",
+                "30%",
+                "30%"
+              ]
+            },
+            {
+              "idx": 4,
+              "values": [
+                "1.5%",
+                "2.4%",
+                "3.3%",
+                "4.2%",
+                "5.1%",
+                "6%",
+                "6.6%",
+                "7%",
+                "7.5%"
+              ]
+            },
+            {
+              "idx": 5,
+              "values": [
+                "4"
+              ]
+            },
+            {
+              "idx": 6,
+              "values": [
+                "4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 512129,
+          "name": "光芒四射",
+          "descShort": "如果隊伍中存在火系先鋒角色或「花令旅團」角色，楓施放「飛紅刺」時，全隊角色的&Param1&提升。",
+          "descLong": "如果隊伍中存在火系先鋒角色或「花令旅團」角色，楓施放「飛紅刺」時，全隊角色的&Param1&提升<span style=\"color:#ec6d21\">&Param2&</span>，持續&Param3&秒，可疊加&Param4&層。",
+          "icons": [
+            "Common_Potential_15_A",
+            "Potential_Triangle_B",
+            "Potential_Triangle_A"
+          ],
+          "rarity": 1,
+          "build": 2,
+          "type": 2,
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "攻擊",
+                "攻擊",
+                "攻擊",
+                "攻擊",
+                "攻擊",
+                "攻擊",
+                "攻擊",
+                "攻擊",
+                "攻擊"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "5%",
+                "8%",
+                "11%",
+                "14%",
+                "17%",
+                "20%",
+                "22%",
+                "23.5%",
+                "25%"
+              ]
+            },
+            {
+              "idx": 3,
+              "values": [
+                "3"
+              ]
+            },
+            {
+              "idx": 4,
+              "values": [
+                "4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 512130,
+          "name": "先頭鼓舞",
+          "descShort": "楓在場時，主控角色普攻暴擊後，楓的&Param1&提升。\n此後一段時間，楓的普攻傷害使敵人&Param5&提升。",
+          "descLong": "楓在場時，主控角色的普攻傷害產生暴擊後，楓的&Param1&提升<span style=\"color:#ec6d21\">&Param2&</span>，持續&Param3&秒，可疊加&Param4&層。\n此後&Param3&秒內，楓的普攻傷害使敵人&Param5&提升<span style=\"color:#ec6d21\">&Param6&</span>，持續&Param7&秒，可疊加&Param8&層。",
+          "icons": [
+            "Common_Potential_8_A",
+            "Potential_Round_B",
+            "Potential_Round_A"
+          ],
+          "rarity": 1,
+          "build": 2,
+          "type": 2,
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "普攻傷害",
+                "普攻傷害",
+                "普攻傷害",
+                "普攻傷害",
+                "普攻傷害",
+                "普攻傷害",
+                "普攻傷害",
+                "普攻傷害",
+                "普攻傷害"
+              ]
+            },
+            {
+              "idx": 5,
+              "values": [
+                "受到的火系傷害",
+                "受到的火系傷害",
+                "受到的火系傷害",
+                "受到的火系傷害",
+                "受到的火系傷害",
+                "受到的火系傷害",
+                "受到的火系傷害",
+                "受到的火系傷害",
+                "受到的火系傷害"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "3.1%",
+                "5%",
+                "6.8%",
+                "8.7%",
+                "10.6%",
+                "12.5%",
+                "13.7%",
+                "14.6%",
+                "15.6%"
+              ]
+            },
+            {
+              "idx": 3,
+              "values": [
+                "8"
+              ]
+            },
+            {
+              "idx": 4,
+              "values": [
+                "4"
+              ]
+            },
+            {
+              "idx": 6,
+              "values": [
+                "0.7%",
+                "1.2%",
+                "1.6%",
+                "2.1%",
+                "2.5%",
+                "3%",
+                "3.4%",
+                "3.8%",
+                "4%"
+              ]
+            },
+            {
+              "idx": 7,
+              "values": [
+                "2"
+              ]
+            },
+            {
+              "idx": 8,
+              "values": [
+                "12"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 512131,
+          "name": "姐姐的鼓勵",
+          "descShort": "當全隊均為火系角色或「花令旅團」角色時，全隊角色的&Param1&提升，均衡和輔助角色的&Param3&額外提升。",
+          "descLong": "當全隊均為火系角色或「花令旅團」角色時，全隊角色的&Param1&提升<span style=\"color:#ec6d21\">&Param2&</span>，均衡和輔助角色的&Param3&額外提升<span style=\"color:#ec6d21\">&Param4&</span>。",
+          "icons": [
+            "Common_Potential_15_A",
+            "Potential_Diamond_B",
+            "Potential_Diamond_A"
+          ],
+          "rarity": 2,
+          "build": 3,
+          "type": 2,
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "暴擊傷害",
+                "暴擊傷害",
+                "暴擊傷害",
+                "暴擊傷害",
+                "暴擊傷害",
+                "暴擊傷害",
+                "暴擊傷害",
+                "暴擊傷害",
+                "暴擊傷害"
+              ]
+            },
+            {
+              "idx": 3,
+              "values": [
+                "暴擊率",
+                "暴擊率",
+                "暴擊率",
+                "暴擊率",
+                "暴擊率",
+                "暴擊率",
+                "暴擊率",
+                "暴擊率",
+                "暴擊率"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "15%",
+                "24%",
+                "33%",
+                "42%",
+                "51%",
+                "60%",
+                "66%",
+                "70.5%",
+                "75%"
+              ]
+            },
+            {
+              "idx": 4,
+              "values": [
+                "7.5%",
+                "12%",
+                "16.5%",
+                "21%",
+                "25.5%",
+                "30%",
+                "30%",
+                "30%",
+                "30%"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 512132,
+          "name": "姐姐的庇護",
+          "descShort": "主控角色受到傷害時，獲得護盾。",
+          "descLong": "主控角色受到傷害時，立即獲得一個楓基礎最大生命<span style=\"color:#ec6d21\">&Param1&</span>的護盾，持續&Param2&秒。該效果每12秒最多觸發1次。",
+          "icons": [
+            "Common_Potential_25_A",
+            "Potential_Triangle_B",
+            "Potential_Triangle_A"
+          ],
+          "rarity": 1,
+          "build": 3,
+          "type": 2,
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "3.7%",
+                "6%",
+                "8.2%",
+                "10.5%",
+                "12.7%",
+                "15%",
+                "16%",
+                "17%",
+                "18%"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "6",
+                "6",
+                "6",
+                "6",
+                "6",
+                "6",
+                "6",
+                "6",
+                "6"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 512133,
+          "name": "楓林如火",
+          "descShort": "隊伍中任意火系角色觸發<span style=\"color:#6A90EB\">火系印記</span>後，提升楓的&Param1&。",
+          "descLong": "隊伍中任意火系角色觸發<span style=\"color:#6A90EB\">火系印記</span>後，楓的&Param1&提升<span style=\"color:#ec6d21\">&Param2&</span>，持續&Param3&秒，可疊加&Param4&層。",
+          "icons": [
+            "Common_Potential_11_A",
+            "Potential_Round_B",
+            "Potential_Round_A"
+          ],
+          "rarity": 1,
+          "build": 3,
+          "type": 2,
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "攻擊",
+                "攻擊",
+                "攻擊",
+                "攻擊",
+                "攻擊",
+                "攻擊",
+                "攻擊",
+                "攻擊",
+                "攻擊"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "2.5%",
+                "4%",
+                "5.5%",
+                "7%",
+                "8.5%",
+                "10%",
+                "11%",
+                "11.7%",
+                "12.5%"
+              ]
+            },
+            {
+              "idx": 3,
+              "values": [
+                "10"
+              ]
+            },
+            {
+              "idx": 4,
+              "values": [
+                "6"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 512141,
+          "name": "輪轉·全開",
+          "descShort": "楓施放絕招「輪轉燎原」時，提升楓的&Param1&。",
+          "descLong": "楓施放絕招「輪轉燎原」時，楓的&Param1&提升<span style=\"color:#ec6d21\">&Param2&</span>，持續&Param3&秒。",
+          "icons": [
+            "Common_Potential_11_A",
+            "Potential_Diamond_B",
+            "Potential_Diamond_A"
+          ],
+          "rarity": 1,
+          "build": 3,
+          "type": 3,
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "絕招傷害",
+                "絕招傷害",
+                "絕招傷害",
+                "絕招傷害",
+                "絕招傷害",
+                "絕招傷害",
+                "絕招傷害",
+                "絕招傷害",
+                "絕招傷害"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "15%",
+                "24%",
+                "33%",
+                "42%",
+                "51%",
+                "60%",
+                "66%",
+                "70.5%",
+                "75%"
+              ]
+            },
+            {
+              "idx": 3,
+              "values": [
+                "10"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 512142,
+          "name": "輪轉·平息",
+          "descShort": "絕招「輪轉燎原」造成傷害時，降低敵人&Param1&。",
+          "descLong": "絕招「輪轉燎原」造成傷害時，使敵人&Param1&降低<span style=\"color:#ec6d21\">&Param2&</span>，持續&Param3&秒。",
+          "icons": [
+            "Common_Potential_8_A",
+            "Potential_Triangle_B",
+            "Potential_Triangle_A"
+          ],
+          "rarity": 1,
+          "build": 3,
+          "type": 3,
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "攻擊",
+                "攻擊",
+                "攻擊",
+                "攻擊",
+                "攻擊",
+                "攻擊",
+                "攻擊",
+                "攻擊",
+                "攻擊"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "-6%",
+                "-9.6%",
+                "-13.2%",
+                "-16.8%",
+                "-20.4%",
+                "-24%",
+                "-26.4%",
+                "-28.2%",
+                "-30%"
+              ]
+            },
+            {
+              "idx": 3,
+              "values": [
+                "5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 512143,
+          "name": "輪轉·續刃",
+          "descShort": "絕招「輪轉燎原」持續期間，每隔一段時間發射「輪刃」攻擊隨機敵人。",
+          "descLong": "絕招「輪轉燎原」持續期間，每2秒發射4枚「輪刃」攻擊隨機敵人，造成攻擊力<span style=\"color:#ec6d21\">&Param1&</span>的火系絕招傷害。",
+          "icons": [
+            "12101_Potential_41_A",
+            "Potential_Round_B",
+            "Potential_Round_A"
+          ],
+          "rarity": 1,
+          "build": 3,
+          "type": 3,
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "30%",
+                "48%",
+                "66%",
+                "84%",
+                "102%",
+                "120%",
+                "132%",
+                "141%",
+                "150%",
+                "0%",
+                "0%",
+                "0%",
+                "0%"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": 123,
       "name": "杏子",
       "class": 3,
@@ -53848,7 +55447,7 @@
           "id": 516121,
           "name": "戰術聯繪",
           "descShort": "「觀測點」持續時間延長，最多可同時存在2個「觀測點」。「戰術製圖」傷害間隔縮短。「戰術製圖」造成傷害時，可使目標&Param1&提升。",
-          "descLong": "「觀測點」持續時間延長10秒，最多可同時存在2個「觀測點」。「戰術製圖」的傷害間隔縮短，對同一目標每秒最多造成1次傷害。全隊皆為地系角色時，「戰術製圖」造成傷害後，可使目標的&Param1&提升<span style=\"color:#0abec5\">&Param2&</span>，持續&Param3&秒，可疊加&Param4&層。",
+          "descLong": "「觀測點」持續時間延長10秒，最多可同時存在2個「觀測點」。「戰術製圖」傷害間隔縮短，對同一目標每秒最多造成1次傷害。全隊為地系角色時，「戰術製圖」造成傷害可使目標&Param1&提升<span style=\"color:#0abec5\">&Param2&</span>，持續&Param3&秒，可疊加&Param4&層。",
           "icons": [
             "16101_Potential_21_A"
           ],
@@ -54088,7 +55687,7 @@
           "id": 516127,
           "name": "躍階繪域",
           "descShort": "優葉每次施放援護技能，「觀測點」進階2次。「戰術製圖」造成的&Param1&提升。",
-          "descLong": "優葉每施放1次援護技能「區域標繪」，「觀測點」進階時可進階2次。「戰術製圖」造成傷害時，「戰術製圖」造成的&Param1&提升<span style=\"color:#ec6d21\">&Param2&</span>，持續&Param3&秒，可疊加&Param4&層。",
+          "descLong": "優葉每施放1次援護技能「區域標繪」，「觀測點」在進階時可進階2次。「戰術製圖」造成傷害時，「戰術製圖」造成的&Param1&提升<span style=\"color:#ec6d21\">&Param2&</span>，持續&Param3&秒，可疊加&Param4&層。",
           "icons": [
             "16101_Potential_27_A",
             "Potential_Round_B",
@@ -65072,7 +66671,7 @@
         },
         {
           "name": "鐵與愛的懷抱",
-          "desc": "隊伍中的地系角色攻擊力提升<span style=\"color:#ec6d21\">&Param1&</span>。\n任意地系角色造成技能傷害時，如果地系援護角色在場，本次技能提升<span style=\"color:#ec6d21\">&Param2&</span>。",
+          "desc": "隊伍中的地系角色的攻擊力提升<span style=\"color:#ec6d21\">&Param1&</span>。\n任意地系角色造成技能傷害時，如果地系援護角色在場，本次技能傷害提升<span style=\"color:#ec6d21\">&Param2&</span>。",
           "params": [
             {
               "idx": 1,
@@ -70378,6 +71977,381 @@
         }
       ],
       "bg": 4069
+    },
+    {
+      "id": 214070,
+      "name": "樂在其中",
+      "desc": "無論是嘈雜的工地，還是忙碌的餐廳，\n抑或人來人往的櫃檯、微醺的夢中…\n那些與汗水相伴的季節早已遠去。\n身後兩個小小的身影，已成為了不起的旅人。\n如今的屋簷下，又多了一位新的家人。\n回首這一切，少女如此說道——\n她們的笑容，便是我的幸福。\n為了重要之人而奔波。\n樂在其中。",
+      "element": 2,
+      "rarity": 1,
+      "skills": [
+        {
+          "name": "樂在其中",
+          "desc": "主控角色獲得護盾時，火系均衡角色獲得「楓火」：火系傷害提升<span style=\"color:#ec6d21\">&Param1&</span>，持續&Param2&秒。\n附帶「楓火」的角色造成技能傷害時，使目標受到火系技能傷害提升<span style=\"color:#ec6d21\">&Param3&</span>，受到火系普攻傷害提升<span style=\"color:#ec6d21\">&Param4&</span>，持續&Param5&秒。",
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "30%",
+                "36%",
+                "42%",
+                "48%",
+                "54%",
+                "60%"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "15",
+                "15",
+                "15",
+                "15",
+                "15",
+                "15"
+              ]
+            },
+            {
+              "idx": 3,
+              "values": [
+                "15%",
+                "18%",
+                "21%",
+                "24%",
+                "27%",
+                "30%"
+              ]
+            },
+            {
+              "idx": 4,
+              "values": [
+                "10%",
+                "12%",
+                "14%",
+                "16%",
+                "18%",
+                "20%"
+              ]
+            },
+            {
+              "idx": 5,
+              "values": [
+                "6",
+                "6",
+                "6",
+                "6",
+                "6",
+                "6"
+              ]
+            }
+          ],
+          "notes": []
+        },
+        {
+          "name": "紅楓漫舞",
+          "desc": "全隊火系傷害提升<span style=\"color:#ec6d21\">&Param1&</span>。\n火系均衡角色造成技能傷害後，隊伍內火系角色和花令旅團成員造成的技能暴擊傷害提升<span style=\"color:#ec6d21\">&Param2&</span>，持續&Param3&秒。\n火系均衡角色造成普攻傷害後，隊伍內火系角色和花令旅團成員造成的普攻暴擊傷害提升<span style=\"color:#ec6d21\">&Param4&</span>，持續&Param5&秒。",
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "4%",
+                "8%",
+                "12%",
+                "16%",
+                "20%"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "15%",
+                "20%",
+                "25%",
+                "30%",
+                "35%"
+              ]
+            },
+            {
+              "idx": 3,
+              "values": [
+                "5",
+                "5",
+                "5",
+                "5",
+                "5"
+              ]
+            },
+            {
+              "idx": 4,
+              "values": [
+                "15%",
+                "20%",
+                "25%",
+                "30%",
+                "35%"
+              ]
+            },
+            {
+              "idx": 5,
+              "values": [
+                "5",
+                "5",
+                "5",
+                "5",
+                "5"
+              ]
+            }
+          ],
+          "notes": [
+            {
+              "id": 90011,
+              "values": [
+                10,
+                25,
+                40,
+                55,
+                70
+              ]
+            },
+            {
+              "id": 90019,
+              "values": [
+                10,
+                25,
+                40,
+                55,
+                70
+              ]
+            }
+          ]
+        },
+        {
+          "name": "熾焰錦簇",
+          "desc": "均衡角色獲得「楓火」時，隊伍內火系角色和花令旅團成員造成的普攻和技能傷害提升<span style=\"color:#ec6d21\">&Param1&</span>，持續&Param2&秒。",
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "9%",
+                "18%",
+                "27%",
+                "36%",
+                "45%"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "15",
+                "15",
+                "15",
+                "15",
+                "15"
+              ]
+            }
+          ],
+          "notes": [
+            {
+              "id": 90011,
+              "values": [
+                15,
+                30,
+                45,
+                60,
+                75
+              ]
+            },
+            {
+              "id": 90012,
+              "values": [
+                15,
+                30,
+                45,
+                60,
+                75
+              ]
+            },
+            {
+              "id": 90019,
+              "values": [
+                15,
+                30,
+                45,
+                60,
+                75
+              ]
+            }
+          ]
+        }
+      ],
+      "bg": 4070
+    },
+    {
+      "id": 214071,
+      "name": "歡迎回家",
+      "desc": "推開協會之家大門的前一秒，\n楓才發現，自己一路上念著的，\n原來只是那句再熟悉不過的——\n「歡迎回家。」",
+      "element": 2,
+      "rarity": 1,
+      "skills": [
+        {
+          "name": "歡迎回家",
+          "desc": "主控角色獲得護盾時，火系均衡角色獲得「炬火」：攻擊力提升<span style=\"color:#ec6d21\">&Param1&</span>，持續&Param2&秒。\n附帶「炬火」的角色造成普攻傷害時，火系主控角色造成的技能傷害提升<span style=\"color:#ec6d21\">&Param3&</span>，持續&Param4&秒。",
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "6%",
+                "7.2%",
+                "8.4%",
+                "9.6%",
+                "10.8%",
+                "12%"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "15",
+                "15",
+                "15",
+                "15",
+                "15",
+                "15"
+              ]
+            },
+            {
+              "idx": 3,
+              "values": [
+                "7.5%",
+                "9%",
+                "10.5%",
+                "12%",
+                "13.5%",
+                "15%"
+              ]
+            },
+            {
+              "idx": 4,
+              "values": [
+                "15",
+                "15",
+                "15",
+                "15",
+                "15",
+                "15"
+              ]
+            }
+          ],
+          "notes": []
+        },
+        {
+          "name": "聚火成炬",
+          "desc": "隊伍中火系角色和花令旅團成員攻擊力提升<span style=\"color:#ec6d21\">&Param1&</span>。\n「炬火」獲得額外效果：普攻傷害提升<span style=\"color:#ec6d21\">&Param2&</span>。",
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "2%",
+                "4%",
+                "6%",
+                "8%",
+                "10%"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "3%",
+                "6%",
+                "9%",
+                "12%",
+                "15%"
+              ]
+            }
+          ],
+          "notes": [
+            {
+              "id": 90013,
+              "values": [
+                10,
+                25,
+                40,
+                55,
+                70
+              ]
+            },
+            {
+              "id": 90019,
+              "values": [
+                10,
+                25,
+                40,
+                55,
+                70
+              ]
+            }
+          ]
+        },
+        {
+          "name": "燈火歸途",
+          "desc": "均衡角色獲得「楓火」時，隊伍內火系角色和花令旅團成員造成的技能傷害提升<span style=\"color:#ec6d21\">&Param1&</span>，持續&Param2&秒。",
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "5%",
+                "10%",
+                "15%",
+                "20%",
+                "25%"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "15",
+                "15",
+                "15",
+                "15",
+                "15"
+              ]
+            }
+          ],
+          "notes": [
+            {
+              "id": 90011,
+              "values": [
+                15,
+                30,
+                45,
+                60,
+                75
+              ]
+            },
+            {
+              "id": 90016,
+              "values": [
+                15,
+                30,
+                45,
+                60,
+                75
+              ]
+            },
+            {
+              "id": 90019,
+              "values": [
+                15,
+                30,
+                45,
+                60,
+                75
+              ]
+            }
+          ]
+        }
+      ],
+      "bg": 4071
     }
   ]
 }
