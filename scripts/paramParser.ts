@@ -1,5 +1,4 @@
-import
-{
+import {
   warnings,
   getJson,
   getLangJson,
@@ -7,17 +6,20 @@ import
   roundIfDecimal,
 } from "./global.js";
 
-const processEnum = (value: string, fields: string[]) =>
-{
-  if (fields[1] !== "EAT")
-    throw new Error("Expected EAT, unsupported value: " + fields[1]);
-
-  const key = `UIText.Enums_Effect_${value}.1`;
-  return getLangJson("UIText")[key];
+const processEnum = (value: string, fields: string[]) => {
+  if (fields[1] === "EAT") {
+    const key = `UIText.Enums_Effect_${value}.1`;
+    return getLangJson("UIText")[key];
+  } else if (fields[1] === "PAT") {
+    // LevelQuestTarget.16604011.1
+    const key = `UIText.Enums_Effect_${value}.1`;
+    return getLangJson("UIText")[key];
+  } else {
+    throw new Error("unsupported enum value: " + fields[1]);
+  }
 };
 
-const formatValue = (value: number, format: string) =>
-{
+const formatValue = (value: number, format: string) => {
   // Numerical ops
   if (format.includes("10K")) value /= 10000;
   if (format.includes("Hd")) value *= 100;
@@ -51,8 +53,7 @@ const parserConfig: any = {
     // Most of the values are numerical and can be parsed as such
     Default: {
       formats: ["Pct", "Hd", "10K", "Fixed"],
-      process: (value: any, fields: string[]) =>
-      {
+      process: (value: any, fields: string[]) => {
         return formatValue(parseNumberStrict(value), fields[0]);
       },
     },
@@ -70,8 +71,7 @@ const parserConfig: any = {
     },
     Title: {
       formats: ["Text"],
-      process: (value: any, fields: string[]) =>
-      {
+      process: (value: any, fields: string[]) => {
         return getLangJson("Skill")[value];
       },
     },
@@ -81,19 +81,16 @@ const parserConfig: any = {
   HitDamage: {
     Default: {
       formats: ["10K"],
-      process: (value: any, fields: string[]) =>
-      {
+      process: (value: any, fields: string[]) => {
         // value is an object in HitDamage.json
         // Assumption that SkillAbsAmend is always 0. This obj is also used for bosses?
         // In any case, it's not always 0 so lets check for it
-        if (value["SkillAbsAmend"][0] !== 0)
-        {
+        if (value["SkillAbsAmend"][0] !== 0) {
           throw new Error(`SkillAbsAmend is not 0 for HitDamage`);
         }
 
         const percentages: string[] = value["SkillPercentAmend"];
-        return percentages.map((percentage) =>
-        {
+        return percentages.map((percentage) => {
           // Normally we pass through filter and process 10K, but these values seem to ignore it...
           return parseNumberStrict(percentage) / 10000 + "%";
         });
@@ -102,8 +99,7 @@ const parserConfig: any = {
   },
 };
 
-function generateLevelId(baseId: string, level: number)
-{
+function generateLevelId(baseId: string, level: number) {
   // 14309021
   // 143090 2       1
   // |----|--|-----------|
@@ -119,8 +115,7 @@ function processValue(
   json: any,
   key: string | null,
   process: (value: any, fields: string[]) => string,
-): string
-{
+): string {
   let obj = json[id];
   if (key !== null) obj = obj[key];
   if (!obj)
@@ -134,21 +129,17 @@ function processLevelUpValues(
   json: any,
   key: string | null,
   process: (value: any, fields: string[]) => string,
-): string[]
-{
+): string[] {
   const data: string[] = [];
   let index = 1;
   let valid = true;
 
-  while (valid)
-  {
+  while (valid) {
     const id = generateLevelId(baseId, index);
 
-    if (id in json === false)
-    {
+    if (id in json === false) {
       valid = false;
-      if (index < 10)
-      {
+      if (index < 10) {
         throw new Error(
           `Level is too low for paramValue with base ID ${baseId}. Tried id ${id}`,
         );
@@ -163,8 +154,7 @@ function processLevelUpValues(
   return data;
 }
 
-function parseParam(param: string)
-{
+function parseParam(param: string) {
   // EX: "Param1": "Shield,LevelUp,12354101,ReferenceScale,10KHdPct",
   const parts = param.split(",");
   const category = parts[0];
@@ -172,8 +162,7 @@ function parseParam(param: string)
   const id = parts[2]; // 12354101
   const fields = parts.slice(3); // ["ReferenceScale","10KHdPct"]
 
-  try
-  {
+  try {
     // Get the processor
     let processor = parserConfig[category];
     if (!processor) processor = parserConfig.Default;
@@ -181,12 +170,10 @@ function parseParam(param: string)
     if (!fieldProcessor) fieldProcessor = processor.Default;
     processor = fieldProcessor;
 
-    const validateFormat = (format: string) =>
-    {
+    const validateFormat = (format: string) => {
       // Check if we can exhaust all formats
       // The formats decide how the number should be interpeted
-      for (const f of processor.formats)
-      {
+      for (const f of processor.formats) {
         format = format.replace(f, "");
       }
       if (format.length > 0)
@@ -194,8 +181,7 @@ function parseParam(param: string)
     };
 
     let values: string[];
-    switch (method)
-    {
+    switch (method) {
       case "NoLevel":
         validateFormat(fields[1]);
         values = [
@@ -213,33 +199,36 @@ function parseParam(param: string)
         // LevelUp refers to category without Value
         // Not sure why, it seems to be some meta file but we
         // can get level info from the corresponding Value file
-        try
-        {
-          values = [...processLevelUpValues(
-            id,
-            fields,
-            getJson(category + "Value"),
-            fields[0],
-            processor.process,
-          )];
-        } catch (e)
-        {
-          // Might need to handle more generically, but sometimes LevelUp specifier is specified, but no levelUp entries exist
-          // if (category === "ScriptParameter" || category === "Shield" || category === "OnceAdditionalAttribute")
-          if (true)
-          {
-            warnings.push(id + " Specified LevelUp but there were no level up values");
-            values = [processValue(
+        try {
+          values = [
+            ...processLevelUpValues(
               id,
               fields,
               getJson(category + "Value"),
               fields[0],
               processor.process,
-            )];
-          }
-          else
-          {
-            throw new Error(`${e} | file ${category + "Value"} params ${fields[0]}`);
+            ),
+          ];
+        } catch (e) {
+          // Might need to handle more generically, but sometimes LevelUp specifier is specified, but no levelUp entries exist
+          // if (category === "ScriptParameter" || category === "Shield" || category === "OnceAdditionalAttribute")
+          if (true) {
+            warnings.push(
+              id + " Specified LevelUp but there were no level up values",
+            );
+            values = [
+              processValue(
+                id,
+                fields,
+                getJson(category + "Value"),
+                fields[0],
+                processor.process,
+              ),
+            ];
+          } else {
+            throw new Error(
+              `${e} | file ${category + "Value"} params ${fields[0]}`,
+            );
           }
         }
         break;
@@ -258,13 +247,11 @@ function parseParam(param: string)
 
     // Check for null values
     values = values.flat();
-    if (values.some((value) => value === undefined))
-    {
+    if (values.some((value) => value === undefined)) {
       throw new Error(`Null value found for ${param}`);
     }
     return values;
-  } catch (error)
-  {
+  } catch (error) {
     console.error(`Failed to get value for ${param}`);
     throw error;
   }

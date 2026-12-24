@@ -1265,7 +1265,8 @@
             }
           ]
         }
-      ]
+      ],
+      "release": 1
     },
     {
       "id": 107,
@@ -2559,7 +2560,8 @@
             }
           ]
         }
-      ]
+      ],
+      "release": 1
     },
     {
       "id": 108,
@@ -3815,7 +3817,8 @@
             }
           ]
         }
-      ]
+      ],
+      "release": 1
     },
     {
       "id": 110,
@@ -3835,8 +3838,8 @@
         {
           "id": 511001,
           "name": "Step Kicking",
-          "descShort": "The Main Skill deals additional damage.",
-          "descLong": "When casting Elegant Parade (Main Skill), Firenze deals an additional <span style=\"color:#0abec5\">&Param1& x3</span> of ATK as AoE Umbra Skill DMG.",
+          "descShort": "The Main Skill deals additional damage. Casting Elegant Parade (Main Skill) grants Super Armor.",
+          "descLong": "When casting Elegant Parade (Main Skill), Firenze deals an additional <span style=\"color:#0abec5\">&Param1& x3</span> of ATK as AoE Umbra Skill DMG. Firenze gains Super Armor when casting Elegant Parade (Main Skill).",
           "icons": [
             "11001_Potential_01_A"
           ],
@@ -3847,19 +3850,19 @@
             {
               "idx": 1,
               "values": [
-                "55%",
-                "63%",
-                "71%",
-                "95%",
-                "103%",
-                "111%",
-                "126%",
-                "133%",
-                "139%",
-                "152%",
-                "163%",
-                "174%",
-                "185%"
+                "85%",
+                "97%",
+                "110%",
+                "148%",
+                "160%",
+                "172%",
+                "195%",
+                "205%",
+                "216%",
+                "236%",
+                "253%",
+                "270%",
+                "287%"
               ]
             }
           ]
@@ -3867,8 +3870,8 @@
         {
           "id": 511002,
           "name": "Nimble Step",
-          "descShort": "When Firenze's Main Skill deals DMG for a certain number of times, she creates a domain that deals continuous AoE DMG and boosts her &Param3&.",
-          "descLong": "After Firenze's Elegant Parade (Main Skill) deals DMG <span style=\"color:#0abec5\">6</span> times, it creates a domain for &Param1&s, dealing <span style=\"color:#0abec5\">&Param2&</span> of ATK as AoE Umbra Skill DMG every 0.5s and increases Firenze's &Param3& by <span style=\"color:#0abec5\">&Param4&</span>. The domain's DMG can trigger <span style=\"color:#6A90EB\">Umbra Mark</span>.",
+          "descShort": "When Firenze's Main Skill deals DMG for a certain number of times, she creates a domain that deals continuous AoE DMG and boosts her &Param3& and &Param5&.",
+          "descLong": "After Firenze's Elegant Parade (Main Skill) deals DMG <span style=\"color:#0abec5\">6</span> times, it creates a domain for &Param1&s. When active, it deals <span style=\"color:#0abec5\">&Param2&</span> of ATK as AoE Umbra Skill DMG every 0.5s, and increases Firenze's &Param3& by <span style=\"color:#0abec5\">&Param4&</span> and &Param5& by <span style=\"color:#0abec5\">&Param6&</span>. The domain's DMG can trigger <span style=\"color:#6A90EB\">Umbra Mark</span>.",
           "icons": [
             "11001_Potential_02_A"
           ],
@@ -3883,6 +3886,12 @@
               ]
             },
             {
+              "idx": 5,
+              "values": [
+                "DEF"
+              ]
+            },
+            {
               "idx": 1,
               "values": [
                 "7"
@@ -3891,25 +3900,31 @@
             {
               "idx": 2,
               "values": [
-                "67%",
-                "77%",
-                "87%",
-                "118%",
-                "127%",
-                "137%",
-                "155%",
-                "164%",
-                "172%",
-                "188%",
-                "201%",
-                "215%",
-                "228%"
+                "95%",
+                "109%",
+                "123%",
+                "166%",
+                "179%",
+                "193%",
+                "219%",
+                "231%",
+                "242%",
+                "265%",
+                "284%",
+                "303%",
+                "322%"
               ]
             },
             {
               "idx": 4,
               "values": [
-                "5%"
+                "45%"
+              ]
+            },
+            {
+              "idx": 6,
+              "values": [
+                "110"
               ]
             }
           ]
@@ -3918,7 +3933,7 @@
           "id": 511003,
           "name": "Phantom Waltz",
           "descShort": "Firenze automatically summons <span style=\"color:#6A90EB\">Shadow Clones</span>. When casting the Main Skill, increases the number of <span style=\"color:#6A90EB\">Shadow Clones</span> summoned.",
-          "descLong": "Firenze generates <span style=\"color:#0abec5\">1</span> <span style=\"color:#6A90EB\">Shadow Clone</span> every <span style=\"color:#0abec5\">5</span>s.\nWhen casting Elegant Parade (Main Skill), increases the number of <span style=\"color:#6A90EB\">Shadow Clones</span> summoned by <span style=\"color:#0abec5\">&Param1&</span>.",
+          "descLong": "Firenze generates <span style=\"color:#0abec5\">1</span> <span style=\"color:#6A90EB\">Shadow Clone</span> every <span style=\"color:#0abec5\">4</span>s.\nWhen casting Elegant Parade (Main Skill), increases the number of <span style=\"color:#6A90EB\">Shadow Clones</span> summoned by <span style=\"color:#0abec5\">&Param1&</span>.",
           "icons": [
             "11001_Potential_03_A"
           ],
@@ -3949,19 +3964,19 @@
             {
               "idx": 1,
               "values": [
-                "117%",
-                "135%",
-                "152%",
-                "205%",
-                "221%",
-                "238%",
-                "271%",
-                "285%",
-                "299%",
-                "327%",
-                "350%",
-                "374%",
-                "397%"
+                "187%",
+                "215%",
+                "244%",
+                "328%",
+                "354%",
+                "380%",
+                "433%",
+                "455%",
+                "478%",
+                "523%",
+                "560%",
+                "598%",
+                "635%"
               ]
             },
             {
@@ -3995,15 +4010,15 @@
             {
               "idx": 1,
               "values": [
-                "64%",
-                "103%",
-                "141%",
-                "180%",
-                "218%",
-                "256%",
-                "295%",
-                "333%",
-                "372%"
+                "90%",
+                "145%",
+                "199%",
+                "253%",
+                "307%",
+                "362%",
+                "416%",
+                "470%",
+                "524%"
               ]
             },
             {
@@ -4101,15 +4116,15 @@
             {
               "idx": 2,
               "values": [
-                "4%",
                 "6%",
                 "9%",
-                "11%",
                 "13%",
-                "15%",
-                "18%",
+                "16%",
                 "20%",
-                "22%"
+                "23%",
+                "27%",
+                "30%",
+                "34%"
               ]
             },
             {
@@ -4157,7 +4172,7 @@
             {
               "idx": 1,
               "values": [
-                "1"
+                "2"
               ]
             },
             {
@@ -4208,14 +4223,14 @@
               "idx": 1,
               "values": [
                 "1",
-                "1",
-                "1",
-                "2",
                 "2",
                 "3",
-                "3",
-                "3",
-                "4"
+                "4",
+                "5",
+                "6",
+                "6",
+                "6",
+                "6"
               ]
             },
             {
@@ -4281,8 +4296,8 @@
         {
           "id": 511011,
           "name": "Hunting Command",
-          "descShort": "Each Umbra Trekker in the squad increases Firenze's &Param1&.",
-          "descLong": "For each Umbra Trekker in the squad, increases Firenze's &Param1& by <span style=\"color:#ec6d21\">&Param2&</span>.",
+          "descShort": "Each Umbra Trekker in the squad increases Firenze's &Param1&. When Firenze triggers an <span style=\"color:#6A90EB\">Umbra Mark</span>, restores a certain amount of Energy to herself.",
+          "descLong": "For each Umbra Trekker in the squad, increases Firenze's &Param1& by <span style=\"color:#ec6d21\">&Param2&</span>. When Firenze triggers an <span style=\"color:#6A90EB\">Umbra Mark</span>, restores <span style=\"color:#ec6d21\">&Param3&</span> Energy to herself. This effect can only be triggered up to &Param5& times every &Param4&s.",
           "icons": [
             "11001_Potential_04_A",
             "Potential_Diamond_B",
@@ -4318,6 +4333,32 @@
                 "31%",
                 "35%",
                 "39%"
+              ]
+            },
+            {
+              "idx": 3,
+              "values": [
+                "2.1",
+                "2.8",
+                "3.4",
+                "4.1",
+                "4.8",
+                "5.5",
+                "6.2",
+                "6.9",
+                "7.6"
+              ]
+            },
+            {
+              "idx": 5,
+              "values": [
+                "1"
+              ]
+            },
+            {
+              "idx": 4,
+              "values": [
+                "1"
               ]
             }
           ]
@@ -5053,7 +5094,8 @@
             }
           ]
         }
-      ]
+      ],
+      "release": 7
     },
     {
       "id": 111,
@@ -6238,7 +6280,8 @@
             }
           ]
         }
-      ]
+      ],
+      "release": 1
     },
     {
       "id": 112,
@@ -7417,7 +7460,8 @@
             }
           ]
         }
-      ]
+      ],
+      "release": 1
     },
     {
       "id": 113,
@@ -8834,7 +8878,8 @@
             }
           ]
         }
-      ]
+      ],
+      "release": 1
     },
     {
       "id": 114,
@@ -10383,7 +10428,8 @@
             }
           ]
         }
-      ]
+      ],
+      "release": 16
     },
     {
       "id": 115,
@@ -11948,7 +11994,8 @@
             }
           ]
         }
-      ]
+      ],
+      "release": 13
     },
     {
       "id": 116,
@@ -13157,7 +13204,8 @@
             }
           ]
         }
-      ]
+      ],
+      "release": 1
     },
     {
       "id": 117,
@@ -14348,7 +14396,8 @@
             }
           ]
         }
-      ]
+      ],
+      "release": 1
     },
     {
       "id": 118,
@@ -15615,7 +15664,8 @@
             }
           ]
         }
-      ]
+      ],
+      "release": 1
     },
     {
       "id": 119,
@@ -16962,7 +17012,8 @@
             }
           ]
         }
-      ]
+      ],
+      "release": 1
     },
     {
       "id": 120,
@@ -18151,7 +18202,8 @@
             }
           ]
         }
-      ]
+      ],
+      "release": 1
     },
     {
       "id": 121,
@@ -18733,8 +18785,8 @@
         {
           "id": 512112,
           "name": "Sisterly Composure",
-          "descShort": "When dodging, increases Kaede's &Param1&.",
-          "descLong": "When dodging, increases Kaede's &Param1& by <span style=\"color:#ec6d21\">&Param2&</span> for &Param3&s.",
+          "descShort": "Kaede can dodge one more time. When dodging, increases her &Param1&.",
+          "descLong": "Kaede can dodge one more time. When dodging, increases Kaede's &Param1& by <span style=\"color:#ec6d21\">&Param2&</span> for &Param3&s.",
           "icons": [
             "Common_Potential_14_A",
             "Potential_Triangle_B",
@@ -18859,8 +18911,8 @@
         {
           "id": 512122,
           "name": "Whirling Surge",
-          "descShort": "After casting Ember Sanctuary (Support Skill), periodically gains <span style=\"color:#6A90EB\">Whirlblade</span>.\nWhile <span style=\"color:#6A90EB\">Sanctuary</span> is active, upon gaining <span style=\"color:#6A90EB\">Whirlblade</span>, fires Whirling Hexblade at the Main Trekker's target and applies <span style=\"color:#6A90EB\">Ignis Mark: Sacred Flame</span>.",
-          "descLong": "After casting Ember Sanctuary (Support Skill), periodically gains <span style=\"color:#6A90EB\">Whirlblade</span>, up to 6 stacks.\nWhile <span style=\"color:#6A90EB\">Sanctuary</span> is active, each time Kaede gains <span style=\"color:#6A90EB\">Whirlblade</span>, she fires a Whirling Hexblade from the Main Trekker at their target, dealing <span style=\"color:#0abec5\">&Param1&</span> of ATK as Ignis Skill DMG and applying <span style=\"color:#6A90EB\">Ignis Mark: Sacred Flame</span>.",
+          "descShort": "After casting Ember Sanctuary (Support Skill), periodically gains <span style=\"color:#6A90EB\">Whirlblade</span>.\nWhile <span style=\"color:#6A90EB\">Sanctuary</span> is active, upon gaining <span style=\"color:#6A90EB\">Whirlblade</span>, fires Whirling Hexblade at the Main Trekker's target and inflicts <span style=\"color:#6A90EB\">Ignis Mark: Sacred Flame</span>.",
+          "descLong": "After casting Ember Sanctuary (Support Skill), gains 1 stack of <span style=\"color:#6A90EB\">Whirlblade</span> per second, up to 6 stacks.\nWhile <span style=\"color:#6A90EB\">Sanctuary</span> is active, each time Kaede gains <span style=\"color:#6A90EB\">Whirlblade</span>, she fires a Whirling Hexblade from the Main Trekker at their target, dealing <span style=\"color:#0abec5\">&Param1&</span> of ATK as Ignis Skill DMG and inflicting <span style=\"color:#6A90EB\">Ignis Mark: Sacred Flame</span>.",
           "icons": [
             "12101_Potential_22_A"
           ],
@@ -19750,7 +19802,8 @@
             }
           ]
         }
-      ]
+      ],
+      "release": 1798152762680
     },
     {
       "id": 123,
@@ -21028,7 +21081,8 @@
             }
           ]
         }
-      ]
+      ],
+      "release": 1
     },
     {
       "id": 125,
@@ -22283,7 +22337,8 @@
             }
           ]
         }
-      ]
+      ],
+      "release": 1
     },
     {
       "id": 126,
@@ -23477,7 +23532,8 @@
             }
           ]
         }
-      ]
+      ],
+      "release": 1
     },
     {
       "id": 127,
@@ -24731,7 +24787,8 @@
             }
           ]
         }
-      ]
+      ],
+      "release": 1
     },
     {
       "id": 130,
@@ -26264,7 +26321,8 @@
             }
           ]
         }
-      ]
+      ],
+      "release": 11
     },
     {
       "id": 132,
@@ -27469,7 +27527,8 @@
             }
           ]
         }
-      ]
+      ],
+      "release": 10
     },
     {
       "id": 133,
@@ -28865,7 +28924,8 @@
             }
           ]
         }
-      ]
+      ],
+      "release": 5
     },
     {
       "id": 134,
@@ -30288,7 +30348,8 @@
             }
           ]
         }
-      ]
+      ],
+      "release": 4
     },
     {
       "id": 135,
@@ -31497,7 +31558,8 @@
             }
           ]
         }
-      ]
+      ],
+      "release": 1
     },
     {
       "id": 137,
@@ -33056,7 +33118,8 @@
             }
           ]
         }
-      ]
+      ],
+      "release": 19
     },
     {
       "id": 139,
@@ -34496,7 +34559,8 @@
             }
           ]
         }
-      ]
+      ],
+      "release": 20
     },
     {
       "id": 140,
@@ -36035,7 +36099,8 @@
             }
           ]
         }
-      ]
+      ],
+      "release": 14
     },
     {
       "id": 141,
@@ -37126,7 +37191,8 @@
             }
           ]
         }
-      ]
+      ],
+      "release": 1
     },
     {
       "id": 142,
@@ -38477,7 +38543,8 @@
             }
           ]
         }
-      ]
+      ],
+      "release": 1
     },
     {
       "id": 143,
@@ -39739,7 +39806,8 @@
             }
           ]
         }
-      ]
+      ],
+      "release": 9
     },
     {
       "id": 144,
@@ -41029,7 +41097,8 @@
             }
           ]
         }
-      ]
+      ],
+      "release": 2
     },
     {
       "id": 145,
@@ -42573,7 +42642,8 @@
             }
           ]
         }
-      ]
+      ],
+      "release": 12
     },
     {
       "id": 147,
@@ -43825,7 +43895,8 @@
             }
           ]
         }
-      ]
+      ],
+      "release": 1
     },
     {
       "id": 149,
@@ -45146,7 +45217,8 @@
             }
           ]
         }
-      ]
+      ],
+      "release": 1
     },
     {
       "id": 150,
@@ -46347,7 +46419,8 @@
             }
           ]
         }
-      ]
+      ],
+      "release": 1
     },
     {
       "id": 155,
@@ -47610,7 +47683,8 @@
             }
           ]
         }
-      ]
+      ],
+      "release": 3
     },
     {
       "id": 156,
@@ -48869,7 +48943,8 @@
             }
           ]
         }
-      ]
+      ],
+      "release": 1
     },
     {
       "id": 157,
@@ -50431,7 +50506,8 @@
             }
           ]
         }
-      ]
+      ],
+      "release": 18
     },
     {
       "id": 158,
@@ -51994,7 +52070,8 @@
             }
           ]
         }
-      ]
+      ],
+      "release": 6
     },
     {
       "id": 159,
@@ -52002,13 +52079,13 @@
       "class": 2,
       "element": 3,
       "rarity": 1,
-      "mainBuild1Name": "Coronis: Main Build 1",
+      "mainBuild1Name": "Springseek Coronis: Main Build 1",
       "mainBuild1Desc": "A build that enhances Auspice to deal rapid damage to single targets.",
-      "mainBuild2Name": "Coronis: Main Build 2",
+      "mainBuild2Name": "Springseek Coronis: Main Build 2",
       "mainBuild2Desc": "A build that deals AoE skill damage and triggers combos with Auto Attacks.",
-      "supportBuild1Name": "Coronis: Support Build 1",
+      "supportBuild1Name": "Springseek Coronis: Support Build 1",
       "supportBuild1Desc": "A Support build that instantly detonates Rose Vials, dealing massive damage.",
-      "supportBuild2Name": "Coronis: Support Build 2",
+      "supportBuild2Name": "Springseek Coronis: Support Build 2",
       "supportBuild2Desc": "A Support build that generates extra Wither Vials to enhance sustained damage.",
       "potentials": [
         {
@@ -53343,7 +53420,8 @@
             }
           ]
         }
-      ]
+      ],
+      "release": 8
     },
     {
       "id": 160,
@@ -53351,13 +53429,13 @@
       "class": 3,
       "element": 1,
       "rarity": 1,
-      "mainBuild1Name": "Willow: Main Build 1",
+      "mainBuild1Name": "Suntide Willow: Main Build 1",
       "mainBuild1Desc": "A build centered on enlarging the Bubble Frog to deal massive AoE damage.",
-      "mainBuild2Name": "Willow: Main Build 2",
+      "mainBuild2Name": "Suntide Willow: Main Build 2",
       "mainBuild2Desc": "A build centered on rapid bounces from the Bubble Frog to unleash Echoing Soundwave.",
-      "supportBuild1Name": "Willow: Support Build 1",
+      "supportBuild1Name": "Suntide Willow: Support Build 1",
       "supportBuild1Desc": "A build that fires piercing water jets to strike enemies while inflicting powerful debuffs on targets.",
-      "supportBuild2Name": "Willow: Support Build 2",
+      "supportBuild2Name": "Suntide Willow: Support Build 2",
       "supportBuild2Desc": "A build rapidly unleashes piercing soundwaves while granting stats buffs to the squad.",
       "potentials": [
         {
@@ -54804,7 +54882,8 @@
             }
           ]
         }
-      ]
+      ],
+      "release": 17
     },
     {
       "id": 161,
@@ -56387,7 +56466,8 @@
             }
           ]
         }
-      ]
+      ],
+      "release": 22
     },
     {
       "id": 162,
@@ -57861,7 +57941,1520 @@
             }
           ]
         }
-      ]
+      ],
+      "release": 21
+    },
+    {
+      "id": 166,
+      "name": "Snowish Nazuna",
+      "class": 1,
+      "element": 4,
+      "rarity": 1,
+      "mainBuild1Name": "Snowish Nazuna: Main Build 1",
+      "mainBuild1Desc": "A build that continuously fires Snowish Bells at nearby enemies while summoning Sherlock more frequently.",
+      "mainBuild2Name": "Snowish Nazuna: Main Build 2",
+      "mainBuild2Desc": "A build that extends the duration of the Sweet Time effect and tosses cakes more frequently.",
+      "supportBuild1Name": "Snowish Nazuna: Support Build 1",
+      "supportBuild1Desc": "A build that mounts Sherlock and charges headlong into enemies, ramming them repeatedly to trigger multiple AoE explosions.",
+      "supportBuild2Name": "Snowish Nazuna: Support Build 2",
+      "supportBuild2Desc": "A build that creates an extended Cream Domain, dealing AoE DMG to enemies within the domain over time.",
+      "potentials": [
+        {
+          "id": 516601,
+          "name": "Symphony of Bells",
+          "descShort": "Increases the staff-waving duration of the Main Skill. Reduces the firing interval of Snowish Bells. Increases Snowish Nazuna's &Param1&.",
+          "descLong": "Increases the staff-waving duration of Jingle Bells (Main Skill) by <span style=\"color:#0abec5\">4.5</span>s and reduces the interval between each Snowish Bell fired by <span style=\"color:#0abec5\">35%</span>. Increases Snowish Nazuna's &Param1& by <span style=\"color:#0abec5\">&Param2&</span>.",
+          "icons": [
+            "16601_Potential_01_A"
+          ],
+          "rarity": 3,
+          "build": 1,
+          "type": 1,
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "Skill Crit Rate"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "15%"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 516602,
+          "name": "Bellbound Messenger",
+          "descShort": "When a Snowish Bell deals DMG to the Main Trekker's target, there is a chance to cast Sherlock Slam. While casting the Main Skill, increases the number of Snowish Bells fired with each attack, and increases Snowish Nazuna's &Param3&.",
+          "descLong": "When a Snowish Bell deals DMG to the Main Trekker's target, there is a <span style=\"color:#0abec5\">&Param1&%</span> chance to cast Sherlock Slam, dealing <span style=\"color:#0abec5\">&Param2&</span> of ATK as Ventus Skill DMG. This can be triggered once per second. While casting Jingle Bells (Main Skill), increases the number of Snowish Bells fired with each attack by <span style=\"color:#0abec5\">1</span>, and increases Snowish Nazuna's &Param3& by <span style=\"color:#0abec5\">&Param4&</span>.",
+          "icons": [
+            "16601_Potential_02_A"
+          ],
+          "rarity": 3,
+          "build": 1,
+          "type": 1,
+          "params": [
+            {
+              "idx": 3,
+              "values": [
+                "Skill Crit Rate"
+              ]
+            },
+            {
+              "idx": 1,
+              "values": [
+                "15"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "208%",
+                "240%",
+                "271%",
+                "365%",
+                "394%",
+                "423%",
+                "481%",
+                "506%",
+                "531%",
+                "581%",
+                "623%",
+                "665%",
+                "706%"
+              ]
+            },
+            {
+              "idx": 4,
+              "values": [
+                "20%"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 516603,
+          "name": "Sweetheart Locked On",
+          "descShort": "When Snowish Nazuna gains the Sweet Time effect, increases its duration. When Cream Missiles deal DMG to the Main Trekker's target, triggers Sweet Pincer Attack and <span style=\"color:#6A90EB\">Ventus Mark</span>.",
+          "descLong": "When Snowish Nazuna gains the Sweet Time effect, extends its duration to <span style=\"color:#0abec5\">&Param1&</span>s. When Cream Missiles deal DMG to the Main Trekker's target <span style=\"color:#0abec5\">&Param2&</span> times, casts Sweet Pincer Attack to deal <span style=\"color:#0abec5\">&Param3&</span> of ATK as Ventus Ultimate DMG and triggers <span style=\"color:#6A90EB\">Ventus Mark</span>. This effect can only be triggered once every 0.7s.",
+          "icons": [
+            "16601_Potential_03_A"
+          ],
+          "rarity": 3,
+          "build": 2,
+          "type": 1,
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "20"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "6"
+              ]
+            },
+            {
+              "idx": 3,
+              "values": [
+                "135%",
+                "156%",
+                "176%",
+                "237%",
+                "256%",
+                "275%",
+                "313%",
+                "329%",
+                "346%",
+                "378%",
+                "405%",
+                "432%",
+                "459%"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 516604,
+          "name": "Sweet Dominion",
+          "descShort": "When other Ventus Trekkers deal DMG, reduces the Cooldown of Cake Waltz (Ultimate). While Sweet Time is active, increases the number of Cream Missiles launched per fire. Snowish Nazuna gains increased &Param3& and &Param5& while under the effect of Sweet Time.",
+          "descLong": "When other Ventus Trekkers deal DMG, reduces the Ultimate Cooldown of Cake Waltz by <span style=\"color:#0abec5\">&Param1&</span>s. This effect can be triggered <span style=\"color:#0abec5\">once</span> every <span style=\"color:#0abec5\">&Param2&</span>s. While Sweet Time is active, increases the number of Cream Missiles launched per fire by <span style=\"color:#0abec5\">1</span>. While Snowish Nazuna is under the effect of Sweet Time, her &Param3& is increased by <span style=\"color:#0abec5\">&Param4&</span>, and her &Param5& is increased by <span style=\"color:#0abec5\">&Param6&</span>.",
+          "icons": [
+            "16601_Potential_04_A"
+          ],
+          "rarity": 3,
+          "build": 2,
+          "type": 1,
+          "params": [
+            {
+              "idx": 3,
+              "values": [
+                "ATK"
+              ]
+            },
+            {
+              "idx": 5,
+              "values": [
+                "Ultimate Crit Rate"
+              ]
+            },
+            {
+              "idx": 1,
+              "values": [
+                "2"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "2"
+              ]
+            },
+            {
+              "idx": 4,
+              "values": [
+                "30%"
+              ]
+            },
+            {
+              "idx": 6,
+              "values": [
+                "24%"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 516605,
+          "name": "Wish to the Sky",
+          "descShort": "When Sherlock Slam is triggered, there is a chance to cast Sherlock Tour and trigger <span style=\"color:#6A90EB\">Ventus Mark</span>. Increases the &Param3& dealt by <span style=\"color:#6A90EB\">Sherlock</span> and the &Param5& of Versatile Ventus Trekkers in the squad.",
+          "descLong": "When Sherlock Slam is triggered, there is a &Param1&% chance to cast Sherlock Tour, dealing <span style=\"color:#ec6d21\">&Param2&</span> of ATK as Ventus Skill DMG and triggering <span style=\"color:#6A90EB\">Ventus Mark</span>. This effect can only be triggered once every 0.7s. Increases the &Param3& dealt by <span style=\"color:#6A90EB\">Sherlock</span> by <span style=\"color:#ec6d21\">&Param4&</span> and the &Param5& of Versatile Ventus Trekkers in the squad by <span style=\"color:#ec6d21\">&Param6&</span>.",
+          "icons": [
+            "16601_Potential_05_A",
+            "Potential_Diamond_B",
+            "Potential_Diamond_A"
+          ],
+          "rarity": 2,
+          "build": 1,
+          "type": 1,
+          "params": [
+            {
+              "idx": 3,
+              "values": [
+                "Skill Crit DMG",
+                "Skill Crit DMG",
+                "Skill Crit DMG",
+                "Skill Crit DMG",
+                "Skill Crit DMG",
+                "Skill Crit DMG",
+                "Skill Crit DMG",
+                "Skill Crit DMG",
+                "Skill Crit DMG"
+              ]
+            },
+            {
+              "idx": 5,
+              "values": [
+                "Skill Crit DMG",
+                "Skill Crit DMG",
+                "Skill Crit DMG",
+                "Skill Crit DMG",
+                "Skill Crit DMG",
+                "Skill Crit DMG",
+                "Skill Crit DMG",
+                "Skill Crit DMG",
+                "Skill Crit DMG"
+              ]
+            },
+            {
+              "idx": 1,
+              "values": [
+                "77"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "71.5%",
+                "114%",
+                "157%",
+                "200%",
+                "243%",
+                "286%",
+                "329%",
+                "372%",
+                "415%"
+              ]
+            },
+            {
+              "idx": 4,
+              "values": [
+                "12%",
+                "19.2%",
+                "26.4%",
+                "33.6%",
+                "40.8%",
+                "48%",
+                "55.2%",
+                "62.4%",
+                "69.6%"
+              ]
+            },
+            {
+              "idx": 6,
+              "values": [
+                "7.5%",
+                "12%",
+                "16.5%",
+                "21%",
+                "25.5%",
+                "30%",
+                "34.5%",
+                "39%",
+                "43.5%"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 516606,
+          "name": "Home Alone",
+          "descShort": "Increases Snowish Nazuna's &Param3&. When there is only 1 Support Trekker in the squad, Snowish Nazuna gains Super Armor while casting her Main Skill, and the &Param1& dealt by the Main Skill is increased.",
+          "descLong": "Increases Snowish Nazuna's &Param3& by <span style=\"color:#ec6d21\">&Param4&</span>. When there is only 1 Support Trekker in the squad, Snowish Nazuna gains Super Armor while casting Jingle Bells (Main Skill), increasing the &Param1& dealt by the Main Skill by <span style=\"color:#ec6d21\">&Param2&</span>.",
+          "icons": [
+            "16601_Potential_01_A",
+            "Potential_Triangle_B",
+            "Potential_Triangle_A"
+          ],
+          "rarity": 1,
+          "build": 1,
+          "type": 1,
+          "params": [
+            {
+              "idx": 3,
+              "values": [
+                "Ventus DMG",
+                "Ventus DMG",
+                "Ventus DMG",
+                "Ventus DMG",
+                "Ventus DMG",
+                "Ventus DMG",
+                "Ventus DMG",
+                "Ventus DMG",
+                "Ventus DMG"
+              ]
+            },
+            {
+              "idx": 1,
+              "values": [
+                "DMG multiplier",
+                "DMG multiplier",
+                "DMG multiplier",
+                "DMG multiplier",
+                "DMG multiplier",
+                "DMG multiplier",
+                "DMG multiplier",
+                "DMG multiplier",
+                "DMG multiplier"
+              ]
+            },
+            {
+              "idx": 4,
+              "values": [
+                "14%",
+                "22.4%",
+                "30.8%",
+                "39.2%",
+                "47.6%",
+                "56%",
+                "58.8%",
+                "61.6%",
+                "64.4%"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "4%",
+                "6.4%",
+                "8.8%",
+                "11.2%",
+                "13.6%",
+                "16%",
+                "16.8%",
+                "17.6%",
+                "18.4%"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 516607,
+          "name": "Snowish Partners",
+          "descShort": "When Snowish Nazuna's HP is no higher than a set percentage and <span style=\"color:#6A90EB\">Sherlock</span> deals DMG, she has a chance to restore her own HP. When <span style=\"color:#6A90EB\">Sherlock</span> deals DMG, increases Snowish Nazuna's &Param1& and &Param3&.",
+          "descLong": "When Snowish Nazuna's HP is no higher than &Param7&% and <span style=\"color:#6A90EB\">Sherlock</span> deals DMG, she has a &Param8&% chance to restore <span style=\"color:#ec6d21\">&Param9&</span> of her Max HP. This effect can only be triggered &Param10& times every 0.7s. When <span style=\"color:#6A90EB\">Sherlock</span> deals DMG, increases Snowish Nazuna's &Param1& by <span style=\"color:#ec6d21\">&Param2&</span> and &Param3& by <span style=\"color:#ec6d21\">&Param4&</span> for &Param5&s, stacking up to &Param6& times.",
+          "icons": [
+            "16601_Potential_02_A",
+            "Potential_Round_B",
+            "Potential_Round_A"
+          ],
+          "rarity": 1,
+          "build": 1,
+          "type": 1,
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "Skill DMG",
+                "Skill DMG",
+                "Skill DMG",
+                "Skill DMG",
+                "Skill DMG",
+                "Skill DMG",
+                "Skill DMG",
+                "Skill DMG",
+                "Skill DMG"
+              ]
+            },
+            {
+              "idx": 3,
+              "values": [
+                "Skill Crit Rate",
+                "Skill Crit Rate",
+                "Skill Crit Rate",
+                "Skill Crit Rate",
+                "Skill Crit Rate",
+                "Skill Crit Rate",
+                "Skill Crit Rate",
+                "Skill Crit Rate",
+                "Skill Crit Rate"
+              ]
+            },
+            {
+              "idx": 7,
+              "values": [
+                "77"
+              ]
+            },
+            {
+              "idx": 8,
+              "values": [
+                "77"
+              ]
+            },
+            {
+              "idx": 9,
+              "values": [
+                "0.9%",
+                "1.2%",
+                "1.4%",
+                "1.7%",
+                "1.9%",
+                "2.2%",
+                "2.2%",
+                "2.2%",
+                "2.2%"
+              ]
+            },
+            {
+              "idx": 10,
+              "values": [
+                "1"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "1.6%",
+                "2.6%",
+                "3.6%",
+                "4.5%",
+                "5.5%",
+                "6.5%",
+                "6.8%",
+                "7.1%",
+                "7.5%"
+              ]
+            },
+            {
+              "idx": 4,
+              "values": [
+                "0.6%",
+                "1%",
+                "1.4%",
+                "1.8%",
+                "2.1%",
+                "2.5%",
+                "2.5%",
+                "2.5%",
+                "2.5%"
+              ]
+            },
+            {
+              "idx": 5,
+              "values": [
+                "3"
+              ]
+            },
+            {
+              "idx": 6,
+              "values": [
+                "10"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 516608,
+          "name": "Sweet Reflection",
+          "descShort": "When Sweet Pincer deals DMG, inflicts Cream on the target. When Snowish Nazuna deals DMG to targets with Cream, triggers Cream Splash and triggers <span style=\"color:#6A90EB\">Ventus Mark</span>. Increases the &Param3& dealt by Cake Waltz (Ultimate), Sweet Pincer, and Cream Splash.",
+          "descLong": "When Sweet Pincer deals DMG, inflicts Cream on the target for &Param1&s. When Snowish Nazuna's Auto Attacks or Main Skill deal DMG to targets with Cream, triggers Cream Splash, dealing <span style=\"color:#ec6d21\">&Param2&</span> of ATK as AoE Ventus Ultimate DMG and triggers <span style=\"color:#6A90EB\">Ventus Mark</span>. This effect can be triggered once per second. Increases the &Param3& dealt by Cake Waltz (Ultimate), Sweet Pincer, and Cream Splash by <span style=\"color:#ec6d21\">&Param4&</span>.",
+          "icons": [
+            "16601_Potential_08_A",
+            "Potential_Diamond_B",
+            "Potential_Diamond_A"
+          ],
+          "rarity": 2,
+          "build": 2,
+          "type": 1,
+          "params": [
+            {
+              "idx": 3,
+              "values": [
+                "Ultimate Crit Rate",
+                "Ultimate Crit Rate",
+                "Ultimate Crit Rate",
+                "Ultimate Crit Rate",
+                "Ultimate Crit Rate",
+                "Ultimate Crit Rate",
+                "Ultimate Crit Rate",
+                "Ultimate Crit Rate",
+                "Ultimate Crit Rate"
+              ]
+            },
+            {
+              "idx": 1,
+              "values": [
+                "5"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "46%",
+                "74%",
+                "101%",
+                "129%",
+                "157%",
+                "184%",
+                "212%",
+                "240%",
+                "267%"
+              ]
+            },
+            {
+              "idx": 4,
+              "values": [
+                "6.3%",
+                "10%",
+                "13.8%",
+                "17.5%",
+                "21.3%",
+                "25%",
+                "25%",
+                "25%",
+                "25%"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 516609,
+          "name": "Bells All Around",
+          "descShort": "When Snowish Nazuna casts her Main Skill, restores her Ultimate Energy to full. While her Main Skill is on cooldown, increases her &Param2& and &Param4&.",
+          "descLong": "When Snowish Nazuna casts Jingle Bells (Main Skill), restores her Ultimate Energy to full. This effect can only be triggered once every 5 min. While Jingle Bells is on cooldown, increases Snowish Nazuna's &Param2& by <span style=\"color:#ec6d21\">&Param3&</span> and &Param4& by <span style=\"color:#ec6d21\">&Param5&</span>.",
+          "icons": [
+            "Common_Potential_22_A",
+            "Potential_Triangle_B",
+            "Potential_Triangle_A"
+          ],
+          "rarity": 1,
+          "build": 2,
+          "type": 1,
+          "params": [
+            {
+              "idx": 2,
+              "values": [
+                "Ultimate Crit DMG",
+                "Ultimate Crit DMG",
+                "Ultimate Crit DMG",
+                "Ultimate Crit DMG",
+                "Ultimate Crit DMG",
+                "Ultimate Crit DMG",
+                "Ultimate Crit DMG",
+                "Ultimate Crit DMG",
+                "Ultimate Crit DMG"
+              ]
+            },
+            {
+              "idx": 4,
+              "values": [
+                "Ultimate Crit Rate",
+                "Ultimate Crit Rate",
+                "Ultimate Crit Rate",
+                "Ultimate Crit Rate",
+                "Ultimate Crit Rate",
+                "Ultimate Crit Rate",
+                "Ultimate Crit Rate",
+                "Ultimate Crit Rate",
+                "Ultimate Crit Rate"
+              ]
+            },
+            {
+              "idx": 3,
+              "values": [
+                "15%",
+                "24%",
+                "33%",
+                "42%",
+                "51%",
+                "60%",
+                "63%",
+                "66%",
+                "69%"
+              ]
+            },
+            {
+              "idx": 5,
+              "values": [
+                "2.5%",
+                "4%",
+                "5.5%",
+                "7%",
+                "8.5%",
+                "10%",
+                "10%",
+                "10%",
+                "10%"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 516610,
+          "name": "Bells' Rally",
+          "descShort": "When the Main Skill deals DMG, increases Snowish Nazuna's &Param1&.",
+          "descLong": "When Jingle Bells (Main Skill) deals DMG, increases Snowish Nazuna's &Param1& by <span style=\"color:#ec6d21\">&Param2&</span> for &Param3&s, stacking up to &Param4& times.",
+          "icons": [
+            "Common_Potential_5_A",
+            "Potential_Round_B",
+            "Potential_Round_A"
+          ],
+          "rarity": 1,
+          "build": 2,
+          "type": 1,
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "Ultimate Crit DMG",
+                "Ultimate Crit DMG",
+                "Ultimate Crit DMG",
+                "Ultimate Crit DMG",
+                "Ultimate Crit DMG",
+                "Ultimate Crit DMG",
+                "Ultimate Crit DMG",
+                "Ultimate Crit DMG",
+                "Ultimate Crit DMG"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "3.6%",
+                "5.8%",
+                "7.9%",
+                "10.1%",
+                "12.2%",
+                "14.4%",
+                "15.1%",
+                "15.8%",
+                "16.6%"
+              ]
+            },
+            {
+              "idx": 3,
+              "values": [
+                "10"
+              ]
+            },
+            {
+              "idx": 4,
+              "values": [
+                "5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 516611,
+          "name": "Inspiration in the Snowwind",
+          "descShort": "For each Ventus Trekker in the squad, increases Snowish Nazuna's <span style=\"color:#6A95EB\">Ventus PEN</span> and other Ventus Trekkers' &Param3&.",
+          "descLong": "For each Ventus Trekker in the squad, increases Snowish Nazuna's <span style=\"color:#6A95EB\">Ventus PEN</span> by <span style=\"color:#ec6d21\">&Param2&</span> and other Ventus Trekkers' &Param3& by <span style=\"color:#ec6d21\">&Param4&</span>.",
+          "icons": [
+            "Common_Potential_20_A",
+            "Potential_Diamond_B",
+            "Potential_Diamond_A"
+          ],
+          "rarity": 2,
+          "build": 3,
+          "type": 1,
+          "params": [
+            {
+              "idx": 3,
+              "values": [
+                "Crit DMG",
+                "Crit DMG",
+                "Crit DMG",
+                "Crit DMG",
+                "Crit DMG",
+                "Crit DMG",
+                "Crit DMG",
+                "Crit DMG",
+                "Crit DMG"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "8",
+                "13",
+                "18",
+                "22",
+                "27",
+                "32",
+                "37",
+                "42",
+                "46"
+              ]
+            },
+            {
+              "idx": 4,
+              "values": [
+                "4.5%",
+                "7.2%",
+                "9.9%",
+                "12.6%",
+                "15.3%",
+                "18%",
+                "20.7%",
+                "23.4%",
+                "26.1%"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 516612,
+          "name": "Leap in the Snowwind",
+          "descShort": "Snowish Nazuna can dodge one more time. When Snowish Nazuna dodges or triggers <span style=\"color:#6A90EB\">Ventus Mark</span>, increases &Param1&.",
+          "descLong": "Snowish Nazuna can dodge one more time. When Snowish Nazuna dodges or triggers <span style=\"color:#6A90EB\">Ventus Mark</span>, increases &Param1& by <span style=\"color:#ec6d21\">&Param2&</span> for &Param3&s.",
+          "icons": [
+            "Common_Potential_13_A",
+            "Potential_Triangle_B",
+            "Potential_Triangle_A"
+          ],
+          "rarity": 1,
+          "build": 3,
+          "type": 1,
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "DEF",
+                "DEF",
+                "DEF",
+                "DEF",
+                "DEF",
+                "DEF",
+                "DEF",
+                "DEF",
+                "DEF"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "40",
+                "64",
+                "88",
+                "112",
+                "136",
+                "160",
+                "168",
+                "176",
+                "184"
+              ]
+            },
+            {
+              "idx": 3,
+              "values": [
+                "4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 516613,
+          "name": "Crossed Paths in the Snowwind",
+          "descShort": "When a Ventus Trekker casts their Support Skill, increases Snowish Nazuna's &Param1&.",
+          "descLong": "When a Ventus Trekker casts their Support Skill, increases Snowish Nazuna's &Param1& by <span style=\"color:#ec6d21\">&Param2&</span> for &Param3&s, stacking up to &Param4& times.",
+          "icons": [
+            "Common_Potential_23_A",
+            "Potential_Round_B",
+            "Potential_Round_A"
+          ],
+          "rarity": 1,
+          "build": 3,
+          "type": 1,
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "DEF PEN",
+                "DEF PEN",
+                "DEF PEN",
+                "DEF PEN",
+                "DEF PEN",
+                "DEF PEN",
+                "DEF PEN",
+                "DEF PEN",
+                "DEF PEN"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "8",
+                "12",
+                "17",
+                "21",
+                "26",
+                "30",
+                "32",
+                "33",
+                "35"
+              ]
+            },
+            {
+              "idx": 3,
+              "values": [
+                "12"
+              ]
+            },
+            {
+              "idx": 4,
+              "values": [
+                "2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 516621,
+          "name": "Multiple Assault",
+          "descShort": "Increases the number of charge strikes of the Support Skill.",
+          "descLong": "Increases the number of charge strikes of Cream Rush (Support Skill) by <span style=\"color:#0abec5\">3</span>.",
+          "icons": [
+            "16601_Potential_21_A"
+          ],
+          "rarity": 3,
+          "build": 1,
+          "type": 2,
+          "params": []
+        },
+        {
+          "id": 516622,
+          "name": "Coordinated Assault",
+          "descShort": "When the Support Skill's charge strikes deal DMG to the Main Trekker's target, casts Sherlock Tour and triggers <span style=\"color:#6A90EB\">Ventus Mark</span>.",
+          "descLong": "When Cream Rush (Support Skill)'s charge strikes deal DMG to the Main Trekker's target, casts Sherlock Tour, dealing <span style=\"color:#0abec5\">&Param1&</span> of ATK as Ventus Skill DMG and triggers <span style=\"color:#6A90EB\">Ventus Mark</span>.",
+          "icons": [
+            "16601_Potential_22_A"
+          ],
+          "rarity": 3,
+          "build": 1,
+          "type": 2,
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "82.8%",
+                "95.2%",
+                "108%",
+                "145%",
+                "156%",
+                "168%",
+                "191%",
+                "201%",
+                "211%",
+                "231%",
+                "247%",
+                "264%",
+                "281%"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 516623,
+          "name": "Creamfrost Set",
+          "descShort": "Increases the duration of Cream Domain.",
+          "descLong": "Increases the duration of Cream Domain by <span style=\"color:#0abec5\">5</span>s.",
+          "icons": [
+            "16601_Potential_23_A"
+          ],
+          "rarity": 3,
+          "build": 2,
+          "type": 2,
+          "params": []
+        },
+        {
+          "id": 516624,
+          "name": "Molten Burst",
+          "descShort": "When the Main Trekker deals DMG to targets within Cream Domain, triggers Cream Splash and triggers <span style=\"color:#6A90EB\">Ventus Mark</span>.",
+          "descLong": "When the Main Trekker deals DMG to targets within Cream Domain, triggers Cream Splash, dealing <span style=\"color:#0abec5\">&Param1&</span> of ATK as AoE Ventus Ultimate DMG and triggers <span style=\"color:#6A90EB\">Ventus Mark</span>. This effect can only be triggered once per second.",
+          "icons": [
+            "16601_Potential_24_A"
+          ],
+          "rarity": 3,
+          "build": 2,
+          "type": 2,
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "73.4%",
+                "84.4%",
+                "95.5%",
+                "129%",
+                "139%",
+                "149%",
+                "170%",
+                "178%",
+                "187%",
+                "205%",
+                "220%",
+                "234%",
+                "249%"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 516625,
+          "name": "Stall Upgrade",
+          "descShort": "Increases the Attack Range of the Support Skill's charge strikes. Increases the &Param1& dealt by charge strikes and <span style=\"color:#6A90EB\">Sherlock</span>.",
+          "descLong": "Increases the Attack Range of the charge strikes of Cream Rush (Support Skill). Increases the &Param1& dealt by charge strikes and <span style=\"color:#6A90EB\">Sherlock</span> by <span style=\"color:#ec6d21\">&Param2&</span>.",
+          "icons": [
+            "16601_Potential_21_A",
+            "Potential_Diamond_B",
+            "Potential_Diamond_A"
+          ],
+          "rarity": 2,
+          "build": 1,
+          "type": 2,
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "DMG multiplier",
+                "DMG multiplier",
+                "DMG multiplier",
+                "DMG multiplier",
+                "DMG multiplier",
+                "DMG multiplier",
+                "DMG multiplier",
+                "DMG multiplier",
+                "DMG multiplier"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "7.5%",
+                "12%",
+                "16.5%",
+                "21%",
+                "25.5%",
+                "30%",
+                "34.5%",
+                "39%",
+                "43.5%"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 516626,
+          "name": "Snowish Blessing",
+          "descShort": "When the Support Skill performs a charge strike, increases Snowish Nazuna's &Param1&.",
+          "descLong": "When Cream Rush (Support Skill) performs a charge strike, increases Snowish Nazuna's &Param1& by <span style=\"color:#ec6d21\">&Param2&</span> for &Param3&s, stacking up to &Param4& times.",
+          "icons": [
+            "Common_Potential_9_A",
+            "Potential_Triangle_B",
+            "Potential_Triangle_A"
+          ],
+          "rarity": 1,
+          "build": 1,
+          "type": 2,
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "Skill DMG",
+                "Skill DMG",
+                "Skill DMG",
+                "Skill DMG",
+                "Skill DMG",
+                "Skill DMG",
+                "Skill DMG",
+                "Skill DMG",
+                "Skill DMG"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "8%",
+                "12.8%",
+                "17.6%",
+                "22.4%",
+                "27.2%",
+                "32%",
+                "33.6%",
+                "35.2%",
+                "36.8%"
+              ]
+            },
+            {
+              "idx": 3,
+              "values": [
+                "5"
+              ]
+            },
+            {
+              "idx": 4,
+              "values": [
+                "2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 516627,
+          "name": "Straight to the Heart",
+          "descShort": "When the Support Skill's charge strike deals DMG to a single target, increases the &Param1& of that hit.",
+          "descLong": "When Cream Rush (Support Skill) deals DMG to a single target with a charge strike, increases the &Param1& of that hit by <span style=\"color:#ec6d21\">&Param2&</span>.",
+          "icons": [
+            "16601_Potential_22_A",
+            "Potential_Round_B",
+            "Potential_Round_A"
+          ],
+          "rarity": 1,
+          "build": 1,
+          "type": 2,
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "Skill DMG",
+                "Skill DMG",
+                "Skill DMG",
+                "Skill DMG",
+                "Skill DMG",
+                "Skill DMG",
+                "Skill DMG",
+                "Skill DMG",
+                "Skill DMG"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "15%",
+                "24%",
+                "33%",
+                "42%",
+                "51%",
+                "60%",
+                "63%",
+                "66%",
+                "69%"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 516628,
+          "name": "Spreading Sweetness",
+          "descShort": "Increases the Attack Range and &Param1& of Cream Domain.",
+          "descLong": "Increases the Attack Range of Cream Domain. Increases the &Param1& dealt by Cream Domain by <span style=\"color:#ec6d21\">&Param2&</span>.",
+          "icons": [
+            "16601_Potential_23_A",
+            "Potential_Diamond_B",
+            "Potential_Diamond_A"
+          ],
+          "rarity": 2,
+          "build": 2,
+          "type": 2,
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "DMG multiplier",
+                "DMG multiplier",
+                "DMG multiplier",
+                "DMG multiplier",
+                "DMG multiplier",
+                "DMG multiplier",
+                "DMG multiplier",
+                "DMG multiplier",
+                "DMG multiplier"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "7.5%",
+                "12%",
+                "16.5%",
+                "21%",
+                "25.5%",
+                "30%",
+                "34.5%",
+                "39%",
+                "43.5%"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 516629,
+          "name": "Fondant Favor",
+          "descShort": "Increases the &Param1& dealt by Cream Domain against elite or higher-tier targets.",
+          "descLong": "Increases the &Param1& dealt by Cream Domain against elite or higher-tier targets by <span style=\"color:#ec6d21\">&Param2&</span>.",
+          "icons": [
+            "16601_Potential_24_A",
+            "Potential_Triangle_B",
+            "Potential_Triangle_A"
+          ],
+          "rarity": 1,
+          "build": 2,
+          "type": 2,
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "Ultimate DMG",
+                "Ultimate DMG",
+                "Ultimate DMG",
+                "Ultimate DMG",
+                "Ultimate DMG",
+                "Ultimate DMG",
+                "Ultimate DMG",
+                "Ultimate DMG",
+                "Ultimate DMG"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "15%",
+                "24%",
+                "33%",
+                "42%",
+                "51%",
+                "60%",
+                "63%",
+                "66%",
+                "69%"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 516630,
+          "name": "A Sweet Breeze",
+          "descShort": "When any Trekker in the squad triggers <span style=\"color:#6A90EB\">Ventus Mark</span>, increases Snowish Nazuna's &Param1&.",
+          "descLong": "When any Trekker in the squad triggers <span style=\"color:#6A90EB\">Ventus Mark</span>, increases Snowish Nazuna's &Param1& by <span style=\"color:#ec6d21\">&Param2&</span> for &Param3&s, stacking up to &Param4& times.",
+          "icons": [
+            "Common_Potential_Wind_1_A",
+            "Potential_Round_B",
+            "Potential_Round_A"
+          ],
+          "rarity": 1,
+          "build": 2,
+          "type": 2,
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "Ventus DMG",
+                "Ventus DMG",
+                "Ventus DMG",
+                "Ventus DMG",
+                "Ventus DMG",
+                "Ventus DMG",
+                "Ventus DMG",
+                "Ventus DMG",
+                "Ventus DMG"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "6.8%",
+                "10.8%",
+                "14.9%",
+                "18.9%",
+                "23%",
+                "27%",
+                "28.4%",
+                "29.7%",
+                "31.1%"
+              ]
+            },
+            {
+              "idx": 3,
+              "values": [
+                "4"
+              ]
+            },
+            {
+              "idx": 4,
+              "values": [
+                "2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 516631,
+          "name": "Ensemble in the Snowwind",
+          "descShort": "When all Trekkers in the squad are Ventus Trekkers, increases the squad's &Param1& and Snowish Nazuna's &Param3&.",
+          "descLong": "When all Trekkers in the squad are Ventus Trekkers, increases the squad's &Param1& by <span style=\"color:#ec6d21\">&Param2&</span> and Snowish Nazuna's &Param3& by <span style=\"color:#ec6d21\">&Param4&</span>.",
+          "icons": [
+            "Common_Potential_18_A",
+            "Potential_Diamond_B",
+            "Potential_Diamond_A"
+          ],
+          "rarity": 2,
+          "build": 3,
+          "type": 2,
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "ATK",
+                "ATK",
+                "ATK",
+                "ATK",
+                "ATK",
+                "ATK",
+                "ATK",
+                "ATK",
+                "ATK"
+              ]
+            },
+            {
+              "idx": 3,
+              "values": [
+                "Ventus DMG",
+                "Ventus DMG",
+                "Ventus DMG",
+                "Ventus DMG",
+                "Ventus DMG",
+                "Ventus DMG",
+                "Ventus DMG",
+                "Ventus DMG",
+                "Ventus DMG"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "6.3%",
+                "10%",
+                "13.8%",
+                "17.5%",
+                "21.3%",
+                "25%",
+                "26.3%",
+                "27.5%",
+                "28.8%"
+              ]
+            },
+            {
+              "idx": 4,
+              "values": [
+                "5%",
+                "8%",
+                "11%",
+                "14%",
+                "17%",
+                "20%",
+                "21%",
+                "22%",
+                "23%"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 516632,
+          "name": "Blessings Beneath the Snowish Tree",
+          "descShort": "Increases Snowish Nazuna's &Param1&.",
+          "descLong": "Increases Snowish Nazuna's &Param1& by <span style=\"color:#ec6d21\">&Param2&</span>.",
+          "icons": [
+            "Common_Potential_16_A",
+            "Potential_Triangle_B",
+            "Potential_Triangle_A"
+          ],
+          "rarity": 1,
+          "build": 3,
+          "type": 2,
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "ATK",
+                "ATK",
+                "ATK",
+                "ATK",
+                "ATK",
+                "ATK",
+                "ATK",
+                "ATK",
+                "ATK"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "12.5%",
+                "20%",
+                "27.5%",
+                "35%",
+                "42.5%",
+                "50%",
+                "57.5%",
+                "65%",
+                "72.5%"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 516633,
+          "name": "One-of-a-Kind Star",
+          "descShort": "When there is only 1 Support Trekker in the squad, increases Snowish Nazuna's &Param1&.",
+          "descLong": "When there is only 1 Support Trekker in the squad, increases Snowish Nazuna's &Param1& by <span style=\"color:#ec6d21\">&Param2&</span>.",
+          "icons": [
+            "Common_Potential_23_A",
+            "Potential_Round_B",
+            "Potential_Round_A"
+          ],
+          "rarity": 1,
+          "build": 3,
+          "type": 2,
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "Ventus DMG",
+                "Ventus DMG",
+                "Ventus DMG",
+                "Ventus DMG",
+                "Ventus DMG",
+                "Ventus DMG",
+                "Ventus DMG",
+                "Ventus DMG",
+                "Ventus DMG"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "12%",
+                "19.2%",
+                "26.4%",
+                "33.6%",
+                "40.8%",
+                "48%",
+                "50.4%",
+                "52.8%",
+                "55.2%"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 516641,
+          "name": "Cream Splash",
+          "descShort": "Increases the Attack Range of the Cream Missiles fired by the Ultimate. Increases Snowish Nazuna's &Param1&.",
+          "descLong": "Increases the Attack Range of the Cream Missiles fired by Cake Waltz (Ultimate). Increases Snowish Nazuna's &Param1& by <span style=\"color:#ec6d21\">&Param2&</span>.",
+          "icons": [
+            "16601_Potential_41_A",
+            "Potential_Diamond_B",
+            "Potential_Diamond_A"
+          ],
+          "rarity": 1,
+          "build": 3,
+          "type": 3,
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "Ultimate DMG",
+                "Ultimate DMG",
+                "Ultimate DMG",
+                "Ultimate DMG",
+                "Ultimate DMG",
+                "Ultimate DMG",
+                "Ultimate DMG",
+                "Ultimate DMG",
+                "Ultimate DMG"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "10%",
+                "16%",
+                "22%",
+                "28%",
+                "34%",
+                "40%",
+                "42%",
+                "44%",
+                "46%"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 516642,
+          "name": "Endless Sweetness",
+          "descShort": "Increases Snowish Nazuna's &Param1&. Increases her &Param3& while her Ultimate is on cooldown.",
+          "descLong": "Increases Snowish Nazuna's &Param1& by &Param2&. Increases her &Param3& by <span style=\"color:#ec6d21\">&Param4&</span> while Cake Waltz (Ultimate) is on cooldown.",
+          "icons": [
+            "16601_Potential_41_A",
+            "Potential_Triangle_B",
+            "Potential_Triangle_A"
+          ],
+          "rarity": 1,
+          "build": 3,
+          "type": 3,
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "Skill Crit Rate"
+              ]
+            },
+            {
+              "idx": 3,
+              "values": [
+                "ATK",
+                "ATK",
+                "ATK",
+                "ATK",
+                "ATK",
+                "ATK",
+                "ATK",
+                "ATK",
+                "ATK"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "8%"
+              ]
+            },
+            {
+              "idx": 4,
+              "values": [
+                "9%",
+                "14.4%",
+                "19.8%",
+                "25.2%",
+                "30.6%",
+                "36%",
+                "37.8%",
+                "39.6%",
+                "41.4%"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 516643,
+          "name": "Snowy Night Celebration",
+          "descShort": "When casting the Ultimate, increases Snowish Nazuna's &Param1&.",
+          "descLong": "When casting Cake Waltz (Ultimate), increases Snowish Nazuna's &Param1& by <span style=\"color:#ec6d21\">&Param2&</span> for &Param3&s.",
+          "icons": [
+            "16601_Potential_41_A",
+            "Potential_Round_B",
+            "Potential_Round_A"
+          ],
+          "rarity": 1,
+          "build": 3,
+          "type": 3,
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "ATK",
+                "ATK",
+                "ATK",
+                "ATK",
+                "ATK",
+                "ATK",
+                "ATK",
+                "ATK",
+                "ATK"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "16%",
+                "25.6%",
+                "35.2%",
+                "44.8%",
+                "54.4%",
+                "64%",
+                "67.2%",
+                "70.4%",
+                "73.6%"
+              ]
+            },
+            {
+              "idx": 3,
+              "values": [
+                "30"
+              ]
+            }
+          ]
+        }
+      ],
+      "release": 1798152762680
     }
   ],
   "discs": [
@@ -65261,6 +66854,173 @@
       "bg": 4024
     },
     {
+      "id": 214025,
+      "name": "Right On Your Heels",
+      "desc": "\"The knight on duty today is ... her?!\"\n\"Neuvira, Vollara, a direct approach is a bad idea. Let's find another way.\"\nJust out of the young knight's sight, a scooter zipped across the rooftops.\nOn the sunlit streets,\na game of hide and seek was unfolding.",
+      "element": 5,
+      "rarity": 1,
+      "skills": [
+        {
+          "name": "Right On Your Heels",
+          "desc": "Increases the squad's Lux DMG by <span style=\"color:#ec6d21\">&Param1&</span>.\nWhen any Lux Trekker deals DMG, the Lux Main Trekker gains Scorching Sun: increases Lux DMG by &Param2& for &Param3&s.\nAfter the battle begins, the Lux Main Trekker gains a shield equal to &Param4& of Base Max HP for 10s. This effect can only be triggered once every 20s.",
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "10%",
+                "12%",
+                "14%",
+                "16%",
+                "18%",
+                "20%"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "5%",
+                "5%",
+                "5%",
+                "5%",
+                "5%",
+                "5%"
+              ]
+            },
+            {
+              "idx": 3,
+              "values": [
+                "5",
+                "5",
+                "5",
+                "5",
+                "5",
+                "5"
+              ]
+            },
+            {
+              "idx": 4,
+              "values": [
+                "8%",
+                "8%",
+                "8%",
+                "8%",
+                "8%",
+                "8%"
+              ]
+            }
+          ],
+          "notes": []
+        },
+        {
+          "name": "Clear Sky",
+          "desc": "If the Main Trekker is inflicted with Scorching Sun, increases Lux squadmates' Auto Attack DMG to elite or higher-tier targets by <span style=\"color:#ec6d21\">&Param1&</span>.",
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "6%",
+                "12%",
+                "18%",
+                "24%",
+                "30%"
+              ]
+            }
+          ],
+          "notes": [
+            {
+              "id": 90013,
+              "values": [
+                10,
+                25,
+                40,
+                55,
+                70
+              ]
+            },
+            {
+              "id": 90015,
+              "values": [
+                10,
+                25,
+                40,
+                55,
+                70
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Radiance",
+          "desc": "When a Lux Support Trekker casts a skill or Ultimate, increases the squad's Lux DMG by <span style=\"color:#ec6d21\">&Param1&</span> for &Param2&s, stacking up to &Param3& times.",
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "2%",
+                "4%",
+                "6%",
+                "8%",
+                "10%"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "10",
+                "10",
+                "10",
+                "10",
+                "10"
+              ]
+            },
+            {
+              "idx": 3,
+              "values": [
+                "3",
+                "3",
+                "3",
+                "3",
+                "3"
+              ]
+            }
+          ],
+          "notes": [
+            {
+              "id": 90013,
+              "values": [
+                15,
+                30,
+                45,
+                60,
+                75
+              ]
+            },
+            {
+              "id": 90016,
+              "values": [
+                15,
+                30,
+                45,
+                60,
+                75
+              ]
+            },
+            {
+              "id": 90022,
+              "values": [
+                15,
+                30,
+                45,
+                60,
+                75
+              ]
+            }
+          ]
+        }
+      ],
+      "bg": 4025
+    },
+    {
       "id": 214026,
       "name": "Sword Against Stream",
       "desc": "Damp hair clung to her back.\nHer clothes were a mess, yet the air was stiflingly still.\nCarrying a heavy heart, even the falling petals seemed to weigh her down.\nAs the rain fell endlessly, your silhouette began to blur.",
@@ -65309,7 +67069,7 @@
         },
         {
           "name": "Splashing Moves",
-          "desc": "After the main Aqua Trekker deals DMG &Param1& times in total, increases Aqua squadmates' ATK by <span style=\"color:#ec6d21\">&Param2&</span> for &Param3&s. This effect can only be triggered once every &Param4&s.",
+          "desc": "After the Main Trekker deals DMG &Param1& times in total, increases Aqua squadmates' ATK by <span style=\"color:#ec6d21\">&Param2&</span> for &Param3&s. This effect can only be triggered once every &Param4&s.",
           "params": [
             {
               "idx": 1,
@@ -65344,11 +67104,11 @@
             {
               "idx": 4,
               "values": [
-                "15",
-                "15",
-                "15",
-                "15",
-                "15"
+                "10",
+                "10",
+                "10",
+                "10",
+                "10"
               ]
             }
           ],
@@ -66635,6 +68395,351 @@
         }
       ],
       "bg": 4033
+    },
+    {
+      "id": 214034,
+      "name": "The Audience",
+      "desc": "Lost in sorrow, angry at fate, sad and anxious in wait,\nIf life's heavy load is pressing you down to your state,\nCome to the show, where melodies can allay all your burdens.\nEven if tomorrow brings the fall of your world's gate,\nTonight, let the venue be your haven, a serene and restful date.",
+      "element": 6,
+      "rarity": 1,
+      "skills": [
+        {
+          "name": "The Audience",
+          "desc": "Increases the squad's Umbra DMG by <span style=\"color:#ec6d21\">&Param1&</span>.\nWhen any Umbra Trekker deals DMG, the Umbra Main Trekker gains Haunting Note: increases ATK by &Param2& for &Param3&s.\nAfter the battle begins, the Umbra Main Trekker gains a shield equal to &Param4& of Base Max HP for 10s. This effect can only be triggered once every 20s.",
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "10%",
+                "12%",
+                "14%",
+                "16%",
+                "18%",
+                "20%"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "5%",
+                "5%",
+                "5%",
+                "5%",
+                "5%",
+                "5%"
+              ]
+            },
+            {
+              "idx": 3,
+              "values": [
+                "5",
+                "5",
+                "5",
+                "5",
+                "5",
+                "5"
+              ]
+            },
+            {
+              "idx": 4,
+              "values": [
+                "8%",
+                "8%",
+                "8%",
+                "8%",
+                "8%",
+                "8%"
+              ]
+            }
+          ],
+          "notes": []
+        },
+        {
+          "name": "Haunting Melody",
+          "desc": "If the Main Trekker is inflicted with Haunting Note, increases Umbra squadmates' Ultimate DMG to elite or higher-tier targets by <span style=\"color:#ec6d21\">&Param1&</span>.",
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "15%",
+                "30%",
+                "45%",
+                "60%",
+                "75%"
+              ]
+            }
+          ],
+          "notes": [
+            {
+              "id": 90013,
+              "values": [
+                10,
+                25,
+                40,
+                55,
+                70
+              ]
+            },
+            {
+              "id": 90017,
+              "values": [
+                10,
+                25,
+                40,
+                55,
+                70
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Lingering Echoes",
+          "desc": "When an Umbra Support Trekker casts a skill or Ultimate, increases the squad's Umbra DMG by <span style=\"color:#ec6d21\">&Param1&</span> for &Param2&s, stacking up to &Param3& times.",
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "2%",
+                "4%",
+                "6%",
+                "8%",
+                "10%"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "10",
+                "10",
+                "10",
+                "10",
+                "10"
+              ]
+            },
+            {
+              "idx": 3,
+              "values": [
+                "3",
+                "3",
+                "3",
+                "3",
+                "3"
+              ]
+            }
+          ],
+          "notes": [
+            {
+              "id": 90011,
+              "values": [
+                15,
+                30,
+                45,
+                60,
+                75
+              ]
+            },
+            {
+              "id": 90013,
+              "values": [
+                15,
+                30,
+                45,
+                60,
+                75
+              ]
+            },
+            {
+              "id": 90023,
+              "values": [
+                15,
+                30,
+                45,
+                60,
+                75
+              ]
+            }
+          ]
+        }
+      ],
+      "bg": 4034
+    },
+    {
+      "id": 214035,
+      "name": "The Maritime Hunt",
+      "desc": "A leviathan chased its prey through the deep,\nbreaching the waves with a thrash of its tail.\nAbove the surface, the hunter lay in wait.",
+      "element": 1,
+      "rarity": 1,
+      "skills": [
+        {
+          "name": "The Maritime Hunt",
+          "desc": "Increases the squad's Aqua DMG by <span style=\"color:#ec6d21\">&Param1&</span>.\nWhen any Aqua Trekker deals DMG, there is a &Param2& chance to inflict Fishing Season on the target: increases Aqua DMG Taken by &Param3& for &Param4&s.\nAfter the battle begins, the Aqua Main Trekker gains a shield equal to &Param5& of Base Max HP for 10s. This effect can only be triggered once every 20s.",
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "10%",
+                "12%",
+                "14%",
+                "16%",
+                "18%",
+                "20%"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "35%",
+                "35%",
+                "35%",
+                "35%",
+                "35%",
+                "35%"
+              ]
+            },
+            {
+              "idx": 3,
+              "values": [
+                "10%",
+                "10%",
+                "10%",
+                "10%",
+                "10%",
+                "10%"
+              ]
+            },
+            {
+              "idx": 4,
+              "values": [
+                "5",
+                "5",
+                "5",
+                "5",
+                "5",
+                "5"
+              ]
+            },
+            {
+              "idx": 5,
+              "values": [
+                "8%",
+                "8%",
+                "8%",
+                "8%",
+                "8%",
+                "8%"
+              ]
+            }
+          ],
+          "notes": []
+        },
+        {
+          "name": "Behemoth's Breach",
+          "desc": "Increases Aqua Trekkers' Skill DMG dealt to targets inflicted with Fishing Season by <span style=\"color:#ec6d21\">&Param1&</span>.",
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "6%",
+                "12%",
+                "18%",
+                "24%",
+                "30%"
+              ]
+            }
+          ],
+          "notes": [
+            {
+              "id": 90011,
+              "values": [
+                10,
+                25,
+                40,
+                55,
+                70
+              ]
+            },
+            {
+              "id": 90016,
+              "values": [
+                10,
+                25,
+                40,
+                55,
+                70
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Wave Chasing",
+          "desc": "When an Aqua Support Trekker casts a skill or Ultimate, increases the squad's Aqua DMG by <span style=\"color:#ec6d21\">&Param1&</span> for &Param2&s, stacking up to &Param3& times.",
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "2%",
+                "4%",
+                "6%",
+                "8%",
+                "10%"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "10",
+                "10",
+                "10",
+                "10",
+                "10"
+              ]
+            },
+            {
+              "idx": 3,
+              "values": [
+                "3",
+                "3",
+                "3",
+                "3",
+                "3"
+              ]
+            }
+          ],
+          "notes": [
+            {
+              "id": 90011,
+              "values": [
+                15,
+                30,
+                45,
+                60,
+                75
+              ]
+            },
+            {
+              "id": 90013,
+              "values": [
+                15,
+                30,
+                45,
+                60,
+                75
+              ]
+            },
+            {
+              "id": 90018,
+              "values": [
+                15,
+                30,
+                45,
+                60,
+                75
+              ]
+            }
+          ]
+        }
+      ],
+      "bg": 4035
     },
     {
       "id": 214036,
@@ -71294,6 +73399,529 @@
       "bg": 4062
     },
     {
+      "id": 214063,
+      "name": "Exit to Summer",
+      "desc": "The entrance to our childhood hideout,\nthe summer cicadas we never managed to catch,\nthe butterflies that flew off to who knows where...\nEvery little thing reminds me of you.\nLet this ticket, carrying a hint of floral fragrance and memories,\ntake us back to where that summer begins.",
+      "element": 4,
+      "rarity": 1,
+      "skills": [
+        {
+          "name": "Exit to Summer",
+          "desc": "Increases the squad's Ventus DMG by <span style=\"color:#ec6d21\">&Param1&</span>.\nWhen any Ventus Trekker deals DMG, the Ventus Main Trekker gains Zephyr: increases ATK by &Param2& for &Param3&s.\nAfter the battle begins, the Ventus Main Trekker gains a shield equal to &Param4& of Base Max HP for 10s. This effect can only be triggered once every 20s.",
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "10%",
+                "12%",
+                "14%",
+                "16%",
+                "18%",
+                "20%"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "5%",
+                "5%",
+                "5%",
+                "5%",
+                "5%",
+                "5%"
+              ]
+            },
+            {
+              "idx": 3,
+              "values": [
+                "5",
+                "5",
+                "5",
+                "5",
+                "5",
+                "5"
+              ]
+            },
+            {
+              "idx": 4,
+              "values": [
+                "8%",
+                "8%",
+                "8%",
+                "8%",
+                "8%",
+                "8%"
+              ]
+            }
+          ],
+          "notes": []
+        },
+        {
+          "name": "Zephyr's Passage",
+          "desc": "If the Main Trekker has Zephyr, increases Ventus squadmates' Skill DMG dealt to elite or higher-tier targets by <span style=\"color:#ec6d21\">&Param1&</span>.",
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "6%",
+                "12%",
+                "18%",
+                "24%",
+                "30%"
+              ]
+            }
+          ],
+          "notes": [
+            {
+              "id": 90013,
+              "values": [
+                10,
+                25,
+                40,
+                55,
+                70
+              ]
+            },
+            {
+              "id": 90016,
+              "values": [
+                10,
+                25,
+                40,
+                55,
+                70
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Zephyr's Dance",
+          "desc": "When a Ventus Support Trekker casts a skill or Ultimate, increases the squad's Ventus DMG by <span style=\"color:#ec6d21\">&Param1&</span> for &Param2&s, stacking up to &Param3& times.",
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "2%",
+                "4%",
+                "6%",
+                "8%",
+                "10%"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "10",
+                "10",
+                "10",
+                "10",
+                "10"
+              ]
+            },
+            {
+              "idx": 3,
+              "values": [
+                "3",
+                "3",
+                "3",
+                "3",
+                "3"
+              ]
+            }
+          ],
+          "notes": [
+            {
+              "id": 90011,
+              "values": [
+                15,
+                30,
+                45,
+                60,
+                75
+              ]
+            },
+            {
+              "id": 90013,
+              "values": [
+                15,
+                30,
+                45,
+                60,
+                75
+              ]
+            },
+            {
+              "id": 90020,
+              "values": [
+                15,
+                30,
+                45,
+                60,
+                75
+              ]
+            }
+          ]
+        }
+      ],
+      "bg": 4063
+    },
+    {
+      "id": 214064,
+      "name": "Apex of Darkness",
+      "desc": "After a long journey and countless trials, they finally stand before the gates of the end.\nBeyond the battlefields that span the world, dark forces stir, as if long awaiting their arrival.\nEvery adventure, every quarrel, every laugh along the way has led to this moment—the final showdown between the heroes and the darkness.",
+      "element": 2,
+      "rarity": 1,
+      "skills": [
+        {
+          "name": "Apex of Darkness",
+          "desc": "Increases the squad's Ignis DMG by <span style=\"color:#ec6d21\">&Param1&</span>.\nWhen any Ignis Trekker deals DMG, there is a &Param2& chance to inflict Blackflame on the target: increases Ignis DMG Taken by &Param3& for &Param4&s.\nAfter the battle begins, the Ignis Main Trekker gains a shield equal to &Param5& of Base Max HP for 10s. This effect can only be triggered once every 20s.",
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "10%",
+                "12%",
+                "14%",
+                "16%",
+                "18%",
+                "20%"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "35%",
+                "35%",
+                "35%",
+                "35%",
+                "35%",
+                "35%"
+              ]
+            },
+            {
+              "idx": 3,
+              "values": [
+                "10%",
+                "10%",
+                "10%",
+                "10%",
+                "10%",
+                "10%"
+              ]
+            },
+            {
+              "idx": 4,
+              "values": [
+                "5",
+                "5",
+                "5",
+                "5",
+                "5",
+                "5"
+              ]
+            },
+            {
+              "idx": 5,
+              "values": [
+                "8%",
+                "8%",
+                "8%",
+                "8%",
+                "8%",
+                "8%"
+              ]
+            }
+          ],
+          "notes": []
+        },
+        {
+          "name": "Ebon Inferno",
+          "desc": "Increases Ignis Trekkers' Skill DMG dealt to targets inflicted with Blackflame by <span style=\"color:#ec6d21\">&Param1&</span>.",
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "6%",
+                "12%",
+                "18%",
+                "24%",
+                "30%"
+              ]
+            }
+          ],
+          "notes": [
+            {
+              "id": 90013,
+              "values": [
+                10,
+                25,
+                40,
+                55,
+                70
+              ]
+            },
+            {
+              "id": 90016,
+              "values": [
+                10,
+                25,
+                40,
+                55,
+                70
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Raging Blackflame",
+          "desc": "When an Ignis Support Trekker casts a skill or Ultimate, increases the squad's Ignis DMG by <span style=\"color:#ec6d21\">&Param1&</span> for &Param2&s, stacking up to &Param3& times.",
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "2%",
+                "4%",
+                "6%",
+                "8%",
+                "10%"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "10",
+                "10",
+                "10",
+                "10",
+                "10"
+              ]
+            },
+            {
+              "idx": 3,
+              "values": [
+                "3",
+                "3",
+                "3",
+                "3",
+                "3"
+              ]
+            }
+          ],
+          "notes": [
+            {
+              "id": 90011,
+              "values": [
+                15,
+                30,
+                45,
+                60,
+                75
+              ]
+            },
+            {
+              "id": 90013,
+              "values": [
+                15,
+                30,
+                45,
+                60,
+                75
+              ]
+            },
+            {
+              "id": 90019,
+              "values": [
+                15,
+                30,
+                45,
+                60,
+                75
+              ]
+            }
+          ]
+        }
+      ],
+      "bg": 4064
+    },
+    {
+      "id": 214065,
+      "name": "Destined to Arrive",
+      "desc": "No matter how far apart we are,\na letter or a package can always find its way to someone we miss.\nSomehow, even the greatest distances\ndon't seem so far\nwhen there's a little love in the mail.",
+      "element": 3,
+      "rarity": 1,
+      "skills": [
+        {
+          "name": "Destined to Arrive",
+          "desc": "Increases the squad's Terra DMG by <span style=\"color:#ec6d21\">&Param1&</span>.\nWhen any Terra Trekker deals DMG, there is a &Param2& chance to inflict Letter Path on the target: increases Terra DMG Taken by &Param3& for &Param4&s.\nAfter the battle begins, the Terra Main Trekker gains a shield equal to &Param5& of Base Max HP for 10s. This effect can only be triggered once every 20s.",
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "10%",
+                "12%",
+                "14%",
+                "16%",
+                "18%",
+                "20%"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "35%",
+                "35%",
+                "35%",
+                "35%",
+                "35%",
+                "35%"
+              ]
+            },
+            {
+              "idx": 3,
+              "values": [
+                "10%",
+                "10%",
+                "10%",
+                "10%",
+                "10%",
+                "10%"
+              ]
+            },
+            {
+              "idx": 4,
+              "values": [
+                "5",
+                "5",
+                "5",
+                "5",
+                "5",
+                "5"
+              ]
+            },
+            {
+              "idx": 5,
+              "values": [
+                "8%",
+                "8%",
+                "8%",
+                "8%",
+                "8%",
+                "8%"
+              ]
+            }
+          ],
+          "notes": []
+        },
+        {
+          "name": "Over Mountains and Seas",
+          "desc": "Increases Terra Trekkers' Auto Attack DMG dealt to targets inflicted with Letter Path by <span style=\"color:#ec6d21\">&Param1&</span>.",
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "6%",
+                "12%",
+                "18%",
+                "24%",
+                "30%"
+              ]
+            }
+          ],
+          "notes": [
+            {
+              "id": 90013,
+              "values": [
+                10,
+                25,
+                40,
+                55,
+                70
+              ]
+            },
+            {
+              "id": 90015,
+              "values": [
+                10,
+                25,
+                40,
+                55,
+                70
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Courier's Circuit",
+          "desc": "When a Terra Support Trekker casts a skill or Ultimate, increases the squad's Terra DMG by <span style=\"color:#ec6d21\">&Param1&</span> for &Param2&s, stacking up to &Param3& times.",
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "2%",
+                "4%",
+                "6%",
+                "8%",
+                "10%"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "10",
+                "10",
+                "10",
+                "10",
+                "10"
+              ]
+            },
+            {
+              "idx": 3,
+              "values": [
+                "3",
+                "3",
+                "3",
+                "3",
+                "3"
+              ]
+            }
+          ],
+          "notes": [
+            {
+              "id": 90011,
+              "values": [
+                15,
+                30,
+                45,
+                60,
+                75
+              ]
+            },
+            {
+              "id": 90013,
+              "values": [
+                15,
+                30,
+                45,
+                60,
+                75
+              ]
+            },
+            {
+              "id": 90021,
+              "values": [
+                15,
+                30,
+                45,
+                60,
+                75
+              ]
+            }
+          ]
+        }
+      ],
+      "bg": 4065
+    },
+    {
       "id": 214066,
       "name": "My Guiding Star",
       "desc": "Remember the feelings that carried me this far.\u000bThe will to survive. The vow to keep everyone safe.\u000bThe dream of fighting side by side just one more time.\u000bThe painful past, the fleeting encounters.\u000bCarrying all of it, I take up this sword once more.\u000bMemories may fade, but that one light must never be betrayed.\u000bLet the stars bear witness: I am forging ahead.",
@@ -72202,7 +74830,7 @@
     },
     {
       "id": 214071,
-      "name": "Welcome Back",
+      "name": "Welcome Home",
       "desc": "It was only the second before pushing open the doors to the Trekkers' House,\nwhen Kaede realized the only thing she had actually missed this whole time\nwas that familiar—\n\"Welcome home.\"",
       "element": 2,
       "rarity": 1,
@@ -72366,6 +74994,361 @@
         }
       ],
       "bg": 4071
+    },
+    {
+      "id": 214072,
+      "name": "Starlight in My Palm",
+      "desc": "O little sparkle within my reach,\nBecome a star I can hold.\nShine down on this little corner of mine,\nAnd warm the winter night.",
+      "element": 4,
+      "rarity": 1,
+      "skills": [
+        {
+          "name": "Starlight in My Palm",
+          "desc": "When the Ventus Main Trekker deals Skill or Ultimate DMG, inflicts 1 stack of Starfall on the target for &Param1&s. Stacks up to 20 times.\nWhen the target has 10 or more stacks of Starfall, increases Ventus Skill and Ultimate DMG taken by the target by <span style=\"color:#ec6d21\">&Param2&</span>.\nWhen the target has 20 stacks of Starfall, increases the squad's Ventus Skill Crit DMG dealt to targets with Starfall by <span style=\"color:#ec6d21\">&Param3&</span>.\nWhen the Main Trekker triggers the <span style=\"color:#6A90EB\">Ventus Mark</span> to generate Blossom, increases own Skill and Ultimate Crit Rate by <span style=\"color:#ec6d21\">&Param4&</span> for &Param5&s.",
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "6",
+                "6",
+                "6",
+                "6",
+                "6",
+                "6"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "15%",
+                "18%",
+                "21%",
+                "24%",
+                "27%",
+                "30%"
+              ]
+            },
+            {
+              "idx": 3,
+              "values": [
+                "20%",
+                "24%",
+                "28%",
+                "32%",
+                "36%",
+                "40%"
+              ]
+            },
+            {
+              "idx": 4,
+              "values": [
+                "15%",
+                "18%",
+                "21%",
+                "24%",
+                "27%",
+                "30%"
+              ]
+            },
+            {
+              "idx": 5,
+              "values": [
+                "8",
+                "8",
+                "8",
+                "8",
+                "8",
+                "8"
+              ]
+            }
+          ],
+          "notes": []
+        },
+        {
+          "name": "Starcatcher",
+          "desc": "Increases the squad's Ventus DMG by <span style=\"color:#ec6d21\">&Param1&</span>.\nAfter the Ventus Main Trekker casts a skill, gains Scattered Stars: increases Ultimate Crit DMG by <span style=\"color:#ec6d21\">&Param2&</span> for &Param3&s.",
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "5%",
+                "10%",
+                "15%",
+                "20%",
+                "25%"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "20%",
+                "25%",
+                "30%",
+                "35%",
+                "40%"
+              ]
+            },
+            {
+              "idx": 3,
+              "values": [
+                "30",
+                "30",
+                "30",
+                "30",
+                "30"
+              ]
+            }
+          ],
+          "notes": [
+            {
+              "id": 90013,
+              "values": [
+                10,
+                25,
+                40,
+                55,
+                70
+              ]
+            },
+            {
+              "id": 90020,
+              "values": [
+                10,
+                25,
+                40,
+                55,
+                70
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Starwind Rising",
+          "desc": "When the Main Trekker gains Scattered Stars, increases the ATK of Ventus squadmates by <span style=\"color:#ec6d21\">&Param1&</span> for &Param2&s.\nScattered Stars gains an additional effect: increases own Skill and Ultimate DMG by <span style=\"color:#ec6d21\">&Param3&</span>.",
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "10%",
+                "20%",
+                "30%",
+                "40%",
+                "50%"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "15",
+                "15",
+                "15",
+                "15",
+                "15"
+              ]
+            },
+            {
+              "idx": 3,
+              "values": [
+                "10%",
+                "20%",
+                "30%",
+                "40%",
+                "50%"
+              ]
+            }
+          ],
+          "notes": [
+            {
+              "id": 90012,
+              "values": [
+                15,
+                30,
+                45,
+                60,
+                75
+              ]
+            },
+            {
+              "id": 90013,
+              "values": [
+                15,
+                30,
+                45,
+                60,
+                75
+              ]
+            },
+            {
+              "id": 90020,
+              "values": [
+                15,
+                30,
+                45,
+                60,
+                75
+              ]
+            }
+          ]
+        }
+      ],
+      "bg": 4072
+    },
+    {
+      "id": 214073,
+      "name": "Curtain Call",
+      "desc": "With every mystery solved,\nthe theater curtain falls.\nCheerful songs fill the air,\nand blessings from the snowy night cross mountains and seas,\nreaching two very different cities.\nBut this isn't the end of the show—\na whole new story is just beginning.",
+      "element": 4,
+      "rarity": 1,
+      "skills": [
+        {
+          "name": "Curtain Call",
+          "desc": "When the Ventus Main Trekker deals Skill or Ultimate DMG, they gain 1 stack of Afterglow: increases Ventus DMG by <span style=\"color:#ec6d21\">&Param1&</span> for &Param2&s, stacking up to &Param3& times.\nWhen Afterglow is at max stacks, increases the squad's Ventus Skill DMG by <span style=\"color:#ec6d21\">&Param4&</span>.",
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "1%",
+                "1.2%",
+                "1.4%",
+                "1.6%",
+                "1.8%",
+                "2%"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "10",
+                "10",
+                "10",
+                "10",
+                "10",
+                "10"
+              ]
+            },
+            {
+              "idx": 3,
+              "values": [
+                "10",
+                "10",
+                "10",
+                "10",
+                "10",
+                "10"
+              ]
+            },
+            {
+              "idx": 4,
+              "values": [
+                "2.5%",
+                "3%",
+                "3.5%",
+                "4%",
+                "4.5%",
+                "5%"
+              ]
+            }
+          ],
+          "notes": []
+        },
+        {
+          "name": "Winter's Theater",
+          "desc": "Increases the ATK of Ventus squadmates by <span style=\"color:#ec6d21\">&Param1&</span>.\nAfterglow gains an additional effect: Each stack increases own Auto Attack DMG and Skill DMG by <span style=\"color:#ec6d21\">&Param2&</span>.",
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "1.6%",
+                "3.2%",
+                "4.8%",
+                "6.4%",
+                "8%"
+              ]
+            },
+            {
+              "idx": 2,
+              "values": [
+                "0.4%",
+                "0.8%",
+                "1.2%",
+                "1.6%",
+                "2%"
+              ]
+            }
+          ],
+          "notes": [
+            {
+              "id": 90011,
+              "values": [
+                10,
+                25,
+                40,
+                55,
+                70
+              ]
+            },
+            {
+              "id": 90016,
+              "values": [
+                10,
+                25,
+                40,
+                55,
+                70
+              ]
+            }
+          ]
+        },
+        {
+          "name": "A Night to Remember",
+          "desc": "When Afterglow is at max stacks, increases Ventus Vanguard Trekkers' Ultimate DMG dealt by <span style=\"color:#ec6d21\">&Param1&</span>.",
+          "params": [
+            {
+              "idx": 1,
+              "values": [
+                "12%",
+                "24%",
+                "36%",
+                "48%",
+                "60%"
+              ]
+            }
+          ],
+          "notes": [
+            {
+              "id": 90011,
+              "values": [
+                15,
+                30,
+                45,
+                60,
+                75
+              ]
+            },
+            {
+              "id": 90017,
+              "values": [
+                15,
+                30,
+                45,
+                60,
+                75
+              ]
+            },
+            {
+              "id": 90020,
+              "values": [
+                15,
+                30,
+                45,
+                60,
+                75
+              ]
+            }
+          ]
+        }
+      ],
+      "bg": 4073
     }
   ]
 }
