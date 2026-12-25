@@ -260,6 +260,7 @@ function getCharacters() {
   // Populate each character
   let characters: any[] = [];
   let releases = JSON.parse(readFileSync("releases.json", "utf8"));
+  let releaseOffset = 0;
   for (const data of Object.entries(getJson("Character"))) {
     const charIdStr = data[0];
     const charData = data[1] as any;
@@ -273,7 +274,8 @@ function getCharacters() {
     const name = getLangJson("Character")[`Character.${charId}.1`];
 
     // Populate character
-    if (releases[charId] === undefined) releases[charId] = Date.now();
+    if (releases[charId] === undefined)
+      releases[charId] = Date.now() + releaseOffset++;
     const character = {
       id: charId,
       name,
